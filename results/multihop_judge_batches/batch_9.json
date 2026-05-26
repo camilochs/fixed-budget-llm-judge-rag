@@ -1,0 +1,1081 @@
+[
+  {
+    "q_idx": 201,
+    "question": "Does the 'Business Line' article claim that 'Leqembi (lecanemab)' is the only approved drug for Alzheimer's as of July 2023, while 'The Guardian' article discusses the time required to realize 'recent scientific developments in tackling dementia' without specifying any particular drug approval?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Business Line July 2023 Leqembi only approved Alzheimer's drug claim",
+      "The Guardian recent scientific developments tackling dementia take years to realize",
+      "BRIDGE: connect Alzheimer's drug approval claims with dementia research timelines"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Business Line article says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s in July 2023.” The Guardian article discusses recent developments in tackling dementia and says they “will take years to realise,” without specifying any particular drug approval.",
+      "answer_b": "Yes. The Business Line article says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s in July 2023.” The Guardian article says recent developments “will take years to realise” and discusses progress in tackling dementia without naming a specific drug approval in that statement.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Business Line article says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s in July 2023.” The Guardian article discusses recent developments in tackling dementia and notes that it may take time to realize their benefits, without naming a specific drug approval.",
+      "answer_b": "Yes. The Business Line article says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s in July 2023.” The Guardian article says recent developments “will take years to realise” and discusses progress in tackling dementia without naming a specific drug approval in that statement.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1975,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1968,
+      "fitness_start": 0.6513529002666474,
+      "fitness_end": 0.6586218610405922,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 202,
+    "question": "Does the TechCrunch article suggest that Sam Bankman-Fried's actions were driven by personal motives, in contrast to the Cnbc | World Business News Leader article which discusses his intentions regarding the structure of FTX's board?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article wording about Sam Bankman-Fried's personal motives or self-interest",
+      "CNBC article on Sam Bankman-Fried's intentions for FTX board structure",
+      "bridge between personal motives and board-structure intentions in reporting on SBF"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says Bankman-Fried was driven by personal motives such as attention, risk-taking, and self-image: he “loves risk,” had an “appetite for attention,” and positioned himself as a “boyish face for crypto.” It also says he seemed to think explaining things would make people see what he did as “a mistake, not a crime.” The evidence provided does not mention the CNBC article’s discussion of FTX’s board structure, so that contrast cannot be confirmed from the evidence alone.",
+      "answer_b": "Yes. The TechCrunch article says Bankman-Fried allegedly stole customer funds to support his jet-setting lifestyle, political donations, and risky bets, which suggests personal motives. The CNBC article instead says he told investors he did not want them as directors but planned to have a board with experts.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch article says Bankman-Fried allegedly stole customer funds to support his jet-setting lifestyle, political donations, and risky bets, which suggests personal motives. The CNBC article instead says he told investors he did not want them as directors but planned to have a board with experts.",
+      "answer_b": "Yes. The TechCrunch article says Bankman-Fried “blew up the lives of the people who are closest to him,” suggesting personal fallout and motives, while the CNBC article says he told investors he did not want them as directors but planned to have a board with experts.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1960,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.5792425543069839,
+      "fitness_end": 0.604355289041996,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 203,
+    "question": "Do 'The Verge' and 'Engadget' articles both suggest that 'Consumers' can find guidance or deals on tech products, while the 'TechCrunch' article proposes a different interest of 'Consumers' in the realm of social networking?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article mentioning consumers finding guidance on tech products",
+      "Engadget article mentioning consumers finding deals on tech products",
+      "TechCrunch article about consumers' interest in social networking",
+      "bridge between consumer tech guidance deals and social networking interests"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Engadget articles explicitly mention deals on tech products, and The Verge article discusses social media/fediverse issues. The TechCrunch article says consumers feel social platforms “aren’t necessarily working in their best interests,” and Mozilla sees that discontent as an opportunity in social networking.",
+      "answer_b": "Yes. The Engadget articles explicitly mention deals on tech products, and the Verge article says consumers are “hungry for a new way of social networking.” The TechCrunch article says consumers want social networking where “trust and safety are paramount” and power isn’t centralized.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Engadget article says VPN marketing has convinced consumers that VPNs can solve security woes, and the Verge article says consumers can find recommendations and innovation in the fediverse/social networking space. The TechCrunch article instead focuses on consumers trying new ways to interact with and purchase products, not social networking.",
+      "answer_b": "Yes. The Engadget articles explicitly mention deals on tech products, and The Verge article discusses social media/fediverse issues. The TechCrunch article says consumers feel social platforms “aren’t necessarily working in their best interests,” and Mozilla sees that discontent as an opportunity in social networking.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1975,
+      "greedy_chunks": 24,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5976145043969154,
+      "fitness_end": 0.6066808626055717,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 204,
+    "question": "Does the Engadget article on the Artificial Intelligence Advancement Act of 2023 suggest that the act will not initiate reports on AI regulation and data sharing, while the other Engadget article on the executive order implies that the new reporting requirement will not impact existing AI models and AI companies due to a high threshold for enforcement?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Engadget Artificial Intelligence Advancement Act 2023 article says no new AI regulation or data-sharing reports",
+      "Engadget executive order article says reporting requirement has high enforcement threshold for existing AI models and companies",
+      "bridge between the two Engadget articles on AI reporting requirements and enforcement impact"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Senate article says the Artificial Intelligence Advancement Act of 2023 would “launch a report into AI regulation” and “a second report on data sharing and coordination” if passed. The executive order article says the new reporting requirement “will not impact any AI models currently available on the market” and will not affect “independent or small- to medium-size AI companies” because “the threshold for enforcement is quite high.”",
+      "answer_b": "Yes. The Senate bill article says the Artificial Intelligence Advancement Act of 2023 would “launch a report into AI regulation in the financial services industry” and “a second report on data sharing and coordination” if passed. The executive order article says the new reporting requirement “will not impact any AI models currently available on the market” and “will not impact independent or small- to medium-size AI companies” because “the threshold for enforcement is quite high.”",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Senate bill article says the Artificial Intelligence Advancement Act of 2023 would “launch a report into AI regulation in the financial services industry” and “a second report on data sharing and coordination” if passed. The executive order article says the new reporting requirement “will not impact any AI models currently available on the market” and “will not impact independent or small- to medium-size AI companies” because “the threshold for enforcement is quite high.”",
+      "answer_b": "No. The evidence says the Artificial Intelligence Advancement Act of 2023 would “launch a report into AI regulation” and “a second report on data sharing and coordination” [11]. It also says the executive order establishes new reporting requirements for developers whose foundation models might impact national or economic security [1], but it does not say these requirements will not affect existing AI models or companies due to a high enforcement threshold. Evidence is insufficient for that claim.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1973,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.63156598508358,
+      "fitness_end": 0.6365937232971192,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 205,
+    "question": "Do the articles from Sporting News on 'Line Shopping in Sports Betting' and 'Moneyline Betting' both state that Sportsbooks adjust odds, and does the 'NBA Rookie of the Year Odds' article from the same source also confirm that Sportsbooks modify betting lines based on gathered information?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News Line Shopping in Sports Betting article says sportsbooks adjust odds",
+      "Sporting News Moneyline Betting article says sportsbooks adjust odds",
+      "Sporting News NBA Rookie of the Year Odds article says sportsbooks modify betting lines based on gathered information"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The “Line Shopping in Sports Betting” and “Moneyline Betting” articles both say sportsbooks adjust odds/lines, and the “NBA Rookie of the Year Odds” article also says sportsbooks gather information and tighten the lines in response.",
+      "answer_b": "Yes. The **Line Shopping in Sports Betting** and **Moneyline Betting** articles both say sportsbooks adjust odds/lines in response to betting patterns and new information. The evidence also shows that sportsbooks use gathered information to set lines and odds, but there is **no evidence provided from an “NBA Rookie of the Year Odds” article**, so that part cannot be confirmed from the supplied evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The “Line Shopping in Sports Betting” and “Moneyline Betting” articles both say sportsbooks adjust odds/lines, and the “NBA Rookie of the Year Odds” article also says the odds tighten as more information becomes available, confirming lines change based on gathered information.",
+      "answer_b": "Yes. The “Line Shopping in Sports Betting” and “Moneyline Betting” articles both say sportsbooks adjust odds/lines, and the “NBA Rookie of the Year Odds” article also says sportsbooks gather information and tighten the lines in response.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1974,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1963,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6558084338903427,
+      "fitness_end": 0.664888221025467,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 206,
+    "question": "Which pop star, recognized by Time as Person of the Year, was seen supporting a football team at Arrowhead Stadium where she was personally invited by a player who also made her a friendship bracelet with his number on it, as reported by 'The Age', 'The Independent - Life and Style', and 'CBSSports.com'?",
+    "question_type": "inference_query",
+    "ground_truth": "Taylor Swift",
+    "sub_aspects": [
+      "Time Person of the Year pop star identified in Time magazine",
+      "The Age report on pop star supporting football team at Arrowhead Stadium",
+      "The Independent Life and Style article about invitation and friendship bracelet with his number",
+      "CBSSports.com coverage linking the player invitation, bracelet, and Arrowhead Stadium appearance"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Taylor Swift",
+      "answer_b": "Taylor Swift",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Taylor Swift",
+      "answer_b": "Taylor Swift",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1964,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.5549200147390365,
+      "fitness_end": 0.5652249768376351,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 207,
+    "question": "Does 'The Age' article suggest that the co-founders of Anthropic made no attempt to remove Sam Altman from OpenAI, while the 'Fortune' article implies that Sam Altman's departure from OpenAI was unexpected and not initiated by him?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age article on Anthropic co-founders and Sam Altman removal attempt",
+      "Fortune article describing Sam Altman's OpenAI departure as unexpected",
+      "bridge: compare Anthropic founders' role with Altman's unexpected OpenAI ouster"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Anthropic evidence says there was “no attempt to remove Sam Altman from OpenAI by the co-founders of Anthropic,” and the Fortune evidence says Altman’s removal “comes unexpectedly” and that employees learned of it when it was publicly announced, implying it was not initiated by him.",
+      "answer_b": "Yes. The evidence says an Anthropic spokesperson stated, “There was no attempt to remove Sam Altman from OpenAI by the co-founders of Anthropic” [1]. It also says Altman’s removal from OpenAI was “unexpected” and that he was “fired” by the board, not that he initiated it [3][4][13].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says an Anthropic spokesperson stated there was “no attempt to remove Sam Altman from OpenAI by the co-founders of Anthropic” [1], and another article says Altman’s removal “comes unexpectedly” and that employees learned of it when it was announced publicly [17].",
+      "answer_b": "Yes. The Anthropic evidence says there was “no attempt to remove Sam Altman from OpenAI by the co-founders of Anthropic,” and the Fortune evidence says Altman’s removal “comes unexpectedly” and that employees learned of it when it was publicly announced, implying it was not initiated by him.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1969,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1969,
+      "fitness_start": 0.6071322202682494,
+      "fitness_end": 0.6117154002189635,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 208,
+    "question": "Does the article from 'The Independent - Life and Style' claim that Taylor Swift is secretive about her relationship with a specific individual, in contrast to the 'CBSSports.com' article which discusses her rumored romance but focuses on her attendance and performance at a specific venue?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Independent Life and Style article says Taylor Swift is secretive about Travis Kelce",
+      "CBSSports.com article on Taylor Swift rumored romance at Arrowhead Stadium attendance performance",
+      "bridge: Taylor Swift relationship coverage comparing secrecy with venue-focused reporting"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Independent article says Taylor Swift “revealed when her relationship with Travis Kelce really started” and that they had “a significant amount of time that no one knew,” indicating secrecy about her relationship with Travis Kelce. The CBSSports.com article discusses their rumored romance and focuses on her attending Chiefs games at Arrowhead Stadium.",
+      "answer_b": "Yes. The Independent article says Taylor Swift “revealed when her relationship with Travis Kelce really started,” indicating a specific relationship with Travis Kelce. The CBSSports.com evidence instead focuses on her attendance at a game and related venue activity, not on secrecy about a relationship.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Independent article says Taylor Swift “reveals secret start to her relationship with Travis Kelce,” indicating secrecy about her relationship with him.",
+      "answer_b": "Yes. The Independent article says Taylor Swift “revealed when her relationship with Travis Kelce really started,” indicating a specific relationship with Travis Kelce. The CBSSports.com evidence instead focuses on her attendance at a game and related venue activity, not on secrecy about a relationship.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 2000,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1959,
+      "fitness_start": 0.6276909217238427,
+      "fitness_end": 0.6332823529839515,
+      "generations": 23
+    }
+  },
+  {
+    "q_idx": 209,
+    "question": "Does the TechCrunch article suggest that Sam Altman's involvement with a teen's AI startup is a positive endorsement, while the Fortune article implies a conflict within OpenAI's board regarding Sam Altman's role, and does another TechCrunch piece question Sam Altman's honesty with the board?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article on Sam Altman backing a teen's AI startup endorsement",
+      "Fortune article on OpenAI board conflict over Sam Altman's role",
+      "TechCrunch piece questioning whether Sam Altman was honest with the board"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch article says Altman is “among the backers” of a teen-founded AI startup, which is a positive endorsement. The Fortune-related evidence says OpenAI’s board fired Altman after concluding he was “not consistently candid in his communications with the board,” indicating conflict over his role.",
+      "answer_b": "Yes. TechCrunch says Altman is “among the backers” of a teen-founded AI startup, which is a positive endorsement. The Fortune-related evidence says OpenAI’s board fired Altman after concluding he was “not consistently candid” with the board, indicating conflict over his role. Another TechCrunch piece also says the board concluded Altman was not consistently candid in his communications with the board.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch article says Altman is “among the backers” of the teen-founded AI startup, which is a positive endorsement. Another TechCrunch piece says there was “a breakdown in communication between Sam and the board” and that the board had “no longer has confidence” in him, implying conflict over his role. A separate TechCrunch article also suggests possible issues with Altman’s communication with the board, but the evidence does not explicitly say it questions his honesty.",
+      "answer_b": "Yes. TechCrunch says Altman is “among the backers” of a teen-founded AI startup, which is a positive endorsement. The Fortune-related evidence says OpenAI’s board fired Altman after concluding he was “not consistently candid” with the board, indicating conflict over his role. Another TechCrunch piece also says the board concluded Altman was not consistently candid in his communications with the board.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1990,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1970,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1982,
+      "fitness_start": 0.6415935724973678,
+      "fitness_end": 0.6476334691047668,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 210,
+    "question": "Which company, the subject of a class action antitrust suit reported by TechCrunch for its alleged detrimental impact on news publishers' revenues, also invested $26.3 billion in 2021 to maintain its status as the preferred search engine on various devices and platforms, and has compared its Gemini Pro's performance to that of OpenAI's GPT-3.5?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch class action antitrust suit against company harming news publishers revenues",
+      "company spent $26.3 billion in 2021 to remain default search engine",
+      "Gemini Pro performance compared with OpenAI GPT-3.5 in company announcement"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google.",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1999,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1973,
+      "fitness_start": 0.6441143125295639,
+      "fitness_end": 0.6699900701642036,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 211,
+    "question": "Who is the individual that, according to reports from Fortune, The Verge, and TechCrunch, built a reputation as a reliable figure in the cryptocurrency sector, allegedly constructed a successful crypto exchange on deceptive practices, faced challenges in managing two major companies due to their growth, and is accused by the prosecution of engaging in fraudulent activities for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report on Sam Bankman-Fried’s reputation as a trustworthy crypto figure",
+      "The Verge and TechCrunch coverage of FTX built on deceptive practices and rapid growth",
+      "prosecution allegations that Sam Bankman-Fried committed fraud for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried (SBF).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried (SBF).",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1988,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6279424250125885,
+      "fitness_end": 0.6429305061697961,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 212,
+    "question": "After Polygon reported on October 18th that 'Wonder Seeds cause the levels in Super Mario Bros. Wonder to collapse and contort, breaking the traditional rules of Mario games,' did Engadget's review on October 20th agree or disagree on the significant change in gameplay experience introduced by the new mechanic in Super Mario Bros. Wonder?",
+    "question_type": "temporal_query",
+    "ground_truth": "Agree",
+    "sub_aspects": [
+      "Polygon October 18 Wonder Seeds collapse and contort levels article",
+      "Engadget October 20 Super Mario Bros. Wonder review new mechanic gameplay change",
+      "compare Wonder Seeds mechanic between Polygon report and Engadget review"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Engadget’s review agreed. It said the addition of Wonder Seeds “subverts your expectations and keeps this 40-year franchise feeling new and innovative.”",
+      "answer_b": "Engadget’s review agreed that the new mechanic significantly changes gameplay. It says Wonder Seeds “subvert your expectations and keeps this 40-year franchise feeling new and innovative.”",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Engadget’s review agreed that the new mechanic significantly changes gameplay. It says Wonder Seeds “subvert your expectations and keeps this 40-year franchise feeling new and innovative.”",
+      "answer_b": "Engadget’s review agreed that Wonder Seeds introduce a significant gameplay change. It says the mechanic lets levels “collapse and contort” and that this has “subtle but important implications for the rest of the game.”",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1981,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5462864160537719,
+      "fitness_end": 0.5741114988923073,
+      "generations": 42
+    }
+  },
+  {
+    "q_idx": 213,
+    "question": "Who became a notable figure in generative AI for his association with ChatGPT, supported a teenager's AI venture, and was involved in a controversial situation where he was accused of being less than fully truthful with a board that did not attempt to remove him?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Altman",
+    "sub_aspects": [
+      "who became a notable generative AI figure through association with ChatGPT",
+      "which AI leader supported a teenager's startup venture with funding or mentorship",
+      "who was accused of not being fully truthful to a board that kept him"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Altman.",
+      "answer_b": "Sam Altman.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Altman.",
+      "answer_b": "Sam Altman.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1992,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1969,
+      "fitness_start": 0.5840276867151261,
+      "fitness_end": 0.6022707492113113,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 214,
+    "question": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?",
+    "question_type": "inference_query",
+    "ground_truth": "Caesars Sportsbook",
+    "sub_aspects": [
+      "site:cbssports.com welcome bonus up to $1000 in bonus bets first losses",
+      "site:sportingnews.com NBA betting promotions welcome bonus first losses",
+      "Vermont new users same sign-up offer bridge online betting platform"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Caesars Sportsbook.",
+      "answer_b": "Caesars Sportsbook.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Caesars Sportsbook.",
+      "answer_b": "Caesars Sportsbook.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1991,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.6636450409889221,
+      "fitness_end": 0.6733736604452134,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 215,
+    "question": "Does 'The Guardian' article suggest that the efficiency of the press and command of space are essential measures of how 'the team' is functioning, while 'Essentially Sports' focuses on Aaron Judge's comments as a reflection of 'New York Yankees' internal team dynamics, indicating a difference in the aspects of team functioning being discussed?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Guardian article on press efficiency and command of space in team performance",
+      "Essentially Sports article on Aaron Judge comments about New York Yankees team dynamics",
+      "how press efficiency and command of space relate to internal team dynamics discussions"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Guardian article says the efficiency of the press and command of space are “the essential measure of how the team is functioning as a collective,” while the Essentially Sports Yankees article focuses on Aaron Judge’s comments in the context of the team’s internal situation and changes.",
+      "answer_b": "Yes. The Guardian article says the efficiency of the press, closing of angles, and command of space are “the essential measure of how the team is functioning as a collective.” The Essentially Sports Yankees article instead discusses internal team changes and roster strategy, including Gleyber Torres, as part of the Yankees’ 2024 reboot.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Guardian article says the efficiency of the press and command of space are “the essential measure of how the team is functioning as a collective,” while the Essentially Sports Yankees article focuses on Aaron Judge’s comments in the context of the team’s internal situation and changes.",
+      "answer_b": "Insufficient evidence. The provided excerpts do not show a Guardian article discussing “the efficiency of the press and command of space,” nor an Essentially Sports article about Aaron Judge’s comments and Yankees internal team dynamics.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1959,
+      "greedy_chunks": 22,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.532222518324852,
+      "fitness_end": 0.5385219007730484,
+      "generations": 42
+    }
+  },
+  {
+    "q_idx": 216,
+    "question": "Does the Sporting News article suggest that 'The Wolverines (Michigan football team)' have control over the rest of their season in a similar way to how the Yardbarker article indicates the 'Minnesota Wild' have control over scoring and high-danger chances during 5-on-5 play?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on Michigan football controlling its own season outcome",
+      "Yardbarker article on Minnesota Wild controlling scoring and high-danger chances at 5-on-5",
+      "bridge: compare whether both articles describe teams controlling their own results or play"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says that after the Ohio State game, “the Wolverines will play out the rest of the season on their terms,” which suggests Michigan has control over the rest of its season.",
+      "answer_b": "No. The Sporting News article says Michigan’s season is “far from over” and discusses uncertainty around Harbaugh, but it does not say the Wolverines have control over the rest of their season in the same way the Wild are described as controlling scoring and high-danger chances.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The Michigan article says “the story is far from over” and notes uncertainty about Harbaugh’s presence, so it does not suggest the Wolverines have control over the rest of their season in the same way the Wild are described as controlling scoring and high-danger chances.",
+      "answer_b": "No. The Sporting News article says Michigan’s season is “far from over” and discusses uncertainty around Harbaugh, but it does not say the Wolverines have control over the rest of their season in the same way the Wild are described as controlling scoring and high-danger chances.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1993,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1966,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5305727109313011,
+      "fitness_end": 0.5559053659439087,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 217,
+    "question": "Who, according to articles from The Verge and TechCrunch, is the individual that found managing FTX and Alameda Research challenging, allegedly used customer funds to buy out a competitor, and is accused by the prosecution of committing fraud for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge article on who found managing FTX and Alameda Research challenging",
+      "TechCrunch report alleging customer funds were used to buy out a competitor",
+      "bridge: prosecution accusation of fraud for personal gain against the same FTX executive"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1988,
+      "greedy_chunks": 19,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6136673480272293,
+      "fitness_end": 0.6231353223323822,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 218,
+    "question": "Do the articles from The Roar | Sports Writers Blog discussing The All Blacks' actions in the Rugby World Cup final and their previous encounters with Argentina both present The All Blacks as having effortlessly dominated in their gameplay, or do they portray different situations regarding The All Blacks' performance?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Roar article on All Blacks actions in Rugby World Cup final",
+      "The Roar article on All Blacks previous encounters with Argentina",
+      "compare whether both Roar articles portray All Blacks as effortlessly dominating gameplay"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "They portray different situations. The Rugby World Cup final article says the All Blacks fought in a “real arm wrestle” and were “within a whisker” of winning, while the Argentina article says Argentina were “absolutely pummeling” Paraguay and “playing champagne football,” not that the All Blacks effortlessly dominated. Evidence is insufficient to say both articles present the All Blacks as effortlessly dominant.",
+      "answer_b": "They portray different situations. The evidence says the All Blacks were under pressure, had to improve, and were not described as effortlessly dominating; one article notes Argentina had already beaten them before, while another says the All Blacks were “one very small step away from another World Cup final.”",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They portray different situations. The evidence says the All Blacks’ Rugby World Cup final was a “real arm wrestle” and they got “within a whisker” of winning, while the Argentina article notes the All Blacks had previously lost to Argentina in Christchurch and Sydney. This does not present effortless domination.",
+      "answer_b": "They portray different situations. The Rugby World Cup final article says the All Blacks fought in a “real arm wrestle” and were “within a whisker” of winning, while the Argentina article says Argentina were “absolutely pummeling” Paraguay and “playing champagne football,” not that the All Blacks effortlessly dominated. Evidence is insufficient to say both articles present the All Blacks as effortlessly dominant.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1997,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1961,
+      "fitness_start": 0.54807800501585,
+      "fitness_end": 0.5600823789834977,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 219,
+    "question": "Who is the individual whose trial, covered by both Fortune and TechCrunch, involves determining the truth behind actions that include fraud and conspiracy charges, and also involves allegations of permitting withdrawals from a trading account as long as they did not exceed the platform's total trading revenue, as reported by The Verge?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune article on fraud and conspiracy trial of a tech founder",
+      "TechCrunch coverage of the same defendant's trial and charges",
+      "The Verge report alleging withdrawals allowed up to platform trading revenue",
+      "bridge: identify the defendant linking fraud trial coverage with trading-account withdrawal allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1993,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1979,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1974,
+      "fitness_start": 0.5614923030138016,
+      "fitness_end": 0.5846183553338051,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 220,
+    "question": "Between the TechCrunch report on Sam Bankman-Fried's trial and the subsequent TechCrunch report on the allegations against him, was there a change in the portrayal of his actions related to the FTX situation?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch report on Sam Bankman-Fried's trial describing his FTX actions",
+      "TechCrunch report on allegations against Sam Bankman-Fried describing FTX misconduct",
+      "bridge: compare wording changes between the trial report and allegations report"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The later TechCrunch report portrays Bankman-Fried more directly as having committed fraud and misappropriated customer funds, whereas the earlier report presents the trial more generally as a case about what happened at FTX and the broader courtroom drama.",
+      "answer_b": "Yes. The later TechCrunch report portrays Bankman-Fried’s actions more negatively, describing FTX as a “fraud” and highlighting allegations of misappropriated customer funds, whereas the earlier report presents the trial more neutrally as a courtroom drama with opening statements and competing narratives.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The later TechCrunch report portrays Bankman-Fried’s actions more negatively, describing FTX as a “fraud” and highlighting allegations of misappropriated customer funds, whereas the earlier report presents the trial more neutrally as a courtroom drama with opening statements and competing narratives.",
+      "answer_b": "Yes. The TechCrunch trial report portrays Bankman-Fried’s actions as part of a “seething mass of scams” and says he blew up the lives of people close to him, while the later report on the allegations says the prosecution had built a strong, comprehensive case about his behavior at FTX and Alameda.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1977,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1971,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.6070810675621032,
+      "fitness_end": 0.6127572059631348,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 221,
+    "question": "Does the article from FOX News - Entertainment suggest that Arnold Schwarzenegger and Reese Witherspoon advocate for a similar parenting style, as opposed to the article from The Independent - Life and Style which discusses the issue of parental controls with Roblox?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "FOX News Entertainment article on Arnold Schwarzenegger and Reese Witherspoon parenting advice",
+      "The Independent Life and Style article about parental controls and Roblox safety",
+      "bridge: compare whether both articles discuss parents setting boundaries and monitoring children"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The FOX News article says Arnold Schwarzenegger and Reese Witherspoon are both “parent[ing] with tough love” and sharing “harsher parenting styles,” indicating a similar parenting approach. The Independent article instead focuses on Roblox parental controls and a hacked account.",
+      "answer_b": "Yes. The FOX News Entertainment article says Arnold Schwarzenegger and Reese Witherspoon both favor a tough-love, firmer parenting style focused on learning from failure. The Independent article is about Sarah Michelle Gellar criticizing Roblox’s parental controls after her son’s account was hacked.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The FOX News article says Arnold Schwarzenegger and Reese Witherspoon are both “parent[ing] with tough love” and sharing “harsher parenting styles,” indicating a similar parenting approach. The Independent article instead focuses on Roblox parental controls and a hacked account.",
+      "answer_b": "Yes. The FOX News Entertainment article says Arnold Schwarzenegger and Reese Witherspoon both share a tough-love parenting approach, while the Independent article is about Sarah Michelle Gellar criticizing Roblox over parental controls.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 2000,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1979,
+      "fitness_start": 0.5899608612060547,
+      "fitness_end": 0.5981217056512833,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 222,
+    "question": "Does the 'Fortune' article claim that Israel has halted supplies to Gaza, while the 'Business Today | Latest Stock Market And Economy News India' article suggests that a major attack on Israel requires intelligence support, indicating different aspects of the conflict involving Israel?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune article says Israel halted supplies to Gaza during conflict",
+      "Business Today article says major attack on Israel needs intelligence support",
+      "bridge between Gaza supply halt and intelligence-backed attack on Israel"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows the Fortune article says Israel stopped allowing deliveries of food, fuel, and other supplies to Gaza, while the Business Today article says a major attack against Israel could not happen without intelligence support.",
+      "answer_b": "Yes. The evidence shows the Fortune-related article says Israel’s blockade stopped food, fuel, and medical supplies from entering Gaza, while the Business Today article discusses Hamas’s surprise attack as an intelligence failure, highlighting a different aspect of the conflict.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows the Fortune article says Israel stopped allowing deliveries of food, fuel, and other supplies to Gaza, while the Business Today article says a major attack against Israel could not happen without intelligence support.",
+      "answer_b": "Yes. The Fortune article says Israel stopped allowing deliveries of food, fuel, and other supplies to Gaza, while the Business Today article describes the Hamas attack as a “great Mossad failure,” implying an intelligence lapse in Israel’s defense.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1995,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1980,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1979,
+      "fitness_start": 0.6366134807467461,
+      "fitness_end": 0.6436869472265243,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 223,
+    "question": "Between the report by Fortune on October 4, 2023, stating that Sam Bankman-Fried used Caroline Ellison as a front to have secret access to customer funds at Alameda Research, and the report by TechCrunch on October 6, 2023, claiming that Caroline Ellison took $14 billion from customers to repay debts to lenders under the instruction of Sam Bankman-Fried, is the portrayal of Sam Bankman-Fried's involvement in the misuse of customer funds consistent or inconsistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "Fortune October 4 2023 report on Sam Bankman-Fried using Caroline Ellison as front",
+      "TechCrunch October 6 2023 report on Caroline Ellison taking $14 billion from customers",
+      "evidence linking Sam Bankman-Fried's instructions to Alameda Research customer fund misuse"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Consistent. Both reports portray Sam Bankman-Fried as directing or using Caroline Ellison in the misuse of customer funds.",
+      "answer_b": "Consistent. Both reports portray Sam Bankman-Fried as directing or having access to the misuse of customer funds through Caroline Ellison and Alameda Research.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Consistent. Both reports portray Sam Bankman-Fried as directing or using Caroline Ellison in the misuse of customer funds.",
+      "answer_b": "Consistent. Both reports portray Sam Bankman-Fried as directing or using Caroline Ellison in the misuse of customer funds.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 2000,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1982,
+      "fitness_start": 0.5955557465553284,
+      "fitness_end": 0.6082715734839439,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 224,
+    "question": "Which individual, covered by both 'The Verge' and 'TechCrunch', is implicated in using customer funds for a buyout, faced challenges managing two companies due to rapid growth, and is accused of committing fraud for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge article accusing a startup founder of using customer funds for buyout",
+      "TechCrunch report on founder struggling to manage two companies after rapid growth",
+      "bridge: identify the same individual accused of fraud for personal gain in both reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1997,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1964,
+      "fitness_start": 0.5269546002149582,
+      "fitness_end": 0.5524396121501922,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 225,
+    "question": "Does 'The Sydney Morning Herald' suggest that the spending by US consumers is a significant factor in preventing the US economy from entering a recession, while also indicating that a slowdown in the US economy could prevent a recession, or do these claims align in their assessment of what is preventing a recession in the US economy?",
+    "question_type": "comparison_query",
+    "ground_truth": "Align",
+    "sub_aspects": [
+      "Sydney Morning Herald article on US consumer spending preventing recession",
+      "Sydney Morning Herald article on US economic slowdown avoiding recession",
+      "bridge: compare whether consumer spending or economic slowdown is cited as recession prevention",
+      "US economy recession risk factors discussed in Sydney Morning Herald reporting"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The claims align. The evidence says strong spending by US consumers has been “a bulwark keeping the economy out of a long-predicted recession,” and also that slower spending “may also dent what’s been a big driver keeping the US economy out of a recession.”",
+      "answer_b": "The claims align: the evidence says strong spending by US consumers has been “a big driver keeping the US economy out of a recession” and also “a bulwark keeping the economy out of a long-predicted recession.” It does not indicate that a slowdown in the US economy would prevent a recession.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The claims align. The evidence says strong spending by US consumers has been “a bulwark keeping the economy out of a long-predicted recession,” and also that slower spending “may also dent what’s been a big driver keeping the US economy out of a recession.”",
+      "answer_b": "The claims align: the evidence says strong spending by US households has been “a bulwark keeping the economy out of a long-predicted recession,” and also that a slowing US economy/cooling job market could reduce inflation pressure. It does not show a contradiction.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1974,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.5383805170655251,
+      "fitness_end": 0.5504395589232445,
+      "generations": 43
+    }
+  }
+]

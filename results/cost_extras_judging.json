@@ -1,0 +1,74 @@
+[
+  {
+    "area": "csml",
+    "kind": "bm25",
+    "ts": "2026-05-23 02:24:46",
+    "input_tokens": 202062,
+    "output_tokens": 29892,
+    "cost_usd": 5.2728,
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "matsci",
+    "kind": "bm25",
+    "ts": "2026-05-23 02:25:35",
+    "input_tokens": 208183,
+    "output_tokens": 31241,
+    "cost_usd": 5.4658,
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "csml",
+    "kind": "ablation_random_fitness",
+    "ts": "2026-05-23 02:28:23",
+    "input_tokens": 189645,
+    "output_tokens": 28847,
+    "cost_usd": 5.0082,
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "matsci",
+    "kind": "ablation_random_fitness",
+    "ts": "2026-05-23 02:29:43",
+    "input_tokens": 191852,
+    "output_tokens": 30191,
+    "cost_usd": 5.1421,
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "csml",
+    "kind": "ablation_no_subaspect",
+    "ts": "2026-05-23 02:29:51",
+    "input_tokens": 195933,
+    "output_tokens": 28679,
+    "cost_usd": 5.0899,
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "matsci",
+    "kind": "ablation_no_subaspect",
+    "ts": "2026-05-23 02:31:15",
+    "input_tokens": 200092,
+    "output_tokens": 30036,
+    "cost_usd": 5.2541,
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "csml",
+    "kind": "ablation_random_fitness_noconstraints",
+    "ts": "2026-05-23 02:57:30",
+    "input_tokens": 188697,
+    "output_tokens": 29054,
+    "cost_usd": 5.0095,
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "matsci",
+    "kind": "ablation_random_fitness_noconstraints",
+    "ts": "2026-05-23 02:59:08",
+    "input_tokens": 191749,
+    "output_tokens": 29858,
+    "cost_usd": 5.1156,
+    "model": "claude-opus-4-7"
+  }
+]

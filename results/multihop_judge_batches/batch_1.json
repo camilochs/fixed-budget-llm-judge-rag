@@ -1,0 +1,1081 @@
+[
+  {
+    "q_idx": 1,
+    "question": "Between the TechCrunch report on Epic Games' antitrust battle with Google published on November 6, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there consistency in reporting Google's engagement in anticompetitive behavior?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch November 6 2023 Epic Games Google antitrust report allegations",
+      "TechCrunch December 15 2023 Google class action antitrust suit allegations",
+      "bridge: compare both TechCrunch reports for claims of Google's anticompetitive behavior"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. In both TechCrunch reports, Google is described as engaging in anticompetitive behavior: the November 6 report says Epic aimed to prove Google engages in “anticompetitive behavior,” and the December 15 report cites Google’s “anticompetitive scheme.”",
+      "answer_b": "Yes. Both TechCrunch reports describe Google as engaging in anticompetitive behavior: the November 6 report says Epic aimed to prove Google’s anticompetitive behavior in Android app store and commission practices, and the December 15 report says the class action accused Google of anticompetitive behavior under antitrust law.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The November 6 TechCrunch report describes Epic’s antitrust battle over Google’s “monopoly” and “Google Play” practices, and the December 15 report says Google was sued in a class action antitrust suit citing harms to publishers’ bottom line from AI. Both reports frame Google as facing antitrust allegations, so the reporting is consistent in that sense.",
+      "answer_b": "Yes. In both TechCrunch reports, Google is described as engaging in anticompetitive behavior: the November 6 report says Epic aimed to prove Google engages in “anticompetitive behavior,” and the December 15 report cites Google’s “anticompetitive scheme.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1986,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6394105941057204,
+      "fitness_end": 0.6499005481600761,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 2,
+    "question": "Has the stance of the Federal Reserve on interest rates as reported by The Sydney Morning Herald changed between the article published on October 1, 2023, suggesting smaller future rate cuts, and the one from November 5, 2023, indicating a potential halt to rate increases?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sydney Morning Herald October 1 2023 article on Fed suggesting smaller future rate cuts",
+      "Sydney Morning Herald November 5 2023 article on Fed indicating a potential halt to rate increases",
+      "compare Federal Reserve interest-rate stance changes between the two Sydney Morning Herald articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. On October 1, 2023, The Sydney Morning Herald reported that the Fed had indicated it may cut interest rates next year by less than previously expected. By November 5, 2023, it reported that traders widely expected the Fed to hold rates steady and that officials had hinted the federal funds rate may already be at its peak, suggesting a possible halt to rate increases.",
+      "answer_b": "Yes. On October 1, the Fed was reported as signaling it may cut rates next year by less than previously expected, while on November 5 it was reported that Fed officials had hinted the federal funds rate may already be at its peak, with traders expecting the Fed to hold rates steady and potentially cut later.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The October 1 article says the Fed was expected to keep rates high and suggests only smaller future cuts, while the November 5 article says traders expected the Fed to hold rates steady and possibly start cutting later, indicating a potential halt to rate increases.",
+      "answer_b": "Yes. On October 1, the Fed was reported as signaling it may cut rates next year by less than previously expected, while on November 5 it was reported that Fed officials had hinted the federal funds rate may already be at its peak, with traders expecting the Fed to hold rates steady and potentially cut later.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1995,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.5867533519864083,
+      "fitness_end": 0.5946484565734863,
+      "generations": 24
+    }
+  },
+  {
+    "q_idx": 3,
+    "question": "What team was eliminated from European competitions after a loss at Old Trafford, as reported by both 'The Independent - Sports' and 'Sporting News'?",
+    "question_type": "inference_query",
+    "ground_truth": "Manchester United",
+    "sub_aspects": [
+      "The Independent Sports article reporting a team eliminated from European competitions at Old Trafford",
+      "Sporting News article describing the same Old Trafford European competition elimination",
+      "bridge: identify the team named in both reports as eliminated after losing at Old Trafford"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Manchester United were eliminated from European competitions after the loss at Old Trafford.",
+      "answer_b": "Manchester United.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Manchester United were eliminated from European competitions after the loss at Old Trafford.",
+      "answer_b": "Manchester United.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5730688408017158,
+      "fitness_end": 0.5844938635826111,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 4,
+    "question": "Between the report from The Roar | Sports Writers Blog on the All Blacks' performance published on October 18, 2023, and the report from The Roar | Sports Writers Blog on the All Blacks' mindset published on October 26, 2023, was there a change in the narrative regarding the team's focus and playing intentions?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Roar October 18 2023 All Blacks performance report focus and intentions",
+      "The Roar October 26 2023 All Blacks mindset report focus and intentions",
+      "compare October 18 and October 26 Roar All Blacks narrative shift"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The October 18 report says the All Blacks “play for themselves,” while the October 26 report says they are “very proud to be All Blacks” and “very proud to play for their country,” indicating a shift in the narrative toward team and country focus.",
+      "answer_b": "Yes. The October 18 report says the All Blacks were being defended after criticism, while the October 26 report explicitly frames the narrative as “the Springboks are playing for South Africa, the All Blacks are playing for themselves,” saying the final is “personal” for the men in black.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The October 18 report says the All Blacks’ World Cup final is “personal” for the men in black, while the October 26 report frames them as “playing for themselves” rather than for South Africa. This shows a shift in narrative toward emphasizing self-focused intentions.",
+      "answer_b": "Yes. The October 18 report says the All Blacks “play for themselves,” while the October 26 report says they are “very proud to be All Blacks” and “very proud to play for their country,” indicating a shift in the narrative toward team and country focus.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1970,
+      "greedy_chunks": 26,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1987,
+      "fitness_start": 0.5614841938018799,
+      "fitness_end": 0.5751977249979974,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 5,
+    "question": "Who is the individual under 30, previously reported by TechCrunch as the richest person with an intention to use wealth to prevent humanity's extinction, that is also alleged by the prosecution to have committed fraud for wealth and influence, and was mentioned in The Verge for advising a trader on withdrawal limits from a platform's revenue?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article naming the under-30 richest person aiming to prevent human extinction",
+      "prosecution allegation that the same individual committed fraud for wealth and influence",
+      "The Verge piece mentioning advice to a trader about withdrawal limits from platform revenue",
+      "bridge: identify the person linking TechCrunch wealth, fraud allegations, and Verge withdrawal advice"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1996,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1979,
+      "fitness_start": 0.539260396361351,
+      "fitness_end": 0.5608303353190423,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 6,
+    "question": "What is the name of the leading AI development company that is not only the creator behind ChatGPT and is planning to release GPT-4 with vision alongside GPT-4 Turbo API, but is also anticipated to champion an \"app store for AI\" as a key platform for AI tools and toys, as reported by TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "OpenAI",
+    "sub_aspects": [
+      "TechCrunch article predicting an app store for AI tools and toys",
+      "company behind ChatGPT planning GPT-4 with vision and GPT-4 Turbo API",
+      "bridge: leading AI company linking ChatGPT, GPT-4 vision, and AI app store"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "OpenAI",
+      "answer_b": "OpenAI",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "OpenAI",
+      "answer_b": "OpenAI",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1998,
+      "greedy_chunks": 19,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 19,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6626630544662475,
+      "fitness_end": 0.6760466367006303,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 7,
+    "question": "Who is the individual reported by TechCrunch to have offered $5 billion to a former President to avoid a re-run, pleaded not guilty to charges as per another TechCrunch article, is facing a criminal trial according to the same source, and was mentioned by The Verge as having difficulty managing two companies due to significant growth?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article about offering $5 billion to former President to avoid re-run",
+      "TechCrunch article where the same person pleaded not guilty and faces criminal trial",
+      "The Verge article about difficulty managing two companies due to significant growth",
+      "bridge: identify the entrepreneur linked to both TechCrunch legal coverage and Verge management challenges"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried (SBF)",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1980,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1975,
+      "fitness_start": 0.5087211683392525,
+      "fitness_end": 0.5333059489727021,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 8,
+    "question": "Has the focus of the 'Sporting News' on the interests of 'Bettors' in prop betting opportunities remained consistent between the report on FanDuel 'Prop Stars' picks for Chiefs-Jets Week 4 published on September 28, 2023, and the report on the best golf betting sites and apps published on October 13, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News FanDuel Prop Stars Chiefs-Jets Week 4 bettors prop picks September 28 2023",
+      "Sporting News best golf betting sites and apps bettors October 13 2023",
+      "how Sporting News frames bettors interests across prop betting and golf betting guides"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows Sporting News highlighted bettors’ interest in prop betting opportunities in both reports: the FanDuel “Prop Stars” piece focused on best bets and props, and the golf betting sites report also discusses betting options and live odds.",
+      "answer_b": "Yes. The evidence shows Sporting News discussed prop betting opportunities for bettors in both reports: the Sept. 28 FanDuel “Prop Stars” piece highlights special prop bets for Chiefs-Jets Week 4, and the Oct. 13 golf betting sites piece is about betting sites/apps, indicating continued bettor-focused coverage.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows Sporting News highlighted bettors’ interest in prop betting opportunities in both reports: the FanDuel “Prop Stars” piece focused on best bets and props, and the golf betting sites report also discusses betting options and live odds.",
+      "answer_b": "Yes. In both reports, Sporting News highlights betting opportunities for bettors through prop-style wagers: the Chiefs-Jets piece emphasizes “Prop Stars” prop bets, and the golf betting sites piece describes various betting options including live betting props.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 24,
+      "ga_tokens": 1970,
+      "greedy_chunks": 24,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.6632300227880478,
+      "fitness_end": 0.6700728431344032,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 9,
+    "question": "Does the TechCrunch article claim that Google's release of the Gemini Pro model was incomplete in comparison to the full Gemini Ultra model, while the TechCrunch article on anticompetitive behavior and The Verge article on app distribution both discuss Google's control over different aspects of their platform, with one addressing news content and ad revenue and the other focusing on app distribution and payment systems?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch Gemini Pro release described as incomplete versus Gemini Ultra",
+      "TechCrunch anticompetitive behavior article about Google controlling news content and ad revenue",
+      "The Verge app distribution article about Google controlling app distribution and payment systems"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch Gemini article says Google released only a “lite” Gemini Pro instead of the full Gemini Ultra, and the other articles discuss Google’s control over platform aspects: one about news content/ad revenue and anticompetitive effects, and the other about app distribution and payment systems.",
+      "answer_b": "Yes. The Gemini article says Google released only a “lite” version, Gemini Pro, and not the full Gemini Ultra model. The anticompetitive-behavior article discusses Google’s control over news content and ad revenue, while the app-distribution article focuses on app distribution and payment systems.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Gemini article says Google released only a “lite” version, Gemini Pro, and not the full Gemini Ultra model. The anticompetitive-behavior article discusses Google’s control over news content and ad revenue, while the app-distribution article focuses on app distribution and payment systems.",
+      "answer_b": "Yes. The TechCrunch Gemini article says Google released Gemini Pro and promised improvements, but it does not mention Gemini Ultra being the full model, so that part is not supported by the evidence. The anticompetitive-behavior TechCrunch article discusses Google’s control over news content and ad revenue, and The Verge article discusses app distribution and payment systems.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1996,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.6041133061051369,
+      "fitness_end": 0.6250232249498366,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 10,
+    "question": "Between the report by The Verge on Apple's defense of its Google Search deal published on September 26, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there a change in the portrayal of Google's business practices from a perspective of exclusivity to anticompetitive concerns?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge September 26 2023 Apple defense of Google Search deal exclusivity framing",
+      "TechCrunch December 15 2023 class action antitrust suit against Google anticompetitive allegations",
+      "how Google Search deal exclusivity connects to later antitrust concerns in reporting"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Verge report on September 26, 2023 describes Apple defending the Google Search deal by saying “There wasn’t a valid alternative,” which frames the deal in terms of exclusivity/default placement. The TechCrunch report on December 15, 2023 explicitly portrays Google’s business practices as “anticompetitive,” saying Google “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "answer_b": "Yes. The September 26 Verge report centers on Apple defending its Google Search deal, with the key issue being whether Apple had “a valid alternative,” which frames the deal as a default/exclusive arrangement. By December 15, the TechCrunch report explicitly describes Google’s conduct as “anticompetitive,” saying Google’s scheme causes “profound harm to competition.”",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The September 26, 2023 Verge report frames Apple’s Google Search deal as having “no valid alternative,” which suggests exclusivity/necessity. By December 15, 2023, the TechCrunch report explicitly describes a class action antitrust suit against Google, shifting the portrayal toward anticompetitive concerns.",
+      "answer_b": "Yes. The Verge report on September 26, 2023 describes Apple defending the Google Search deal by saying “There wasn’t a valid alternative,” which frames the deal in terms of exclusivity/default placement. The TechCrunch report on December 15, 2023 explicitly portrays Google’s business practices as “anticompetitive,” saying Google “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1970,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1968,
+      "fitness_start": 0.6653538078069687,
+      "fitness_end": 0.6717680394649506,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 11,
+    "question": "After The Sydney Morning Herald reported on October 1st that Treasury yields increased, did The Age report a relaxation of bond yields when Wall Street rebounded, indicating a change or consistency in the behavior of Treasury yields?",
+    "question_type": "temporal_query",
+    "ground_truth": "Change",
+    "sub_aspects": [
+      "Sydney Morning Herald October 1 Treasury yields increased report",
+      "The Age Wall Street rebounded bond yields relaxed report",
+      "compare Treasury yield behavior across Sydney Morning Herald and The Age"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The Age reported a relaxation of bond yields when Wall Street rebounded. It said Treasury yields “pushed lower” and “decline in bond yields is the key driver today,” indicating a change from the earlier increase.",
+      "answer_b": "The Age reported a relaxation of bond yields when Wall Street rebounded. Evidence says yields “eased” and “fell,” so this indicates a change from the earlier increase in Treasury yields.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The Age reported a relaxation of bond yields when Wall Street rebounded. It said Treasury yields “pushed lower” and “decline in bond yields is the key driver today,” indicating a change from the earlier increase.",
+      "answer_b": "The Age reported a **relaxation of bond yields** when Wall Street rebounded, indicating a **change** from the earlier increase in Treasury yields.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1999,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1971,
+      "fitness_start": 0.5570633351802825,
+      "fitness_end": 0.5700370326638222,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 12,
+    "question": "Does the Sporting News article suggest that a single victory for Michigan's football team could have a similar impact on their season as the loss to the Browns had on the Chicago Bears' playoff hopes, with both teams facing important upcoming games?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News article on Michigan football needing one victory for season impact",
+      "Chicago Bears playoff hopes after loss to the Browns in Sporting News",
+      "bridge: compare how a single game result affects postseason chances for both teams"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says Michigan’s win over Ohio State meant the story was “far from over” and that the Wolverines would “play out the rest of the season on their terms,” but it does not compare that victory to the Bears’ playoff-impacting loss to the Browns or suggest a similar effect on Michigan’s season.",
+      "answer_b": "No. The evidence says Michigan’s win over Penn State kept it on track for the showdown with Ohio State and that the season’s stakes remain high, but it does not compare that victory to the Bears’ loss to the Browns or say it had a similar impact on Michigan’s season.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says Michigan’s win over Ohio State means the Wolverines will “play out the rest of the season on their terms,” but it does not compare that impact to the Bears’ loss or say a single Michigan victory would have a similar effect on playoff hopes.",
+      "answer_b": "No. The evidence says Michigan’s win over Penn State kept it on track for the showdown with Ohio State and that the season’s stakes remain high, but it does not compare that victory to the Bears’ loss to the Browns or say it had a similar impact on Michigan’s season.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1960,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5685305163264275,
+      "fitness_end": 0.5876293703913689,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 13,
+    "question": "Did both the report from The Independent - Life and Style published on October 30, 2023, stating Taylor Swift's withdrawal from her tour schedule, and the report from The Independent - Life and Style published on December 6, 2023, revealing her secrecy about her relationship with Travis Kelce, indicate no change in the narrative regarding her personal life and professional commitments?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Independent Life and Style October 30 2023 Taylor Swift tour withdrawal report",
+      "The Independent Life and Style December 6 2023 Taylor Swift Travis Kelce secrecy report",
+      "evidence linking Taylor Swift's personal life secrecy to professional tour commitments"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided evidence shows the December 6 report says Swift discussed when her relationship with Travis Kelce started, but it does not provide the October 30 report about her tour withdrawal or enough detail to compare whether both reports indicated no change in the narrative about her personal life and professional commitments.",
+      "answer_b": "Insufficient evidence. The provided sources do not include the October 30, 2023 report about Swift’s withdrawal from her tour schedule, so I can’t determine whether both reports indicate no change in the narrative.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided evidence includes the December 6, 2023 report about Swift’s relationship with Travis Kelce, but it does not include the October 30, 2023 report about her withdrawal from her tour schedule, so I can’t determine whether both reports indicated no change in the narrative.",
+      "answer_b": "Insufficient evidence. The provided evidence shows the December 6 report says Swift discussed when her relationship with Travis Kelce started, but it does not provide the October 30 report about her tour withdrawal or enough detail to compare whether both reports indicated no change in the narrative about her personal life and professional commitments.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1977,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6270406767725945,
+      "fitness_end": 0.6400576069951057,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 14,
+    "question": "Does the CBSSports.com article report Kenneth Walker III sustaining an injury during a game, similarly to how the Sporting News article reports injuries for Tee Higgins, Noah Brown, Treylon Burks, and Kadarius Toney preventing their participation in Week 12?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "CBSSports.com Kenneth Walker III article injury during game details",
+      "Sporting News Week 12 article Tee Higgins Noah Brown Treylon Burks Kadarius Toney injuries",
+      "bridge: compare whether both articles describe player injuries affecting game participation"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The CBSSports.com article says Kenneth Walker III “took four carries against the Rams before leaving with an oblique injury” and was ruled doubtful to return.",
+      "answer_b": "Yes. The CBSSports.com article says Kenneth Walker III suffered an oblique injury during Week 11 after taking four carries and leaving the game.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The CBSSports.com article says Kenneth Walker III “suffered an oblique injury in Week 11,” which indicates he sustained an injury during a game.",
+      "answer_b": "Yes. The CBSSports.com article says Kenneth Walker III suffered an oblique injury during Week 11 after taking four carries and leaving the game.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1998,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.57304597645998,
+      "fitness_end": 0.583586972951889,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 15,
+    "question": "Which company, covered by 'The Verge' for defending its choice of a default search engine and its store policies, and by 'Engadget' for focusing on new chipsets at an upcoming event, is also known for making products with an emphasis on user privacy?",
+    "question_type": "inference_query",
+    "ground_truth": "Apple",
+    "sub_aspects": [
+      "The Verge article defending a company’s default search engine and store policies",
+      "Engadget article about a company focusing on new chipsets at an upcoming event",
+      "bridge: company known for privacy-focused products matching both Verge and Engadget coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Apple",
+      "answer_b": "Apple",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Apple",
+      "answer_b": "Apple",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1996,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.57169788479805,
+      "fitness_end": 0.596126252412796,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 16,
+    "question": "Who is the individual associated with a plan to establish an expert board for FTX, as reported by the 'Cnbc | World Business News Leader', and is also the subject of allegations by the prosecution, as per 'TechCrunch', regarding instructing the transfer of $14 billion from customers to repay debts and committing fraud for personal gain, while simultaneously having pleaded not-guilty to multiple charges of fraud and conspiracy?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "CNBC report on plan to establish an expert board for FTX",
+      "TechCrunch prosecution allegations that Sam Bankman-Fried ordered $14 billion customer transfers",
+      "bridge: identify the FTX figure linked to both expert board plan and fraud allegations",
+      "Sam Bankman-Fried pleaded not guilty to multiple fraud and conspiracy charges"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1995,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1981,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.5692789167165756,
+      "fitness_end": 0.5789276212453842,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 17,
+    "question": "Which company, covered by The Verge for exclusively focusing on games for their store, by Polygon for making around 300 updates to a specific hardware since its launch, and by Engadget for announcing the immediate availability of a new OLED product starting November 16th at 1pm ET, is responsible for these developments?",
+    "question_type": "inference_query",
+    "ground_truth": "Valve",
+    "sub_aspects": [
+      "The Verge company article about exclusively focusing on games for its store",
+      "Polygon article about around 300 updates to a specific hardware since launch",
+      "Engadget announcement of immediate availability for a new OLED product starting November 16th 1pm ET",
+      "bridge the Verge, Polygon, and Engadget reports to identify the same company"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Valve",
+      "answer_b": "Valve",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Valve",
+      "answer_b": "Valve.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1969,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1967,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5714822709560394,
+      "fitness_end": 0.5998478174209595,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 18,
+    "question": "Which company, discussed in articles from TechCrunch and The Verge, is associated with creating an AI model that claims to meet or exceed the performance of generative models like OpenAI's GPT-3.5 and GPT-4, and is also involved in a legal case where its victory depends on the market definition potentially impacting news publishers' revenues through its business practices?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch article naming company behind AI model rivaling GPT-3.5 and GPT-4",
+      "The Verge article on company lawsuit where market definition affects news publishers' revenue",
+      "bridge: company linked to both frontier AI model claims and antitrust legal dispute"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google.",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google.",
+      "answer_b": "Google. The evidence says Google’s Gemini was claimed to meet or exceed models like OpenAI’s GPT-4, and Google is also involved in the legal case affecting news publishers’ revenues through its AI/search business practices.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1968,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1977,
+      "fitness_start": 0.5943627893924713,
+      "fitness_end": 0.605683907866478,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 19,
+    "question": "Between the report by Fortune on Sam Bankman-Fried's involvement with Adam Yedidia and Caroline Ellison published on October 4, 2023, and the report by TechCrunch on the allegations against Sam Bankman-Fried published after, is there consistency in the portrayal of Sam Bankman-Fried's actions related to the fraud allegations?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune October 4 2023 report on Sam Bankman-Fried, Adam Yedidia, and Caroline Ellison",
+      "TechCrunch report on allegations against Sam Bankman-Fried after October 4 2023",
+      "compare whether both reports portray Bankman-Fried as directing or enabling fraud"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence consistently portrays Sam Bankman-Fried as involved in the fraud allegations: the October 4 report says witnesses testified against him, and later evidence says Ellison gave “damning evidence” tying him to the conspiracy to take FTX customer funds and that he was aware of fake balance sheets.",
+      "answer_b": "Yes. Both reports portray Sam Bankman-Fried as involved in the fraud allegations, with evidence tying him to customer-fund misuse and fake balance sheets.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence consistently portrays Sam Bankman-Fried as involved in the fraud allegations: the October 4 report says witnesses testified against him, and later evidence says Ellison gave “damning evidence” tying him to the conspiracy to take FTX customer funds and that he was aware of fake balance sheets.",
+      "answer_b": "Yes. The evidence consistently portrays Sam Bankman-Fried as involved in the fraud allegations, with reports describing him as tied to the conspiracy to take FTX customer funds and as having presided over or orchestrated fraud.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1980,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1980,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6174422264099121,
+      "fitness_end": 0.6256656020879745,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 20,
+    "question": "Which company is depicted as an antagonist in a legal case reported by The Verge, is not planning new measures for its video platform according to TechCrunch, and is accused of harming news publishers’ revenues through anticompetitive practices as per another TechCrunch article?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "The Verge legal case article naming the company as antagonist",
+      "TechCrunch article saying the company is not planning new measures for its video platform",
+      "TechCrunch article accusing the company of harming news publishers' revenues through anticompetitive practices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google.",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google.",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1977,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1972,
+      "fitness_start": 0.5526941791176796,
+      "fitness_end": 0.5587512373924255,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 21,
+    "question": "Does the 'Fortune' article suggest that the foundation of FTX's success is the same as the 'TechCrunch' articles' implication that Sam Bankman-Fried's actions were based on fraudulent intentions?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "what Fortune article says was the foundation of FTX's success",
+      "what TechCrunch articles imply about Sam Bankman-Fried's fraudulent intentions",
+      "how FTX success foundation relates to alleged fraudulent intent in reporting"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows the Fortune article describes FTX as having a “good liquidation system” and being “innovative” and “successful,” while the TechCrunch articles explicitly say Bankman-Fried “knowingly committed fraud,” “stole billions,” and that FTX was “a fraud from the start.”",
+      "answer_b": "No. The evidence says FTX’s success was tied to Bankman-Fried’s founding and rapid growth of the exchange, while the TechCrunch articles say the prosecution alleged he knowingly committed fraud and the SEC alleged FTX was a fraud “from the start.” The Fortune article does not, by itself, state that FTX’s success was founded on fraudulent intentions.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune article says FTX’s success was built on “scams” and “old-fashioned embezzlement,” which aligns with the TechCrunch articles’ implication that Bankman-Fried acted with fraudulent intent.",
+      "answer_b": "Yes. The evidence shows the Fortune article describes FTX as having a “good liquidation system” and being “innovative” and “successful,” while the TechCrunch articles explicitly say Bankman-Fried “knowingly committed fraud,” “stole billions,” and that FTX was “a fraud from the start.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1981,
+      "greedy_chunks": 20,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1942,
+      "fitness_start": 0.6047543078660964,
+      "fitness_end": 0.6091486930847168,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 22,
+    "question": "Who is the individual whose trial is imminent, according to TechCrunch, and is alleged to have instructed the transfer of $14 billion from customers to lenders, claimed an inability to manage the rapid expansion of his crypto exchange and a related trading firm as reported by The Verge, and is accused by the prosecution of committing fraud for personal gain, as mentioned in multiple TechCrunch articles?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article naming the crypto executive whose trial is imminent",
+      "The Verge report on instructing transfer of $14 billion from customers to lenders",
+      "BRIDGE: prosecution alleges fraud for personal gain in the same crypto exchange case"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1995,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5579191133379936,
+      "fitness_end": 0.5718287631869317,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 23,
+    "question": "Who is the individual that TechCrunch did not refer to as the white horse of crypto, who has pleaded not-guilty to fraud and conspiracy charges, and is alleged by the prosecution to have committed fraud for wealth, power, and influence?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article calling someone the white horse of crypto",
+      "news report on pleaded not-guilty fraud and conspiracy charges",
+      "prosecutors alleging fraud motivated by wealth power and influence"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1992,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1966,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1964,
+      "fitness_start": 0.5115674167871476,
+      "fitness_end": 0.5413299769163132,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 24,
+    "question": "Between the report from The Verge on Apple's defense of its Google Search deal published on September 26, 2023, and the class action antitrust suit against Google reported by TechCrunch, was there no change in the portrayal of Google's business practices related to competition and market dominance?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Verge September 26 2023 Apple defense of Google Search deal",
+      "TechCrunch class action antitrust suit against Google competition market dominance",
+      "how both reports portray Google’s market power and competitive practices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows Google was portrayed as facing antitrust allegations in both reports, but it does not provide enough information to compare whether there was “no change” in that portrayal between them.",
+      "answer_b": "No. The evidence shows a continued portrayal of Google’s business practices as anticompetitive and tied to market dominance, including claims about Google’s “monopolistic grip,” “anticompetitive scheme,” and deals to make Google the default search engine.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The Verge report portrays Google’s search deal as something Apple defended by saying “There wasn’t a valid alternative,” while the TechCrunch report describes Google’s conduct as having “anticompetitive effects” that cause “profound harm to competition” and a “democratic free press.”",
+      "answer_b": "No. The evidence shows a continued portrayal of Google’s business practices as anticompetitive and tied to market dominance, including claims about Google’s “monopolistic grip,” “anticompetitive scheme,” and deals to make Google the default search engine.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1992,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1973,
+      "fitness_start": 0.6550903409719466,
+      "fitness_end": 0.660286298394203,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 25,
+    "question": "Between the report from The Age on Google's manipulation of Search to maximize ad revenue published on October 22, 2023, and the report from TechCrunch on the class action antitrust suit against Google citing AI’s harms to news publishers' bottom line published on December 15, 2023, was there consistency in the portrayal of Google's business practices affecting other companies' revenues?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age October 22 2023 Google Search manipulation maximize ad revenue report",
+      "TechCrunch December 15 2023 class action antitrust suit AI harms news publishers revenue",
+      "Google business practices portrayed as harming other companies' revenues in both reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both reports portray Google’s business practices as harming other companies’ revenues: The Age says Google manipulates Search to maximize ad revenue, and TechCrunch says Google’s conduct and AI harms news publishers’ bottom line by siphoning off content, readers, and ad revenue.",
+      "answer_b": "Yes. Both reports portray Google’s business practices as harming other companies’ revenues: The Age says Google manipulates Search to maximize ad revenue, and TechCrunch says Google “siphons off” news publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. Both reports portray Google as using its business practices in ways that harm other companies’ revenues: The Age report says Google manipulates Search to maximize ad revenue, while the TechCrunch report says Google’s practices siphon off news publishers’ content, readers, and ad revenue and cites AI’s harms to their bottom line.",
+      "answer_b": "Yes. Both reports portray Google’s business practices as harming other companies’ revenues: The Age says Google manipulates Search to maximize ad revenue, and TechCrunch says Google’s conduct and AI harms news publishers’ bottom line by siphoning off content, readers, and ad revenue.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1984,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.603544756770134,
+      "fitness_end": 0.6204130113124847,
+      "generations": 49
+    }
+  }
+]

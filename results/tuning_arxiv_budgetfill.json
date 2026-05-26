@@ -1,0 +1,27 @@
+{
+  "best_trial": 21,
+  "tuning_win_rate": 0.6904761904761905,
+  "test_win_rate_tuned": 0.45454545454545453,
+  "test_win_rate_manual": 0.6153846153846154,
+  "best_params": {
+    "alpha": 0.6640500361984778,
+    "beta": 0.16533439856820437,
+    "gamma": 0.14873073443947868,
+    "delta": 0.14614235070114337,
+    "population_size": 30,
+    "elite_fraction": 0.28223242575863544,
+    "mutant_fraction": 0.11418467901137289,
+    "elite_inherit_prob": 0.7591055249042857,
+    "min_similarity": 0.13445998424360442,
+    "redundancy_threshold": 0.7771850968306857,
+    "min_clusters": 4
+  },
+  "n_trials": 30,
+  "split": {
+    "tuning": 50,
+    "test": 50,
+    "final": 100
+  },
+  "corpus": "arxiv_chunks",
+  "questions": "multihop_200"
+}

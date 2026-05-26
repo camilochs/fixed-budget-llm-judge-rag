@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Answer Quality Evaluation</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: Georgia, serif;
+    background: #f5f4f0;
+    color: #1a1a1a;
+    min-height: 100vh;
+  }
+
+  /* ── Setup screen ── */
+  #setup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+  }
+  #setup h1 { font-size: 1.6rem; margin-bottom: 1rem; }
+  #setup p  { color: #555; margin-bottom: 2rem; max-width: 480px; text-align: center; line-height: 1.6; }
+  #setup input {
+    padding: .7rem 1rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 280px;
+    margin-bottom: 1rem;
+  }
+  #setup button {
+    padding: .8rem 2rem;
+    background: #2e4057;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  #setup button:hover { background: #3d5473; }
+
+  /* ── Main eval screen ── */
+  #app { display: none; }
+
+  header {
+    background: #2e4057;
+    color: white;
+    padding: .8rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  header .title { font-size: 1rem; font-weight: bold; }
+  header .progress-text { font-size: .9rem; opacity: .85; }
+
+  .progress-bar {
+    height: 4px;
+    background: #ddd;
+  }
+  .progress-fill {
+    height: 100%;
+    background: #66a182;
+    transition: width .3s;
+  }
+
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 6rem;
+  }
+
+  .question-box {
+    background: white;
+    border-left: 4px solid #2e4057;
+    padding: 1.2rem 1.5rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 1rem;
+  }
+  .question-box h2 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: #888; margin-bottom: .6rem; }
+  .question-box p  { font-size: 1.05rem; line-height: 1.65; }
+
+  .aspects-toggle {
+    font-size: .85rem;
+    color: #2e4057;
+    cursor: pointer;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    text-decoration: underline;
+  }
+  .aspects-box {
+    background: #eef2f7;
+    border-radius: 6px;
+    padding: .9rem 1.2rem;
+    margin-bottom: 1.5rem;
+    display: none;
+  }
+  .aspects-box ul { padding-left: 1.2rem; }
+  .aspects-box li { margin-bottom: .4rem; font-size: .9rem; line-height: 1.5; }
+
+  .answers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    margin-bottom: 1.8rem;
+  }
+  @media (max-width: 700px) { .answers { grid-template-columns: 1fr; } }
+
+  .answer-card {
+    background: white;
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+    padding: 1.2rem 1.4rem;
+    transition: border-color .2s;
+  }
+  .answer-card h3 {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: #888;
+    margin-bottom: .8rem;
+  }
+  .answer-card p {
+    font-size: .92rem;
+    line-height: 1.7;
+    white-space: pre-wrap;
+  }
+
+  .verdict-row {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .verdict-row button {
+    padding: .9rem 2rem;
+    font-size: 1rem;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    transition: all .15s;
+    min-width: 140px;
+  }
+  .btn-a    { background: #66a182; color: white; }
+  .btn-a:hover { background: #559170; }
+  .btn-tie  { background: white; color: #555; border-color: #ccc; }
+  .btn-tie:hover { border-color: #999; }
+  .btn-b    { background: #66a182; color: white; }
+  .btn-b:hover { background: #559170; }
+
+  /* ── Done screen ── */
+  #done {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+    text-align: center;
+  }
+  #done h1 { font-size: 1.8rem; margin-bottom: 1rem; }
+  #done p  { color: #555; margin-bottom: 2rem; line-height: 1.6; max-width: 420px; }
+  #done button {
+    padding: .8rem 2rem;
+    background: #2e4057;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  #done button:hover { background: #3d5473; }
+</style>
+</head>
+<body>
+
+<!-- ── Setup ── -->
+<div id="setup">
+  <h1>Answer Quality Evaluation</h1>
+  <p>You will see 30 questions, each with two answers (A and B). Your task is to judge which answer is better, or mark them as a tie.</p>
+  <input id="evaluator-name" type="text" placeholder="Your name" autocomplete="off">
+  <button onclick="startEval()">Start evaluation</button>
+</div>
+
+<!-- ── Main app ── -->
+<div id="app">
+  <header>
+    <span class="title">Answer Quality Evaluation</span>
+    <span class="progress-text" id="progress-text">1 / 30</span>
+  </header>
+  <div class="progress-bar">
+    <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+  </div>
+  <main>
+    <div class="question-box">
+      <h2>Question</h2>
+      <p id="question-text"></p>
+    </div>
+    <span class="aspects-toggle" onclick="toggleAspects()">▶ Show evaluation aspects</span>
+    <div class="aspects-box" id="aspects-box">
+      <ul id="aspects-list"></ul>
+    </div>
+    <div class="answers">
+      <div class="answer-card">
+        <h3>Answer A</h3>
+        <div id="answer-a"></div>
+      </div>
+      <div class="answer-card">
+        <h3>Answer B</h3>
+        <div id="answer-b"></div>
+      </div>
+    </div>
+    <div class="verdict-row">
+      <button class="btn-a" onclick="record('A')">A is better</button>
+      <button class="btn-tie" onclick="record('tie')">Tie / Cannot decide</button>
+      <button class="btn-b" onclick="record('B')">B is better</button>
+    </div>
+  </main>
+</div>
+
+<!-- ── Done ── -->
+<div id="done">
+  <h1>All done — thank you!</h1>
+  <p>Your 30 evaluations have been saved. If sending by email, please download the backup file below.</p>
+  <button onclick="downloadResults()">Download results (JSON)</button>
+</div>
+
+<script>
+// ── Minimal markdown renderer ─────────────────────────────────────────────
+function md(text) {
+  return text
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*(.+?)\*/g, "<em>$1</em>")
+    .replace(/`(.+?)`/g, "<code>$1</code>")
+    .replace(/\n/g, "<br>");
+}
+
+// ── Config ────────────────────────────────────────────────────────────────
+// Paste your Google Apps Script deployment URL here after setup:
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzpetIy5UKRlpT1Xd_p5LLBHy4YrLEf_GV525cNhd8lO3qJMfq1pASB2IBpo6bT952L1g/exec";
+
+// ── State ─────────────────────────────────────────────────────────────────
+let pairs    = [];
+let results  = [];
+let current  = 0;
+let evalName = "";
+let domain   = "";
+
+// ── Init ──────────────────────────────────────────────────────────────────
+const params = new URLSearchParams(location.search);
+domain = params.get("domain") || "csml";
+
+async function startEval() {
+  const nameInput = document.getElementById("evaluator-name").value.trim();
+  if (!nameInput) { alert("Please enter your name."); return; }
+  evalName = nameInput;
+
+  const res = await fetch(`data_${domain}.json`);
+  if (!res.ok) { alert("Could not load evaluation data. Check the domain parameter."); return; }
+  pairs = await res.json();
+
+  document.getElementById("setup").style.display = "none";
+  document.getElementById("app").style.display   = "block";
+  showPair(0);
+}
+
+// ── Render ────────────────────────────────────────────────────────────────
+function showPair(idx) {
+  const p = pairs[idx];
+  document.getElementById("question-text").textContent = p.question;
+  document.getElementById("answer-a").innerHTML        = md(p.answer_a);
+  document.getElementById("answer-b").innerHTML        = md(p.answer_b);
+
+  const ul = document.getElementById("aspects-list");
+  ul.innerHTML = (p.sub_aspects || []).map(a => `<li>${a}</li>`).join("");
+
+  // Reset aspects toggle
+  document.getElementById("aspects-box").style.display = "none";
+  document.querySelector(".aspects-toggle").textContent = "▶ Show evaluation aspects";
+
+  const pct = (idx / pairs.length) * 100;
+  document.getElementById("progress-fill").style.width = pct + "%";
+  document.getElementById("progress-text").textContent = `${idx + 1} / ${pairs.length}`;
+}
+
+function toggleAspects() {
+  const box = document.getElementById("aspects-box");
+  const tog = document.querySelector(".aspects-toggle");
+  const open = box.style.display === "block";
+  box.style.display = open ? "none" : "block";
+  tog.textContent   = (open ? "▶" : "▼") + " Show evaluation aspects";
+}
+
+// ── Record verdict ────────────────────────────────────────────────────────
+async function record(verdict) {
+  const pair = pairs[current];
+  const entry = {
+    domain,
+    evaluator: evalName,
+    q_idx:     pair.q_idx,
+    verdict,               // "A", "B", or "tie"
+    timestamp: new Date().toISOString(),
+  };
+  results.push(entry);
+
+  // Fire-and-forget POST (don't block navigation on failure)
+  if (APPS_SCRIPT_URL !== "PASTE_YOUR_APPS_SCRIPT_URL_HERE") {
+    fetch(APPS_SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify(entry),
+    }).catch(() => {}); // silently ignore network errors; local backup covers it
+  }
+
+  current++;
+  if (current < pairs.length) {
+    showPair(current);
+  } else {
+    document.getElementById("app").style.display  = "none";
+    document.getElementById("done").style.display = "flex";
+  }
+}
+
+// ── Download backup ───────────────────────────────────────────────────────
+function downloadResults() {
+  const blob = new Blob([JSON.stringify(results, null, 2)], { type: "application/json" });
+  const url  = URL.createObjectURL(blob);
+  const a    = document.createElement("a");
+  a.href     = url;
+  a.download = `human_eval_${domain}_${evalName.replace(/\s+/g, "_")}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>

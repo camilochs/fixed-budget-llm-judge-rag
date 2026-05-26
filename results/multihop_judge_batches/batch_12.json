@@ -1,0 +1,1079 @@
+[
+  {
+    "q_idx": 276,
+    "question": "Did CBSSports.com change its reporting on the performance of Jessica Andrade by November 11, 2023, stating she has suffered two submission losses during her current three-fight winning streak?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "CBSSports.com Jessica Andrade November 11 2023 article wording on performance",
+      "Jessica Andrade fight record current three-fight winning streak and submission losses",
+      "bridge between CBSSports reporting and Jessica Andrade UFC record statistics"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says Andrade had lost her three most recent fights, all by stoppage, and that she had four submission losses in her career, two during her current three-fight skid. It does not say she was on a three-fight winning streak.",
+      "answer_b": "No. The evidence says Jessica Andrade had lost her three most recent fights, all by stoppage, and that two of her four submission losses came during her current three-fight skid. It does not say she was on a three-fight winning streak.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says Andrade had lost her three most recent fights, all by stoppage, and that she had four submission losses in her career, two during her current three-fight skid. It does not say she was on a three-fight winning streak.",
+      "answer_b": "No. The evidence says Jessica Andrade had lost her three most recent fights, all by stoppage, and that two of her four career submission losses came during her current three-fight skid. It does not say she was on a three-fight winning streak.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1972,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5519256427884102,
+      "fitness_end": 0.5692666649818421,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 277,
+    "question": "Does the TechCrunch article suggest that Google is engaging in anticompetitive behavior towards news publishers, while the article from The Verge implies that Google has the capability to resolve issues, and another TechCrunch article claims that Google has no plans to implement additional measures on YouTube, indicating differing levels of responsibility or initiative attributed to Google by each source?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article accusing Google of anticompetitive behavior toward news publishers",
+      "The Verge article showing Google can resolve the issue through available action",
+      "TechCrunch article stating Google has no plans for additional YouTube measures"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch article says Google is accused of “anticompetitive behavior” that “siphons off” publishers’ content, readers, and ad revenue. The Verge piece says Google has the ability to address issues, and another TechCrunch article says Google has “no plans” to add more measures on YouTube.",
+      "answer_b": "Yes. The TechCrunch article says Google is accused of “anticompetitive behavior” toward news publishers and “siphon[ing] off” their content, readers, and ad revenue. The Verge evidence says Google/YouTube is investing in AI-powered technology to protect creators and police content, implying capability to address issues. The YouTube-related evidence says YouTube is “content to avoid the debate” and profit “from afar,” which suggests no added measures.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch article says Google is accused of “anticompetitive behavior” toward news publishers and “siphon[ing] off” their content, readers, and ad revenue. The Verge evidence says Google/YouTube is investing in AI-powered technology to protect creators and police content, implying capability to address issues. The YouTube-related evidence says YouTube is “content to avoid the debate” and profit “from afar,” which suggests no added measures.",
+      "answer_b": "Yes, partly. The evidence shows:\n\n- The TechCrunch news-publisher lawsuit says Google is accused of “anticompetitive behavior” that “siphons off” publishers’ content, readers, and ad revenue, and that AI tools worsen the harm.\n- The Verge evidence says Google has “little incentive to improve its products” without competition, but it does not clearly say Google has the capability to resolve the issue.\n- The YouTube evidence says YouTube is “content to avoid the debate” and “simply profit off of it,” but it does not explicitly say Google has no plans to implement additional measures.\n\nSo the evidence supports differing levels of responsibility/initiative being attributed to Google, but not exactly in the way stated.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1987,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1973,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.597534054517746,
+      "fitness_end": 0.6117707818746567,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 278,
+    "question": "Who is the under-30 individual once likened to a legendary investor, faced allegations of fraud in a trial covered by The Verge, and was reported by TechCrunch to have offered a significant sum to prevent a presidential re-run, all while struggling to manage the rapid expansion of a cryptocurrency exchange?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "which under-30 crypto founder was compared to Warren Buffett",
+      "The Verge trial coverage alleging fraud against that crypto founder",
+      "TechCrunch report on offering money to stop a presidential rerun",
+      "how the founder's exchange struggled with rapid expansion and management"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1980,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1976,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.533167476952076,
+      "fitness_end": 0.5490453630685806,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 279,
+    "question": "Did the article from The Verge defending Apple's Google Search deal suggest that there were valid alternatives to Google for search engine services, while the other article from The Verge about the public and media's understanding of search engines imply a satisfaction with the public's knowledge of how search engines work?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Verge article defending Apple's Google Search deal mentions valid search alternatives",
+      "The Verge article on public and media understanding says people know how search engines work",
+      "bridge between Apple's Google Search deal and public understanding of search engines"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Verge article says Cue testified that “there still isn’t” a valid alternative to Google, and that Apple picks Google because it’s “the best.” The other article evidence does not show satisfaction with the public’s knowledge of how search engines work.",
+      "answer_b": "No. The Verge article says Apple’s Cue stated “there wasn’t a valid alternative to Google at the time” and “He said there still isn’t one,” so it does not suggest valid alternatives. The other article says Google’s search results are “more difficult to manipulate” and that people have a “suspicion” about Google, but it does not clearly imply satisfaction with the public’s knowledge of how search engines work.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The Verge article says Apple’s Cue stated “there wasn’t a valid alternative to Google at the time” and “He said there still isn’t one,” so it does not suggest valid alternatives. The other article says Google’s search results are “more difficult to manipulate” and that people have a “suspicion” about Google, but it does not clearly imply satisfaction with the public’s knowledge of how search engines work.",
+      "answer_b": "No. The evidence says Apple argued in court that “there wasn’t a valid alternative” to Google and that showing users unfamiliar search engines would be a bad user experience. The other Verge article says people often accept foul play on Google’s part and that search results are more accurate and harder to manipulate, but it does not say the public’s knowledge of how search engines work is satisfactory.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.652914646267891,
+      "fitness_end": 0.6583593383431434,
+      "generations": 25
+    }
+  },
+  {
+    "q_idx": 280,
+    "question": "Which individual, featured in articles by The Verge and Fortune, is alleged to have used their position to both persuade a former Jane Street colleague to join his trading and development ventures and to inappropriately utilize customer funds, actions that are now central to fraud allegations discussed in TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge article identifying the former Jane Street trader behind trading and development ventures",
+      "Fortune article describing allegations of persuading a former Jane Street colleague to join his ventures",
+      "TechCrunch fraud allegations involving misuse of customer funds and the same individual"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1953,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.5245271235704423,
+      "fitness_end": 0.5365156576037406,
+      "generations": 23
+    }
+  },
+  {
+    "q_idx": 281,
+    "question": "Who, after a period of injury affecting his participation in the MLS playoffs with Inter Miami, is also recognized for influencing the integration of emerging talents into Argentina's forward line as observed in a World Cup qualifying match covered by Sporting News?",
+    "question_type": "inference_query",
+    "ground_truth": "Lionel Messi",
+    "sub_aspects": [
+      "which Inter Miami player missed MLS playoffs after an injury period",
+      "Sporting News World Cup qualifier article on Argentina forward line emerging talents",
+      "player recognized for influencing Argentina's integration of emerging forwards in that match"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Lionel Messi.",
+      "answer_b": "Lionel Messi.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Lionel Messi.",
+      "answer_b": "Lionel Messi.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1981,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.5954869329929352,
+      "fitness_end": 0.6179756373167038,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 282,
+    "question": "Does the 'Sporting News' article suggest that the Seattle Seahawks are currently on a losing streak, in contrast to the 'Essentially Sports' article which discusses the Houston Astros having had a successful streak prior to their controversy?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on Seattle Seahawks current losing streak status",
+      "Essentially Sports article on Houston Astros successful streak before controversy",
+      "bridge between Seahawks losing streak and Astros successful streak comparison"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says the Seahawks come into the game on a “troubling losing streak,” while the Essentially Sports article says the Astros were “well into establishing a streak of successful years” before the controversy.",
+      "answer_b": "Yes. The Sporting News article says the Seahawks are “desperately looking to snap losing streaks” and that they’ve been “reeling even worse, losing four straight.” In contrast, the Essentially Sports article says the Astros were “well into establishing a streak of successful years” before the controversy.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article says the Seahawks are “just about hanging on by a thread” at 6-7 and need a win, which suggests they are struggling rather than on a winning streak. The Essentially Sports metadata only identifies an article about the Astros’ 2017 cheating controversy; it does not provide evidence of a successful streak prior to that controversy.",
+      "answer_b": "Yes. The Sporting News article says the Seahawks come into the game on a “troubling losing streak,” while the Essentially Sports article says the Astros were “well into establishing a streak of successful years” before the controversy.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1993,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.5833860725164413,
+      "fitness_end": 0.5934153750538826,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 283,
+    "question": "Does the TechCrunch article suggest that Amazon's large language model (LLM) is not trained on kids' responses, while The Age article raises concerns about TikTok's pixel collecting data without consent?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article statement about Amazon LLM not trained on kids' responses",
+      "The Age article concerns about TikTok pixel collecting data without consent",
+      "bridge between AI training data privacy and social media tracking consent"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch article says Amazon is “not training its LLM on kids’ answers” and that the content is pre-reviewed. The Age article says TikTok’s pixel can scrape data from form fields or search boxes before “I consent” is ticked, raising privacy concerns about data collection without consent.",
+      "answer_b": "Yes. The TechCrunch article says Amazon is “not training its LLM on kids’ answers” and that the experience follows classic Alexa’s data handling policies. The Age article raises privacy concerns about TikTok’s pixel, including “lack of transparency” and “disregard for consent requirements.”",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch article says Amazon is “not training its LLM on kids’ answers” and that the content is pre-reviewed. The Age article says TikTok’s pixel can scrape data from form fields or search boxes before “I consent” is ticked, raising privacy concerns about data collection without consent.",
+      "answer_b": "Yes. The TechCrunch evidence says Amazon is “not training its LLM on kids’ answers,” and The Age evidence says TikTok’s tracking pixel can collect data, with tests finding email addresses and phone numbers were sent only after consent to privacy policies.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1985,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.6108927980065346,
+      "fitness_end": 0.628068707883358,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 284,
+    "question": "Does 'The New York Times' article suggest that Connor Bedard has the potential to dominate in the NHL due to his performance in junior hockey, while the 'Yardbarker' article credits Dean Evason with developing several players into NHL stalwarts, indicating a difference in the factors contributing to NHL success?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "New York Times article on Connor Bedard's junior hockey dominance and NHL potential",
+      "Yardbarker article on Dean Evason developing players into NHL stalwarts",
+      "bridge between junior hockey performance and coaching development as NHL success factors"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The New York Times article says Bedard’s junior performance showed he could “control a game and dominate a game in junior,” indicating he’d be able to do that in the NHL at some point. The other article says Dean Evason helped guide several future NHL stalwarts in the Predators organization, crediting his development role.",
+      "answer_b": "Yes. The New York Times article says Bedard’s junior performance “indicated he was going to be able to” dominate in the NHL, while the Yardbarker article says Dean Evason helped develop several players into NHL stalwarts.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The New York Times article says Bedard’s junior performance “indicated he was going to be able to” dominate in the NHL, while the Yardbarker article says Dean Evason helped develop several players into NHL stalwarts.",
+      "answer_b": "Yes. The New York Times article says Bedard’s junior performance showed he could “control a game and dominate a game in junior,” indicating NHL potential. The Yardbarker article says Dean Evason helped guide several players into NHL stalwarts, crediting development/coaching as a factor in NHL success.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1975,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1960,
+      "fitness_start": 0.5800951048731804,
+      "fitness_end": 0.5914070889353752,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 285,
+    "question": "Does the 'FOX News - Lifestyle' article featuring Pastor Jesse Bradley suggest that faith in God holds a different value for America's future compared to the value of God depicted in the 'Polygon' article discussing 'Preacher (comic book and TV adaptation)'?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "FOX News Lifestyle Pastor Jesse Bradley article on faith in God and America’s future",
+      "Polygon Preacher comic book and TV adaptation article describing God’s value",
+      "compare how faith in God is framed as future hope versus narrative theme"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The FOX News article says faith in God is “essential to America’s future” and that “what really matters is that it is written on our hearts,” while the *Preacher* article says the story starts with the assumption that “God is real, and has walked out on the job,” which presents God as absent rather than as a guiding force for a nation’s future.",
+      "answer_b": "Yes. The FOX News article says trust in God is “essential to America’s future” and that God should be written “on our hearts,” while the Polygon article evidence is not provided here, so a direct comparison of God’s value in that article cannot be made from the supplied evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The FOX News article says faith in God is “essential to America’s future” and that “what really matters is that it is written on our hearts,” while the *Preacher* article says the story starts with the assumption that “God is real, and has walked out on the job,” which presents God as absent rather than as a guiding force for a nation’s future.",
+      "answer_b": "Yes. The FOX News article says faith in God is “essential to America’s future” and more valuable than “money, technology and entertainment,” while the Polygon article evidence does not provide any comparable statement about God’s value for America’s future. Evidence is insufficient to compare the two directly beyond that.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1988,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1974,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6057805955410004,
+      "fitness_end": 0.613010811805725,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 286,
+    "question": "Between the Sporting News report on NBA betting sites and apps published on October 2, 2023, and the Sporting News report on line shopping in sports betting published on November 6, 2023, was the portrayal of how sportsbooks operate in terms of profit-making consistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News October 2 2023 NBA betting sites apps sportsbooks profit wording",
+      "Sporting News November 6 2023 line shopping sports betting sportsbooks profit wording",
+      "bridge: compare whether both Sporting News articles describe sportsbooks as profit-making businesses"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both reports portray sportsbooks as operating to protect profitability: the NBA betting sites report says state-regulated platforms ensure bettors receive fair odds, while the line shopping report says sportsbooks set odds using oddsmakers and adjust lines based on betting patterns and other factors to manage risk and balance their book.",
+      "answer_b": "Yes. Both portray sportsbooks as profit-driven operators that manage odds/lines to protect profitability and balance betting action. The NBA betting report says sportsbooks offer promos and betting options, while the line-shopping report explicitly says sportsbooks move lines or odds to even out betting on both sides so they can earn the built-in profit.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows a consistent portrayal: sportsbooks operate by setting odds/lines through oddsmakers or copied lines, and bettors can shop lines to find better odds, while sportsbooks adjust lines based on betting patterns, liabilities, and other factors.",
+      "answer_b": "Yes. Both reports portray sportsbooks as operating to protect profitability: the NBA betting sites report says state-regulated platforms ensure bettors receive fair odds, while the line shopping report says sportsbooks set odds using oddsmakers and adjust lines based on betting patterns and other factors to manage risk and balance their book.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1998,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1965,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6252054423093796,
+      "fitness_end": 0.6348404109477996,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 287,
+    "question": "Between the report by FOX News - Health on October 1st, 2023, stating that '97% of kids use their device during school hours and beyond, with study participants using TikTok for nearly two hours per day on average', and the article from TechCrunch on October 2nd, 2023, discussing 'Vivek Ramaswamy's difficulty in making headway on TikTok with young users', is there consistency in the portrayal of the significant use of TikTok among young people?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "FOX News Health October 1 2023 report on kids using TikTok nearly two hours daily",
+      "TechCrunch October 2 2023 article on Vivek Ramaswamy struggling to reach young TikTok users",
+      "evidence connecting heavy TikTok use among kids with politicians' difficulty engaging young audiences"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both pieces portray TikTok as widely used by young people: the FOX News Health report says study participants used TikTok for nearly two hours per day on average, and the TechCrunch article refers to TikTok as a platform with young users, though it notes Ramaswamy is struggling to gain traction with them.",
+      "answer_b": "Yes. Both sources portray TikTok as heavily used by young people: the FOX News Health report says study participants used TikTok for nearly two hours per day on average, and the TechCrunch article refers to TikTok’s young users and Ramaswamy’s difficulty gaining traction with them.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. Both pieces portray TikTok as widely used by young people: the FOX News Health report says study participants used TikTok for nearly two hours per day on average, and the TechCrunch article refers to TikTok as a platform with young users, though it notes Ramaswamy is struggling to gain traction with them.",
+      "answer_b": "Yes. Both pieces portray TikTok as widely used by young people: the FOX News report says kids use their devices during school hours and beyond, with TikTok used for nearly two hours per day on average, and the TechCrunch article shows young users are active enough on TikTok to engage with and comment on Vivek Ramaswamy’s account.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1973,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1970,
+      "fitness_start": 0.6462222203612327,
+      "fitness_end": 0.6518810510635376,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 288,
+    "question": "Does the 'Advanced Science News' article suggest that 'rechargeable battery alternatives' are being improved for stability and safety, while 'The Guardian' article implies that 'Snapchat' is contributing to a lack of safety, despite both discussing safety-related issues?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Advanced Science News rechargeable battery alternatives improved stability and safety",
+      "The Guardian Snapchat contributing to lack of safety article",
+      "bridge safety-related improvements in battery alternatives versus safety concerns in social media"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Advanced Science News article says research aims to improve the stability and safety of rechargeable battery alternatives, while the Guardian article says Snapchat “creates an aura of safety” around a dangerous activity and “perpetuated this crisis.”",
+      "answer_b": "Yes. The Advanced Science News article says research aims to improve the stability and safety of rechargeable battery alternatives, while The Guardian article says Snapchat’s platform facilitated drug purchases that killed children, implying a lack of safety.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Advanced Science News article says research aims to improve the stability and safety of rechargeable battery alternatives, while The Guardian article says Snapchat’s platform facilitated drug purchases that killed children, implying a lack of safety.",
+      "answer_b": "Yes. The Advanced Science News article says rechargeable zinc iodine batteries have advantages of being “safer” and “more friendly to the environment,” suggesting improved stability and safety. The Guardian article says Snapchat’s features “facilitate” drug sales and that the platform’s design encourages “nefarious activity,” implying a lack of safety.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1963,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1966,
+      "fitness_start": 0.5596999317407608,
+      "fitness_end": 0.575023228675127,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 289,
+    "question": "Between the report by FOX News - Health on 'People engaging in virtual interactions' due to the COVID-19 pandemic and the article by Polygon on the 'Dungeons & Dragons campaign' moving to virtual online play, is the trend of virtual engagement for activities typically done in person consistent or inconsistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "FOX News Health report on people engaging in virtual interactions during COVID-19",
+      "Polygon article about a Dungeons & Dragons campaign moving to virtual online play",
+      "bridge: compare whether both reports describe in-person activities shifting to virtual engagement"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Consistent. The evidence shows that during COVID-19, work, social life, doctors’ appointments, and even intimate relationships “went virtual” [17], and Polygon notes a Dungeons & Dragons campaign moving to virtual online play [13]. Both describe in-person activities shifting to virtual engagement.",
+      "answer_b": "Consistent. Both pieces describe activities that were typically done in person shifting to virtual online formats, especially during the COVID-19 pandemic.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Consistent. The evidence shows both reports describe activities that were typically done in person shifting to virtual interactions during the pandemic.",
+      "answer_b": "Consistent. The evidence shows that during COVID-19, work, social life, doctors’ appointments, and even intimate relationships “went virtual” [17], and Polygon notes a Dungeons & Dragons campaign moving to virtual online play [13]. Both describe in-person activities shifting to virtual engagement.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1942,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.5581032156944276,
+      "fitness_end": 0.5667024716734886,
+      "generations": 27
+    }
+  },
+  {
+    "q_idx": 290,
+    "question": "Did the Federal Reserve change its stance on basing its interest rate decisions on incoming economic data after The Sydney Morning Herald reported on it before October 1, 2023, and did their influence on global financial markets differ from what The Sydney Morning Herald highlighted in a subsequent report?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sydney Morning Herald report before October 1 2023 on Fed data-dependent rate decisions",
+      "Federal Reserve later statement on basing interest rate decisions on incoming economic data",
+      "BRIDGE: compare Fed policy stance changes with Sydney Morning Herald reporting timeline",
+      "Sydney Morning Herald subsequent report on Fed influence on global financial markets"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says the Fed “has insisted it will make upcoming decisions on interest rates based on what incoming data say about the economy” and that “nothing in Thursday’s inflation report should sway the Fed one way or the other” ([9], [12]). It also says the Fed’s high rates, yields, and inflation were central to global market moves ([17]), which is consistent with the later report rather than showing a different influence.",
+      "answer_b": "Insufficient evidence to determine whether the Federal Reserve changed its stance on basing rate decisions on incoming economic data. The evidence does show The Sydney Morning Herald later highlighted Fed officials saying rates may already be at a peak and that the Fed would hold steady, but it does not provide enough to compare any change in stance or to assess whether their influence on global financial markets differed between the two reports.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence to determine whether the Federal Reserve changed its stance on basing rate decisions on incoming economic data. The evidence does show The Sydney Morning Herald later highlighted Fed officials saying rates may already be at a peak and that the Fed would hold steady, but it does not provide enough to compare any change in stance or to assess whether their influence on global financial markets differed between the two reports.",
+      "answer_b": "No evidence shows the Federal Reserve changed its stance; it was reported to still base upcoming rate decisions on incoming data. The Sydney Morning Herald later highlighted that the Fed “matters more than other central banks” and that weak US data is “the only game-changer for markets,” but the evidence does not show a change in the Fed’s stance or a clear difference in influence beyond that reporting.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1981,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1971,
+      "fitness_start": 0.5658150374889374,
+      "fitness_end": 0.5754815712571144,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 291,
+    "question": "Between the TechCrunch report on Sam Bankman-Fried's trial and the subsequent report by the same source on the prosecution's allegations against him, was there consistency in the portrayal of the charges he is facing?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch report on Sam Bankman-Fried's trial describing the charges",
+      "TechCrunch report on prosecution's allegations against Sam Bankman-Fried",
+      "compare whether both TechCrunch articles portray the same charges consistently"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows consistent portrayal: Sam Bankman-Fried was described as facing serious fraud-related charges in both reports, including wire fraud and conspiracy, with the prosecution alleging he lied and stole billions from victims.",
+      "answer_b": "Yes. The TechCrunch report describes the trial as involving allegations that Bankman-Fried committed fraud, and the later TechCrunch report says the prosecution alleges he lied about consumer protection and about FTX segregating customer assets from its own assets. Both portray the charges as centered on fraud and false statements.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch report describes the trial as involving allegations that Bankman-Fried committed fraud, and the later TechCrunch report says the prosecution alleges he lied about consumer protection and about FTX segregating customer assets from its own assets. Both portray the charges as centered on fraud and false statements.",
+      "answer_b": "Yes. Both reports portray the charges as serious fraud-related allegations against Sam Bankman-Fried. The TechCrunch report says the trial featured “pointed allegations,” and the later report says the prosecution had put together a “strong, comprehensive indictment” of his behavior at FTX and Alameda.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1988,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1973,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1975,
+      "fitness_start": 0.6018293797969818,
+      "fitness_end": 0.6090967953205109,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 292,
+    "question": "Does the TechCrunch article suggest that Meta is maintaining the same approach to content moderation in response to the Israel-Hamas war compared to Elon Musk's approach to content moderation on his platforms following Hamas attacks, as reported by TechCrunch?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch article on Meta's content moderation response to Israel-Hamas war",
+      "TechCrunch report on Elon Musk's content moderation after Hamas attacks",
+      "compare whether Meta and Musk maintained similar moderation approaches during the conflict"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says Meta made “some changes” in light of the Israel-Gaza events and is prioritizing livestreaming checks, while X under Musk had its content moderation teams and processes gutted and relied more on crowdsourced opinions.",
+      "answer_b": "No. The evidence says Meta made changes in response to the Israel-Hamas war, including prioritizing livestreaming checks, setting up a special operations center with Arabic and Hebrew speakers, and taking feedback from local partners. The X article says Musk replaced formal content moderation with crowdsourced opinions and gutted moderation teams. The evidence does not suggest Meta is maintaining the same approach.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says Meta made changes in response to the Israel-Hamas war, including prioritizing livestreaming checks on Facebook and Instagram and watching for Hamas use of those tools [1][16]. By contrast, TechCrunch reports Musk’s X replaced a formal content moderation function with crowdsourced opinions and had gutted moderation teams and processes [6][17].",
+      "answer_b": "No. The evidence says Meta made “some changes” in light of the Israel-Gaza events and is prioritizing livestreaming checks, while X under Musk had its content moderation teams and processes gutted and relied more on crowdsourced opinions.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6079805955290793,
+      "fitness_end": 0.6188406854867936,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 293,
+    "question": "After TechCrunch reported on the shutdown of Pebble, the Twitter alternative previously known as T2, on October 24, 2023, did the role of social media as highlighted by FOX News - Health in the \"Save Lucas\" campaign by The Goeller family on December 9, 2023, remain consistent or inconsistent with the importance of social media's role as mentioned in the TechCrunch article?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "TechCrunch October 24 2023 Pebble shutdown article social media importance",
+      "FOX News Health December 9 2023 Save Lucas campaign social media role",
+      "compare social media importance in TechCrunch Pebble article and Save Lucas campaign"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence to determine. The TechCrunch article says Pebble’s founders saw social media as at an “inflection point” and important for users seeking a new Twitter-like platform, but there is no evidence here about FOX News - Health’s “Save Lucas” campaign or how it described social media’s role.",
+      "answer_b": "Insufficient evidence to determine. The TechCrunch evidence says social media was “a really important turning point for the role that social media plays in our lives,” but there is no evidence here about FOX News - Health’s “Save Lucas” campaign or how it described social media’s role.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence to determine a comparison with the FOX News - Health “Save Lucas” campaign. The TechCrunch evidence says Pebble’s founders saw social media as “an inflection point” and “a really important turning point,” but there is no evidence here about the FOX News campaign’s view of social media.",
+      "answer_b": "Insufficient evidence to determine. The TechCrunch article says Pebble’s founders saw social media as at an “inflection point” and important for users seeking a new Twitter-like platform, but there is no evidence here about FOX News - Health’s “Save Lucas” campaign or how it described social media’s role.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1984,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6192884415388107,
+      "fitness_end": 0.6272880047559738,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 294,
+    "question": "Who is the individual facing a trial covered by TechCrunch, once compared to Warren Buffet by some but not by TechCrunch, who claimed to be overwhelmed by the growth of a company leading to mismanagement, and is accused by the prosecution of committing fraud for personal gain, as reported by both TechCrunch and The Verge?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch trial coverage of a founder accused of fraud for personal gain",
+      "The Verge report on the same trial and prosecution allegations",
+      "company founder said growth overwhelmed him causing mismanagement, compared to Warren Buffett by others"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1989,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1971,
+      "fitness_start": 0.528653259575367,
+      "fitness_end": 0.5491185471415521,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 295,
+    "question": "Does the article from The Age suggest a different public perception of Google's behavior compared to the TechCrunch articles' portrayal of Google's actions and their impact on the market and news publishers?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age article's portrayal of public perception of Google's behavior",
+      "TechCrunch articles describing Google's actions and their impact on market and publishers",
+      "bridge: compare public perception in The Age with TechCrunch's market and publisher impact framing"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Age article suggests public suspicion that Google may manipulate search results or queries for ad revenue and that people are willing to accept foul play on Google’s part. The TechCrunch articles portray Google more directly as using its market power and AI/search products in anticompetitive ways that harm competition and news publishers, including shifting traffic away from publishers and “starving the free press.”",
+      "answer_b": "Yes. The Age article suggests Google search results are “objectively more accurate,” “more useful,” and “more difficult to manipulate” [16], while the TechCrunch articles portray Google as using its dominance in ways that harm others—such as manipulating search queries for ad revenue [10], shaping what users see [11], and hurting news publishers’ traffic and revenue through AI and anticompetitive practices [3][18][20].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Age article suggests people are willing to suspect foul play and privacy/data misuse by Google, while the TechCrunch-related evidence portrays Google more as a company facing criticism for poor product quality, market power, and anticompetitive effects on news publishers and the broader market.",
+      "answer_b": "Yes. The Age article suggests Google search results are “objectively more accurate,” “more useful,” and “more difficult to manipulate” [16], while the TechCrunch articles portray Google as using its dominance in ways that harm others—such as manipulating search queries for ad revenue [10], shaping what users see [11], and hurting news publishers’ traffic and revenue through AI and anticompetitive practices [3][18][20].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1997,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.601429033279419,
+      "fitness_end": 0.6108229890465736,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 296,
+    "question": "After the report by The Age on October 22, 2023, claiming that Google manipulates Search to maximise ad revenue, and the subsequent report by TechCrunch on November 6, 2023, regarding Epic Games' antitrust battle with Google over app distribution and payment processing markets, did TechCrunch maintain consistency in its reporting on December 15, 2023, when discussing a class action antitrust suit against Google by a news publisher?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age October 22 2023 report alleging Google Search manipulation for ad revenue",
+      "TechCrunch November 6 2023 Epic Games antitrust battle with Google app distribution payments",
+      "TechCrunch December 15 2023 class action antitrust suit by news publisher against Google"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. TechCrunch continued reporting on Google antitrust issues on December 15, 2023, covering a class action suit by a news publisher alleging harm from Google’s anticompetitive scheme.",
+      "answer_b": "Yes. On December 15, 2023, TechCrunch again reported an antitrust suit against Google, this time by news publishers, citing harms to their bottom line and Google’s AI/data practices. This is consistent with its earlier reporting that Google faced antitrust battles over app distribution/payment processing and broader anticompetitive conduct.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence to determine whether TechCrunch maintained consistency on December 15, 2023. The provided evidence shows TechCrunch reported on Google-related antitrust issues in both the Epic case and the news publisher suit, but it does not explicitly compare its reporting stance or consistency across those dates.",
+      "answer_b": "Yes. TechCrunch continued reporting on Google antitrust issues on December 15, 2023, covering a class action suit by a news publisher alleging harm from Google’s anticompetitive scheme.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1982,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1968,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.619604179263115,
+      "fitness_end": 0.6378478541970254,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 297,
+    "question": "Did the 'Sporting News' fail to report on the U.S. men's national team's friendly match against Ghana before 'The Roar | Sports Writers Blog' reported on Tasmania's second win over Sydney this season?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News article or absence about U.S. men's national team friendly vs Ghana",
+      "The Roar Sports Writers Blog article on Tasmania's second win over Sydney",
+      "publication dates linking Sporting News Ghana coverage and The Roar Tasmania win report"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article about the USMNT vs Germany is dated before The Roar’s Tasmania win article, so it also predates any later Sporting News report on the USMNT friendly against Ghana. Evidence is insufficient to confirm the Ghana report specifically.",
+      "answer_b": "Yes. The Sporting News USA squad for October friendlies article was published on 2023-10-04, while The Roar Tasmania win article was published later on 2023-12-24.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News USA squad for October friendlies article was published on 2023-10-04, while The Roar Tasmania win article was published later on 2023-12-24.",
+      "answer_b": "Yes. The evidence shows Sporting News reported on the USMNT friendlies vs Germany and Ghana on 2023-10-04, while The Roar | Sports Writers Blog reported on Tasmania’s second win over Sydney on 2023-12-24.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1982,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.5724585339426994,
+      "fitness_end": 0.5837214335799217,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 298,
+    "question": "Does 'The New York Times' article suggest that Emma Hayes is committed to her current role at Chelsea for the remainder of the season, in contrast to the 'Sporting News' article which discusses Graham Potter's tenure at Chelsea as being unsuccessful?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "New York Times article on Emma Hayes staying at Chelsea this season",
+      "Sporting News article describing Graham Potter's unsuccessful Chelsea tenure",
+      "bridge: Chelsea managerial commitment versus unsuccessful coaching tenure comparison"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The New York Times article says Hayes “will remain exclusively with Chelsea through the end of their WSL campaign and the Champions League season” and “will not work with the U.S. in international windows,” indicating she is committed to Chelsea for the rest of the season.",
+      "answer_b": "Yes. The New York Times article says Hayes “will remain exclusively with Chelsea through the end of their WSL campaign and the Champions League season,” indicating she is committed to Chelsea for the rest of the season.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The New York Times article says Hayes “will remain exclusively with Chelsea through the end of their WSL campaign and the Champions League season,” indicating she is committed to Chelsea for the rest of the season.",
+      "answer_b": "Yes. The New York Times evidence says Chelsea announced Emma Hayes was leaving “at the end of the season,” which implies she would remain in her role through the rest of the season. The Sporting News evidence, by contrast, says Graham Potter’s time at Chelsea “crashed and burned,” describing it as unsuccessful.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1992,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.6107761695981025,
+      "fitness_end": 0.6333397477865219,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 299,
+    "question": "Does the TechCrunch article suggest that app rankings are increasingly dominated by Chinese-based companies, while the report from Cnbc | World Business News Leader indicates that U.S. companies are facing new restrictions on technology sales to China?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article on app rankings dominated by Chinese-based companies",
+      "CNBC report on new U.S. restrictions on technology sales to China",
+      "bridge between Chinese app dominance and U.S.-China technology trade restrictions"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch evidence says “apps from Chinese-based companies have taken over spots previously held by U.S.” and Temu was the most-downloaded iPhone app in the U.S. in 2023. The CNBC evidence says the Biden administration has restricted U.S. companies from selling high-end tech, especially semiconductors, to Chinese companies.",
+      "answer_b": "Yes. The TechCrunch article says apps from Chinese-based companies have taken over spots previously held by U.S. firms, and the CNBC report says the Biden administration has restricted U.S. companies from selling high-end tech, primarily semiconductors, to Chinese companies.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch evidence says Temu, a Chinese firm, was the No. 1 most-downloaded iPhone app in the U.S. in 2023, and notes that U.S. consumers “haven’t sworn off Chinese apps.” The CNBC evidence says the Biden administration has restricted U.S. companies from selling high-end tech, especially semiconductors, to Chinese companies.",
+      "answer_b": "Yes. The TechCrunch evidence says “apps from Chinese-based companies have taken over spots previously held by U.S.” and Temu was the most-downloaded iPhone app in the U.S. in 2023. The CNBC evidence says the Biden administration has restricted U.S. companies from selling high-end tech, especially semiconductors, to Chinese companies.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1979,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1970,
+      "fitness_start": 0.5990954786539078,
+      "fitness_end": 0.6040066257119179,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 300,
+    "question": "What are the entities that not only provide introductory incentives to attract users but also modify their betting options for events and player awards based on news and public sentiment, as reported by the Sporting News?",
+    "question_type": "inference_query",
+    "ground_truth": "Sportsbooks",
+    "sub_aspects": [
+      "Sporting News article on sportsbooks offering introductory incentives to attract users",
+      "Sporting News article on sportsbooks changing betting lines for events and player awards",
+      "bridge: sportsbooks adjust event and player award odds based on news and public sentiment"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The evidence points to **sportsbooks**. They offer **introductory bonuses/promotions** to attract users, and they also **adjust odds/lines** for events and player awards based on **betting patterns, news, and public perception**.",
+      "answer_b": "The Sporting News reports that **sportsbooks** do this. Specifically, examples in the evidence include **BetMGM, Caesars Sportsbook, BetRivers, ESPN Bet, and Fanatics**. They offer introductory bonuses/promos and set or adjust betting lines/odds based on news, betting patterns, and public perception.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The Sporting News reports that **sportsbooks** do this. Specifically, examples in the evidence include **BetMGM, Caesars Sportsbook, BetRivers, ESPN Bet, and Fanatics**. They offer introductory bonuses/promos and set or adjust betting lines/odds based on news, betting patterns, and public perception.",
+      "answer_b": "The entities are **sportsbooks**. They offer introductory incentives like **welcome bonuses, deposit matches, bonus bets, and first-bet offers**, and they also **adjust betting lines/odds based on news, betting patterns, and public perception**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1972,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.6360352694988252,
+      "fitness_end": 0.6492949441075325,
+      "generations": 35
+    }
+  }
+]

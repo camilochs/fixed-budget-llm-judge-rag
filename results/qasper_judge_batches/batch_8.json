@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 176,
+    "question": "What are previous state of the art results?",
+    "ground_truth": "For Named entity the maximum precision was 66.67%, and the average 62.58%, same values for Recall was 55.97% and 50.33%, and for F1 57.14% and 55.64%. Where for Nominal Mention had maximum recall of 74.48% and average of 73.67%, Recall had values of 54.55% and 53.7%,  and F1 had values of  62.97% and 62.12%. Finally the Overall F1 score had maximum value of 59.11% and average of 58.77%",
+    "paper_title": "Integrating Boundary Assembling into a DNN Framework for Named Entity Recognition in Chinese Social Media Text",
+    "ga_vs_greedy": {
+      "answer_a": "The provided evidence does not specify what the previous state-of-the-art results were. It only says the authors compare their model against the current state of the art and report relative improvement “of upto 10%” for Nepali NER, but no exact prior SOTA scores are given in the evidence chunks ([1], [36]).",
+      "answer_b": "The evidence is **insufficient** to identify specific previous state-of-the-art results.\n\nWhat the paper evidence does show is that several studies **compare against state-of-the-art or prior methods**, for example:\n- “compare the performance of our model against the current state-of-the-art” [1]\n- “with state-of-the-art models” [7]\n- “holds the state-of-the-art” [21]\n- “compare with previous works” [22]\n- “outperforms the cQA-2017 best system” [41]\n\nHowever, **no actual numerical state-of-the-art results are provided in the evidence chunks** for the question asked.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence does not specify what the previous state-of-the-art results were. It only says the authors compare their model against the current state of the art and report relative improvement “of upto 10%” for Nepali NER, but no exact prior SOTA scores are given in the evidence chunks ([1], [36]).",
+      "answer_b": "The evidence does not specify what the “previous state of the art results” were. It only says that the authors compare their model against the current state of the art and evaluate early warning signs [1], but no actual prior SOTA numbers or results are provided in the evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 36,
+      "ga_tokens": 1996,
+      "greedy_chunks": 45,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 38,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5186160296201706,
+      "fitness_end": 0.531753109395504,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 177,
+    "question": "What is the architecture of their model?",
+    "ground_truth": "follow the architecture in berard2018end, but have 3 decoder layers like that in pino2019harnessing",
+    "paper_title": "CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence says their model consists of **4 modules** ([1]). However, **the specific architecture of those 4 modules is not provided in the evidence**, so the architecture cannot be described in more detail from the supplied chunks.",
+      "answer_b": "The evidence says the model architecture is described as a **hierarchical two-level architecture**: it first **encodes all entities based on their elements**, then **encodes the data structure based on those entities** ([38]). More specifically, the paper states that the general structure of the data is modeled “using a two-level architecture” with those two encoding stages ([38]).\n\nEvidence is **insufficient** to give a more detailed architecture beyond this from the provided chunks.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine the architecture of “their model.” The provided chunks mention several model descriptions and architecture-related statements, but none identify a specific model architecture for the paper in question. For example, chunk [7] says the architecture interface “consists of a list of layers/blocks,” chunk [30] describes an LSTM encoder for a visual storyteller, and chunk [26] says an hLSTM model is the basis for exploration, but these refer to different papers/models and do not answer the question about a single specific model architecture.",
+      "answer_b": "The evidence says their model consists of **4 modules** ([1]). However, **the specific architecture of those 4 modules is not provided in the evidence**, so the architecture cannot be described in more detail from the supplied chunks.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 44,
+      "ga_tokens": 1997,
+      "greedy_chunks": 55,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 46,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5878831878304482,
+      "fitness_end": 0.5966319188475608,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 178,
+    "question": "Were any of the pipeline components based on deep learning models?",
+    "ground_truth": "No",
+    "paper_title": "From Textual Information Sources to Linked Data in the Agatha Project",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence indicates that some pipeline components were based on deep learning models.\n\n- In the Agatha Project discussion, the authors say their goal was to create “a full working text processing pipeline” ([18]), which implies a pipeline with multiple components.\n- More directly, several cited papers describe deep learning models used in NLP pipelines or toolkit components, such as DNN models for NLP tasks ([6], [8]), relation detection in a KBQA pipeline ([7]), and modular deep learning toolkits for NLP ([3], [17]).\n\nHowever, **the provided evidence does not explicitly identify which specific pipeline components in the Agatha Project were deep learning-based**. So the answer is **yes in general, but the evidence is insufficient to name the exact components**.",
+      "answer_b": "Yes. The evidence indicates that the pipeline included deep learning models/components.\n\n- The paper says the toolkit “encapsulat[es] a suite of neural network modules as building blocks to construct various DNN models” and lets engineers “build, train, and test various NLP models” ([14]).\n- It also says the toolkit is for “DNN models” and that deep neural networks are widely employed for NLP tasks ([8], [14]).\n\nHowever, the evidence does **not** specify which exact pipeline components were deep learning-based, only that the toolkit/pipeline was built around DNN/neural network modules ([14], [11]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence indicates that some pipeline components were based on deep learning models, but the evidence is not specific about exactly which components in the pipeline were deep learning-based.\n\n- The paper says jiant’s pipeline has five stages ([2]), but does not describe those stages in the provided evidence.\n- More generally, the evidence shows that deep learning models are used in NLP pipelines and components in related systems, e.g.:\n  - NeuronBlocks is a framework for building NLP DNN models ([1], [19]).\n  - A KBQA pipeline system is described, with a relation detection model as part of the system ([12]).\n  - Other papers in the evidence explicitly mention implementations using TensorFlow/PyTorch/AllenNLP for neural models ([3], [5], [6], [13]).\n\nHowever, **the provided evidence is insufficient to confirm which specific jiant pipeline components were based on deep learning models**.",
+      "answer_b": "Yes. The evidence indicates that some pipeline components were based on deep learning models.\n\n- In the Agatha Project discussion, the authors say their goal was to create “a full working text processing pipeline” ([18]), which implies a pipeline with multiple components.\n- More directly, several cited papers describe deep learning models used in NLP pipelines or toolkit components, such as DNN models for NLP tasks ([6], [8]), relation detection in a KBQA pipeline ([7]), and modular deep learning toolkits for NLP ([3], [17]).\n\nHowever, **the provided evidence does not explicitly identify which specific pipeline components in the Agatha Project were deep learning-based**. So the answer is **yes in general, but the evidence is insufficient to name the exact components**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1995,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 20,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5408059000968933,
+      "fitness_end": 0.5477246314287185,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 179,
+    "question": "What data do they look at?",
+    "ground_truth": "WSC collection",
+    "paper_title": "Winograd Schemas and Machine Translation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine what specific data they look at. The closest relevant evidence only says that they “decid[e] on the data sources, collecting and compiling the dataset, and inspecting its metadata” ([21]) and that some studies use specific datasets such as bloggers across U.S. states ([2]) or incident reports submitted to the NRLS ([1]), but it does not identify a single “they” or a specific dataset for the question.",
+      "answer_b": "The evidence is insufficient to identify a specific dataset or study from “they,” so I can’t say exactly what data they look at. The closest relevant evidence says that the paper(s) examine “born-digital sources or data,” such as “social media,” and also mentions projects using “traditional media, web archives, Twitter and Facebook, campaign manifestos” as possible data sources ([10], [24]). It also notes that some studies use “two publicly available datasets” ([9]) or specific datasets like “Wikipedia” and “arXiv” ([12]), but there is no single clear referent for “they” in the question.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine what specific data “they” look at. The provided chunks mention many different datasets and data sources, but no single chunk identifies the referent of “they” or clearly states the exact data being examined.",
+      "answer_b": "The evidence is insufficient to determine what specific data they look at. The closest relevant evidence only says that they “decid[e] on the data sources, collecting and compiling the dataset, and inspecting its metadata” ([21]) and that some studies use specific datasets such as bloggers across U.S. states ([2]) or incident reports submitted to the NRLS ([1]), but it does not identify a single “they” or a specific dataset for the question.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1993,
+      "greedy_chunks": 32,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.48932581841945644,
+      "fitness_end": 0.5108036302030086,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 180,
+    "question": "What metrics are used in evaluation?",
+    "ground_truth": "precision; recall ; F1 score",
+    "paper_title": "Cost-Sensitive BERT for Generalisable Sentence Classification with Imbalanced Data",
+    "ga_vs_greedy": {
+      "answer_a": "The paper uses several evaluation metrics, depending on the task:\n\n- **Precision, recall, and F1-score** for relevant classes or labels in classification-style evaluations [3], [13], [16], [23], [24], [26].\n- **BLEU** for translation and generation quality [8], [15], [20], [21], [31].\n- **Human evaluation metrics** such as **adequacy, fluency, relative ranking**, and **simplicity judgments** [8], [9], [33].\n- **ROUGE** and **METEOR** for summarization and question generation [20], [21].\n- **Accuracy** for sentence embedding / similarity evaluation [29].\n- **Pearson correlation** between automatic metric scores and human scores when comparing evaluation metrics [12].\n- **Kappa coefficient** for human agreement in evaluation [33].\n\nEvidence is task-specific, so the exact metrics used depend on the paper section and experiment [3], [8], [12], [16], [20], [21], [29], [33].",
+      "answer_b": "The paper evidence does not identify a single specific evaluation metric for the question as asked. The provided chunks mention several different metrics used across different papers, including:\n\n- **Precision, recall, and F1** for relevant-class evaluation in article–entity placement ([5])\n- **AUC, Accuracy, Precision/Recall, F1** for classification tasks ([4])\n- **BLEU** and human evaluation metrics such as **adequacy, fluency, and relative ranking** for machine translation ([12])\n- **Macro-average F1** for stance detection ([18])\n- **WER** for news generation evaluation ([6])\n\nBecause the evidence is from multiple papers and no single target paper is specified, the metrics used in evaluation are **insufficiently specified** from the provided evidence alone.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper says it uses **three evaluation metrics** in the evaluation section, but the specific metric names are **not provided in the evidence**. Evidence chunk **[1]** only states: “We use the following three evaluation metrics:” without listing them. So, **the exact metrics used cannot be determined from the provided evidence**.",
+      "answer_b": "The paper evidence does not identify a single specific evaluation metric for the question as asked. The provided chunks mention several different metrics used across different papers, including:\n\n- **Precision, recall, and F1** for relevant-class evaluation in article–entity placement ([5])\n- **AUC, Accuracy, Precision/Recall, F1** for classification tasks ([4])\n- **BLEU** and human evaluation metrics such as **adequacy, fluency, and relative ranking** for machine translation ([12])\n- **Macro-average F1** for stance detection ([18])\n- **WER** for news generation evaluation ([6])\n\nBecause the evidence is from multiple papers and no single target paper is specified, the metrics used in evaluation are **insufficiently specified** from the provided evidence alone.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 2000,
+      "greedy_chunks": 33,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6235880494117736,
+      "fitness_end": 0.6404746517539024,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 181,
+    "question": "What tasks do they experiment with?",
+    "ground_truth": "text classification and text semantic matching",
+    "paper_title": "Dynamic Compositional Neural Networks over Tree Structure",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify the specific tasks they experiment with.\n\n- Evidence [3] only says, “We use the following tasks for our experiments,” but does not list them.\n- Evidence [12] says, “For the experiments, we defined two tasks,” but does not name them.\n- Evidence [25] says, “Our experimental designs address the following hypotheses,” but does not specify tasks.\n\nSo, based on the provided evidence, the tasks are not stated explicitly.",
+      "answer_b": "They experiment with **Speculation Cue Detection** and, by implication from the same paper’s task description, the related CoNLL-2010 subtasks include **speculation cue detection**, **weasel identification**, and **speculation scope resolution**. The evidence explicitly states: “For Speculation Cue Detection:” in the methodology section [40], and the introduction says the CoNLL-2010 Shared Task had three subtasks: “Task 1B was speculation cue detection… Task 1W was weasel identification… and Task 2 was speculation scope resolution” [5].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They defined **two tasks** for the experiments in the paper: “For the experiments, we defined two tasks” [1]. However, the provided evidence does **not specify what those two tasks are**. So the exact tasks cannot be determined from the evidence alone [1].",
+      "answer_b": "The evidence is insufficient to identify the specific tasks they experiment with.\n\n- Evidence [3] only says, “We use the following tasks for our experiments,” but does not list them.\n- Evidence [12] says, “For the experiments, we defined two tasks,” but does not name them.\n- Evidence [25] says, “Our experimental designs address the following hypotheses,” but does not specify tasks.\n\nSo, based on the provided evidence, the tasks are not stated explicitly.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1994,
+      "greedy_chunks": 40,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5989578485488891,
+      "fitness_end": 0.6113955289125442,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 182,
+    "question": "Do they demonstrate why interdisciplinary insights are important?",
+    "ground_truth": "No",
+    "paper_title": "How we do things with words: Analyzing text as social and cultural data",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper explicitly says interdisciplinary insights are essential for realizing the full potential of computational text analysis involving social and cultural concepts, and that bridging disciplinary divides makes the work more fruitful [2]. It also gives examples of interdisciplinary value: connecting archive-focused humanistic concerns to social questions, linking Darwin’s intellectual development to Victorian scientific culture, and providing a case study for cognitive scientists [1].",
+      "answer_b": "Yes. The evidence shows that interdisciplinary insights are important because they help connect textual analysis to humanities, social sciences, and other fields, and they improve both interpretation and validation.\n\n- The paper says its discussion is “critically informed by insights from the humanities and social sciences” and that these fields have long tackled textual analysis challenges ([6]).\n- It also states that computational analysis can address “challenging questions at the heart of some of the most pressing contemporary cultural and social issues” and that computational approaches are valuable because they reveal patterns not otherwise discernible ([18]).\n- The paper gives examples of interdisciplinary value: using quantitative methods to study Darwin’s intellectual development while connecting it to Victorian scientific culture, and providing a case study and validation for cognitive scientists ([1]).\n- It further notes that domain experts and informants can help refine research questions and understand archives or social media data in context ([8], [21]).\n- Finally, it says models can be assessed in task-based settings using human experts, and that for insight-driven analyses, improving explanatory power may matter more than small gains in predictive performance ([28]).\n\nSo, based on the evidence, the paper clearly argues that interdisciplinary insights are important ([6], [18], [1], [8], [21], [28]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper explicitly says interdisciplinary insights are essential for realizing the full potential of computational text analysis involving social and cultural concepts, and that bridging disciplinary divides makes the work more fruitful [2]. It also gives examples of interdisciplinary value: connecting archive-focused humanistic concerns to social questions, linking Darwin’s intellectual development to Victorian scientific culture, and providing a case study for cognitive scientists [1].",
+      "answer_b": "Yes. The paper explicitly says that methods can connect a humanistic archive to social questions and also to cognitive science, showing interdisciplinary value: it asks whether an archive is about “collaborative processes, culture-building or norm creation,” whether it reflects the society it is embedded in, and notes that the methods “connected Darwin’s development to the changing landscape of Victorian scientific culture” while also providing “a case study, and validation of technical approaches, for cognitive scientists” [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1989,
+      "greedy_chunks": 29,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 30,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.4981317073106766,
+      "fitness_end": 0.5067741289734841,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 183,
+    "question": "Do they employ their indexing-based method to create a sample of a QA Wikipedia dataset?",
+    "ground_truth": "Yes",
+    "paper_title": "Analysis of Wikipedia-based Corpora for Question Answering",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper states that it presents “an indexing-based method for the creation of a silver-standard dataset for answer retrieval using the entire Wikipedia” ([8]). It also says they “propose an automatic way of mapping the answer contexts from all corpora to the same version of Wikipedia so they can be coherently used for answer retrieval” ([2]).  \n\nHowever, the evidence does **not** explicitly say they use this indexing-based method to create a **sample** of a QA Wikipedia dataset; it says they create a **silver-standard dataset for answer retrieval** from Wikipedia ([8]) and map answer contexts for answer retrieval ([2]). So the claim about a “sample” is not directly supported.",
+      "answer_b": "Yes. The paper states that it presents “an indexing-based method for the creation of a silver-standard dataset for answer retrieval using the entire Wikipedia” ([7]). It also describes indexing Wikipedia paragraphs with Lucene and querying answer sentences to retrieve top-ranked paragraphs ([10]). However, the evidence does **not** explicitly say they create a “sample” of a QA Wikipedia dataset; it says they create a **silver-standard dataset** for answer retrieval using Wikipedia ([7], [10]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper states that it presents “an indexing-based method for the creation of a silver-standard dataset for answer retrieval using the entire Wikipedia” ([7]). It also describes indexing Wikipedia paragraphs with Lucene and querying answer sentences to retrieve top-ranked paragraphs ([10]). However, the evidence does **not** explicitly say they create a “sample” of a QA Wikipedia dataset; it says they create a **silver-standard dataset** for answer retrieval using Wikipedia ([7], [10]).",
+      "answer_b": "No evidence shows that they use an indexing-based method to create a sample of a QA Wikipedia dataset. The evidence says the Wikipedia dataset was constructed by crawling articles from each quality-class repository, such as Featured Articles, and assigning quality labels from Wikipedia community classifications [1]. The indexing-based method described in the QA paper is used to index questions and their synonyms for question retrieval, not to create the Wikipedia dataset sample [10]. Evidence is insufficient to support the claim.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1987,
+      "greedy_chunks": 14,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5872093185782432,
+      "fitness_end": 0.5952091589570045,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 184,
+    "question": "Which languages are similar to each other?",
+    "ground_truth": "Nguni languages (zul, xho, nbl, ssw); Sotho languages (nso, sot, tsn)",
+    "paper_title": "Short Text Language Identification for Under Resourced Languages",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that languages from the same family or branch are similar to each other.\n\nSpecific examples given are:\n- Russian and Polish (both Slavic) [2]\n- Finnish and Estonian (both Uralic) [2]\n- Cantonese and Mandarin Chinese (both Sinitic) [2]\n- Spanish and French (both Romance) [2]\n- English and Swedish are described as a good pairing, likely because they share a common language family and similar morphology [1]\n- French, Russian, and Hindi are all Indo-European languages, and are described as similar to English in that sense [3]\n\nThe paper also states that languages sharing the same family are highly correlated [6].",
+      "answer_b": "The evidence indicates that languages from the same family or branch are similar to each other.\n\nSpecific examples given are:\n- Russian and Polish (both Slavic) [2]\n- Finnish and Estonian (both Uralic) [2]\n- Cantonese and Mandarin Chinese (both Sinitic) [2]\n- Spanish and French (both Romance) [2]\n\nAnother example is:\n- English and Swedish, which are described as a good pairing due to their common language family and similar morphology [1]\n\nAlso, Russian and Ukrainian are described as sharing many common morphosyntactic features and belonging to the East-Slavic group [9].\n\nEvidence is insufficient to claim a universal list beyond these examples.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that languages from the same family or branch are similar to each other.\n\nSpecific examples given are:\n- Russian and Polish (both Slavic) [2]\n- Finnish and Estonian (both Uralic) [2]\n- Cantonese and Mandarin Chinese (both Sinitic) [2]\n- Spanish and French (both Romance) [2]\n\nAnother example is:\n- English and Swedish, which are described as a good pairing due to their common language family and similar morphology [1]\n\nAlso, Russian and Ukrainian are described as sharing many common morphosyntactic features and belonging to the East-Slavic group [9].\n\nEvidence is insufficient to claim a universal list beyond these examples.",
+      "answer_b": "The evidence indicates several language pairs/groups that are similar to each other:\n\n- **English and Swedish**: the paper says the **en–sv pairing** “seems to yield good models” and suggests this may be due to their **common language family and similar morphology** ([1]).\n- **French and Spanish**: this is mentioned as a “natural pairing” in multilingual training, though it was **not frequent among the best models** ([1]).\n- **German and Swedish**: also mentioned as a “natural pairing,” though likewise **not frequent among the best models** ([1]).\n- **Russian and Ukrainian**: they are both East-Slavic languages and “share many common morphosyntactic features,” including SVO order, free word order, rich morphology, Cyrillic script, and cognates ([5]).\n- **Nguni languages**: the paper says the Nguni languages “are similar to each other and harder to distinguish” ([6]).\n- **Sotho languages**: the paper says “The same is true of the Sotho languages,” meaning they are similar to each other ([6]).\n- **Languages in the same family in Multi-SimLex**: the paper notes that languages sharing the same family are highly correlated, with examples **cmn–yue**, **rus–pol**, and **est–fin** ([4]).\n\nSo, based on the evidence, similar languages include **en–sv, fr–es,",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 10,
+      "ga_tokens": 1995,
+      "greedy_chunks": 11,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 14,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5942713618278503,
+      "fitness_end": 0.5980190157890319,
+      "generations": 25
+    }
+  },
+  {
+    "q_idx": 185,
+    "question": "How much does their model outperform existing models?",
+    "ground_truth": "Best proposed model result vs best previous result:\nArxiv dataset: Rouge 1 (43.62 vs 42.81), Rouge L (29.30 vs 31.80), Meteor (21.78 vs 21.35)\nPubmed dataset: Rouge 1 (44.85 vs 44.29), Rouge L (31.48 vs 35.21), Meteor (20.83 vs 20.56)",
+    "paper_title": "Extractive Summarization of Long Documents by Combining Global and Local Context",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is **insufficient to determine a single amount** by which “their model” outperforms existing models, because the chunks do not identify one specific model and do not provide a consistent numeric improvement across all comparisons.\n\nWhat the evidence does say:\n- In one study, the model “outperforms the previous models in all cases” but no exact amount is given ([5]).\n- Another paper says the model’s performance is “comparable with DCA” and “outperforms” some extractive models on certain metrics, but only “slight higher” on ROUGE-1 and no single overall amount is stated ([16]).\n- One paper reports “relative improvement of upto 10%” ([7]).\n- Another reports “improvements of up to” an unspecified value and says architecture changes gave gains of at most an unspecified value ([17]).\n\nSo, based only on the provided evidence, **the exact amount of outperforming cannot be determined**.",
+      "answer_b": "The evidence is insufficient to give a single exact amount of outperformance, because the paper reports different improvements on different datasets and metrics rather than one overall number.\n\nWhat is stated:\n- On CNN/Daily Mail, the model is “comparable with DCA,” “outperforms on ROUGE-L,” and has “slight higher ROUGE-1” than extractive models; it also “outperforms these models on all the other scores” with statistically significant improvements, but no single aggregate percentage is given [14].\n- In the introduction, the model is described as achieving “a 33.33 average of ROUGE-1, ROUGE-2 and ROUGE-L” on CNN/Daily Mail, which is state-of-the-art, and “about 5.6% relative improvement over ROUGE-1” on New York Times [23].\n\nSo, based on the provided evidence, the only explicit outperformance amount is about **5.6% relative improvement over ROUGE-1 on New York Times** [23].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to give a single exact amount of outperformance, because the paper reports different improvements on different datasets and metrics rather than one overall number.\n\nWhat is stated:\n- On CNN/Daily Mail, the model is “comparable with DCA,” “outperforms on ROUGE-L,” and has “slight higher ROUGE-1” than extractive models; it also “outperforms these models on all the other scores” with statistically significant improvements, but no single aggregate percentage is given [14].\n- In the introduction, the model is described as achieving “a 33.33 average of ROUGE-1, ROUGE-2 and ROUGE-L” on CNN/Daily Mail, which is state-of-the-art, and “about 5.6% relative improvement over ROUGE-1” on New York Times [23].\n\nSo, based on the provided evidence, the only explicit outperformance amount is about **5.6% relative improvement over ROUGE-1 on New York Times** [23].",
+      "answer_b": "The evidence is insufficient to determine **how much** their model outperforms existing models. The closest relevant evidence says the model “outperforms the previous models in all cases” ([3]) and “outperforms the baseline in all size classes” ([5]), but it does **not** provide a single quantified amount of overall outperformance for “their model” in the question.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1990,
+      "greedy_chunks": 32,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 26,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5843387484550476,
+      "fitness_end": 0.5991899862885475,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 186,
+    "question": "What were their distribution results?",
+    "ground_truth": "Distributions of Followers, Friends and URLs are significantly different between the set of tweets containing fake news and those non containing them, but for Favourites, Mentions, Media, Retweets and Hashtags they are not significantly different",
+    "paper_title": "Characterizing Political Fake News in Twitter by its Meta-Data",
+    "ga_vs_greedy": {
+      "answer_a": "The paper reports that the distribution of friends for accounts distributing fake news was **statistically significantly different** from that of accounts not distributing fake news, even though the **average number of friends was the same** for both groups [28]. It also notes that for **retweets**, there was **no apparent difference** between tweets containing fake news and those not containing fake news, and a Kolmogorov-Smirnov test **did not reject equality of the distributions** [8].",
+      "answer_b": "The evidence is insufficient to determine what “their distribution results” refers to. The provided chunks mention several different distributions and results, but none clearly answer the question as stated. For example:\n\n- Fake news retweet distributions show “no apparent difference” and equal distributions are not rejected by a KS test [13].\n- Friends distributions of accounts distributing fake news vs. non-fake news are said to differ significantly [20].\n- State-level blogger density is reported with California highest and Delaware lowest [2].\n- Article/source distributions are described for the Italian dataset [18].\n\nBecause the question is ambiguous and no single evidence chunk explicitly states “their distribution results,” I can’t give a specific answer from the provided evidence alone.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper reports that the distribution of friends for accounts distributing fake news was **statistically significantly different** from that of accounts not distributing fake news, even though the **average number of friends was the same** for both groups [28]. It also notes that for **retweets**, there was **no apparent difference** between tweets containing fake news and those not containing fake news, and a Kolmogorov-Smirnov test **did not reject equality of the distributions** [8].",
+      "answer_b": "The paper reports that fake-news-distributing accounts had, on average, the **same number of friends** as accounts distributing tweets with no fake news, but the **density distribution of friends was statistically significantly different** between the two groups [2].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 30,
+      "ga_tokens": 2000,
+      "greedy_chunks": 30,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5100155770778656,
+      "fitness_end": 0.5184083320200443,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 187,
+    "question": "what language pairs are explored?",
+    "ground_truth": "De-En, En-Fr, Fr-En, En-Es, Ro-En, En-De, Ar-En, En-Ru",
+    "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not specify any **language pairs** explored in the relevant study. The only explicit pairings mentioned are in the ablation study: **en–sv**, **fr–es**, and **de–sv** ([1]). However, the question asks generally “what language pairs are explored,” and the provided evidence is insufficient to determine a complete set beyond those examples.",
+      "answer_b": "The evidence does **not** provide a single, explicit list of all language pairs explored. It does, however, mention several specific pairings:\n\n- **en–sv** (English–Swedish) in the multilingual inflection study, where this pairing “seems to yield good models” [2].\n- **fr–es** (French–Spanish) and **de–sv** (German–Swedish), which are mentioned as other natural pairings in that same study [2].\n- **Russian–Polish**, **Finnish–Estonian**, **Cantonese–Mandarin Chinese**, and **Spanish–French** are identified as neighboring language pairs with similar similarity-score patterns in Multi-SimLex [13].\n\nSo, based on the provided evidence, the explored language pairs include **en–sv, fr–es, de–sv, Russian–Polish, Finnish–Estonian, Cantonese–Mandarin Chinese, and Spanish–French** [2, 13].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify any **language pairs** explored in the relevant study. The only explicit pairings mentioned are in the ablation study: **en–sv**, **fr–es**, and **de–sv** ([1]). However, the question asks generally “what language pairs are explored,” and the provided evidence is insufficient to determine a complete set beyond those examples.",
+      "answer_b": "The paper explores these language pairs:\n- Chinese–English\n- English–French\n- English–Japanese\n\nThis is stated in the experiment data description, where the authors say they chose “Chinese-English and English-French” as large-scale datasets, and also added “Japanese” for “English-Japanese translation” [7].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1989,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5871175169944762,
+      "fitness_end": 0.6027827009558677,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 188,
+    "question": "How large is their data set?",
+    "ground_truth": "a sample of  29,794 wikipedia articles and 2,794 arXiv papers ",
+    "paper_title": "A Joint Model for Multimodal Document Quality Assessment",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine **which specific data set** “their” refers to, because multiple chunks describe different datasets with different sizes. For example, the paper mentions datasets of **47K question-answer pairs** [7], **22,880 users / 41,094 blogs / 561,003 posts** [11], **270K recipes and 1.4M interactions** [15], **11,909 news articles** [27], and **180K+ recipes and 700K+ user reviews** [31].",
+      "answer_b": "The paper does not specify a single dataset size in the provided evidence. It only gives split sizes: 9,731 training questions, 1,411 development questions, and 2,797 test questions, for a total of 13,939 questions across 1,470 + 219 + 430 texts, respectively ([2]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not identify a single “their” dataset clearly enough to answer definitively. The only explicit dataset size given in the provided evidence is for the CSAT dataset: it contains **4,331 calls** total, split into **2,866 training**, **362 validation**, and **1,103 testing** calls [5]. If you meant a different paper, the evidence is insufficient to determine the dataset size.",
+      "answer_b": "The paper does not specify a single dataset size in the provided evidence. It only gives split sizes: 9,731 training questions, 1,411 development questions, and 2,797 test questions, for a total of 13,939 questions across 1,470 + 219 + 430 texts, respectively ([2]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 1996,
+      "greedy_chunks": 32,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 30,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5406505078077316,
+      "fitness_end": 0.5573052823543548,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 189,
+    "question": "What is their system's absolute accuracy?",
+    "ground_truth": "59.4% on wikipedia dataset, 93.4% on peer-reviewed archive AI papers, 77.1%  on peer-reviewed archive Computation and Language papers, and 79.9% on peer-reviewed archive Machine Learning papers",
+    "paper_title": "A Joint Model for Multimodal Document Quality Assessment",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does **not provide an absolute accuracy value for “their system”** in a way that can be uniquely identified from the question. The closest relevant accuracy figures are:\n\n- **80.57% Accuracy** for the LR+IR method on the cQA-2016 test data, and **67.27% Accuracy** on the cQA-2017 test data ([19]).\n- Other chunks mention accuracy generally or relative improvements, but not a single unambiguous “their system” accuracy ([3], [10], [17], [21]).\n\nSo, **insufficient evidence to determine the system’s absolute accuracy**.",
+      "answer_b": "The evidence does not provide a specific absolute accuracy for “their system” in a way that can be uniquely identified from the question alone. The closest relevant accuracy values reported are:\n\n- 79.99% accuracy for the ensemble model on the test set in the text similarity paper [17].\n- 80.57% accuracy for the LR+IR method on the 2016 test data in the question-entailment paper [19].\n- 67.27% accuracy for the LR+IR method on the cQA-2017 test data [19].\n\nIf you mean one of these systems, please specify which paper/system.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine their system’s **absolute accuracy**. The provided chunks mention accuracy-related metrics or comparisons, but none give a single absolute accuracy value for “their system” in the relevant context. For example, one paper reports that systems are evaluated using micro-average precision, recall, and F1-score [1], another reports accuracy comparisons without a standalone absolute value for the asked system [5], and others mention accuracy conceptually or in relation to other metrics [14], [21], [22].",
+      "answer_b": "The evidence does **not provide an absolute accuracy value for “their system”** in a way that can be uniquely identified from the question. The closest relevant accuracy figures are:\n\n- **80.57% Accuracy** for the LR+IR method on the cQA-2016 test data, and **67.27% Accuracy** on the cQA-2017 test data ([19]).\n- Other chunks mention accuracy generally or relative improvements, but not a single unambiguous “their system” accuracy ([3], [10], [17], [21]).\n\nSo, **insufficient evidence to determine the system’s absolute accuracy**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1978,
+      "greedy_chunks": 23,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.5611542120575905,
+      "fitness_end": 0.5725859478116035,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 190,
+    "question": "How better does new approach behave than existing solutions?",
+    "ground_truth": " On the other hand, phase 1 of Go-Explore finds an optimal trajectory with approximately half the interactions with the environment; Moreover, the trajectory length found by Go-Explore is always optimal (i.e. 30 steps) whereas both DQN++ and DRQN++ have an average length of 38 and 42 respectively.; Especially interesting is that the performance of DRRN is substantially lower than that of the Go-Explore Seq2Seq model",
+    "paper_title": "Exploration Based Language Learning for Text-Based Games",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine **how much better** the new approach behaves than existing solutions. The paper evidence only states that the authors **compare with existing baselines/models** or **compare our approach to the following baselines** in several places, but it does **not provide any quantitative improvement or specific performance difference** in the provided chunks ([2], [3], [5], [10], [25], [29], [37], [42], [43]).",
+      "answer_b": "The evidence is insufficient to answer **how much better** the new approach behaves than existing solutions. The closest relevant evidence only says that the authors compare their method with baselines or existing systems, but it does **not provide a quantitative improvement** or a direct statement of superiority:\n\n- They “compare our method with following baselines” [10].\n- They “explore three method settings for comparison” [17].\n- They ask how much benefit their model brings compared to methods that do not take crowd reliability into account [29].\n- They ask how their method compares to existing keyword expansion methods [33].\n\nNone of these chunks state the actual result or degree of improvement.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to answer **how much better** the new approach behaves than existing solutions. The closest relevant evidence only says that the authors compare their method with baselines or existing systems, but it does **not provide a quantitative improvement** or a direct statement of superiority:\n\n- They “compare our method with following baselines” [10].\n- They “explore three method settings for comparison” [17].\n- They ask how much benefit their model brings compared to methods that do not take crowd reliability into account [29].\n- They ask how their method compares to existing keyword expansion methods [33].\n\nNone of these chunks state the actual result or degree of improvement.",
+      "answer_b": "The evidence is insufficient to determine **how much better** the new approach behaves than existing solutions. The provided chunks only indicate that comparisons were made or that the new approach outperformed baselines in some cases, but they do **not give a specific quantitative improvement** or a direct, detailed comparison for the question asked.\n\nRelevant evidence:\n- Comparisons were made against baselines/systems in several papers, e.g. “We compare our approach to the following baselines” [40] and “The proposed approach ... is compared with the following systems” [3].\n- Some chunks state improved performance qualitatively, e.g. “far outperform the baseline” [24] and “the patterns learnt are not biased to a given sector or stock” [23], but no exact measure of “how better” is provided.\n\nSo, based only on the evidence provided, **the exact degree of improvement cannot be determined**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 5
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 1999,
+      "greedy_chunks": 43,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 40,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5331610843539238,
+      "fitness_end": 0.5459596276283264,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 191,
+    "question": "What is meant by closed test setting?",
+    "ground_truth": "closed test limits all the data for learning should not be beyond the given training set, while open test does not take this limitation",
+    "paper_title": "Attention Is All You Need for Chinese Word Segmentation",
+    "ga_vs_greedy": {
+      "answer_a": "A **closed test setting** means the **test data is not publicly available or is not used to augment training**, so models are evaluated only on the fixed test set under restricted conditions. The provided evidence does **not explicitly define “closed test setting”** in those exact words, so this answer is inferred only indirectly from related descriptions of restricted test/test separation.\n\nRelevant evidence:\n- In X-Stance, validation and test sets were **restricted** to answers from national elections, while other data were only used to **augment the training set** [12].\n- In the propaganda detection shared task, the **test set was released** and participants had only a few days to make final predictions, indicating a controlled evaluation setting [10], [18].\n\nHowever, **none of the evidence explicitly defines “closed test setting”**, so the definition is **not fully supported by the provided chunks**.",
+      "answer_b": "A **closed test setting** means the system is evaluated using the **provided test data only**, without access to additional external data or labels during testing. The evidence here does not give a direct definition of “closed test setting,” so this answer is inferred from the test-set-only evaluation descriptions in the paper evidence, especially that testing data is separately provided in shared-task settings ([2], [10], [15], [19]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to define **“closed test setting”**. None of the provided chunks explicitly explain that term. The closest related evidence only mentions **test sets**, **development sets**, or **transductive settings** in other contexts, but not a “closed test setting” specifically [2], [4], [13], [24].",
+      "answer_b": "A **closed test setting** means the **test data is not publicly available or is not used to augment training**, so models are evaluated only on the fixed test set under restricted conditions. The provided evidence does **not explicitly define “closed test setting”** in those exact words, so this answer is inferred only indirectly from related descriptions of restricted test/test separation.\n\nRelevant evidence:\n- In X-Stance, validation and test sets were **restricted** to answers from national elections, while other data were only used to **augment the training set** [12].\n- In the propaganda detection shared task, the **test set was released** and participants had only a few days to make final predictions, indicating a controlled evaluation setting [10], [18].\n\nHowever, **none of the evidence explicitly defines “closed test setting”**, so the definition is **not fully supported by the provided chunks**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1995,
+      "greedy_chunks": 28,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.4885411381721496,
+      "fitness_end": 0.4951900452375412,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 192,
+    "question": "Why are statistics from finite corpora unreliable?",
+    "ground_truth": "$\\mathit {PMI}(w,c)$ goes to negative infinity when the word-context pair $(w,c)$ does not appear in the training corpus",
+    "paper_title": "Why So Down? The Role of Negative (and Positive) Pointwise Mutual Information in Distributional Semantics",
+    "ga_vs_greedy": {
+      "answer_a": "Statistics from finite corpora are unreliable because corpus-based estimates depend heavily on the amount and composition of the available data, and finite samples may not reflect the true underlying distribution. The evidence shows that corpus size can change results substantially: adding more data can improve performance only up to a point, after which gains stop ([2]); corpus distributions can be highly uneven across topics and text lengths ([3]); and differences in corpus size and frequency distributions across languages affect observed statistics ([5]). More generally, the paper notes that system quality depends on the quality and quantity of training data, implying that limited corpora can give incomplete or biased statistics ([1]).",
+      "answer_b": "Statistics from finite corpora are unreliable because a corpus is only a limited sample of language, so its observed distributions can differ from the true underlying distribution. The evidence shows that corpus properties vary substantially with corpus size and composition: adding more data can change results, but only up to a point, and different subcorpora can yield different outcomes ([7]). It also shows that corpora can be unevenly distributed across topics and text lengths, which affects the statistics you measure ([2]). More generally, the paper notes that machine learning performance depends heavily on the quality and quantity of the training data, implying that limited corpora may not capture all relevant phenomena ([1]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Statistics from finite corpora are unreliable because finite corpora lead to a large number of unobserved pair cooccurrences, which makes PMI go to negative infinity, and this problem is “aggravated by unreliable statistics from finite corpora” ([3]). Evidence chunk [3] specifically says finite corpora produce “a large number of such pairs,” referring to unobserved cooccurrences, which makes the statistics unreliable.",
+      "answer_b": "Statistics from finite corpora are unreliable because a corpus is only a limited sample of language, so its observed distributions can differ from the true underlying distribution. The evidence shows that corpus properties vary substantially with corpus size and composition: adding more data can change results, but only up to a point, and different subcorpora can yield different outcomes ([7]). It also shows that corpora can be unevenly distributed across topics and text lengths, which affects the statistics you measure ([2]). More generally, the paper notes that machine learning performance depends heavily on the quality and quantity of the training data, implying that limited corpora may not capture all relevant phenomena ([1]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 17,
+      "ga_tokens": 1999,
+      "greedy_chunks": 10,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 12,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5212848067283631,
+      "fitness_end": 0.5307777389883995,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 193,
+    "question": "What evidence do the authors present that the model can capture some biases in data annotation and collection?",
+    "ground_truth": "The authors showed few tweets where neither and implicit hatred content exist but the model was able to discriminate",
+    "paper_title": "A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media",
+    "ga_vs_greedy": {
+      "answer_a": "The authors present evidence that models can capture annotator-specific or spurious biases in the data, rather than only the intended reasoning task:\n\n- They note that naïve annotators can introduce bias, and that models might “pick up on annotator bias, modelling the annotators themselves rather than capturing the intended reasoning phenomenon” [1].\n- To test this, they created an “exclusive” worker subset whose examples were only in the test set, specifically “to avoid overfitting to the writing style biases of particular annotators” [1].\n- They then report that the differences between this exclusive subset and the regular test set are small, which “indicat[es] that our models do not over-rely on individual annotator's writing styles” [7]. This suggests they explicitly checked for annotator-style bias in model behavior.\n- More generally, they also state that hypothesis-only models perform poorly on their test sets, after noting prior work showing models may exploit spurious biases in NLI hypotheses [9]. This is evidence that they investigated whether models were relying on dataset biases in collection/annotation.\n\nSo, the evidence shows the authors were concerned about annotator and hypothesis biases, designed tests to detect them, and found only small differences for the exclusive annotator subset [1, 7, 9].",
+      "answer_b": "The authors present evidence that models can pick up on annotator bias by noting that “models might pick up on annotator bias, modelling the annotators themselves rather than capturing the intended reasoning phenomenon” and that they therefore used “exclusive” workers whose data would only be included in the test set to avoid overfitting to annotator writing-style biases and to assess how much individual annotator bias was present in the main data ([1]). They also note that model error rates changed across dataset-collection rounds, with the first round having about “1 in every 5 examples” verified as model errors and later rounds dropping to “less than 1 in 10,” showing that the collection process and context diversity affected model performance ([11]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The authors present evidence that models can pick up on annotator and collection biases in several ways:\n\n- In Adversarial NLI, they explicitly note that models may “pick up on annotator bias, modelling the annotators themselves rather than capturing the intended reasoning phenomenon,” which is why they used “exclusive” workers whose data only appeared in the test set to avoid overfitting to annotator writing-style biases and to measure how much individual annotator bias exists in the main data ([1]).\n- They also report that model error rates changed across dataset collection rounds, and that even “untrained annotators can fool ensembles of state-of-the-art models with relative ease,” suggesting the models were capturing patterns in the annotation process rather than robust reasoning ([11]).\n- More generally, the paper on text as social and cultural data warns that metadata and labels are “prone to errors, inconsistencies, bias,” and that using them as ground truth requires caution because labels may mean something different than expected ([3]). It also notes that data collection can introduce biases that affect inference, especially when sources are not representative ([4], [14]).\n\nSo, the evidence is that models can learn annotator-specific writing-style biases and other collection/labeling biases rather than only the intended task signal ([1], [11], [3], [14]).",
+      "answer_b": "The authors present evidence that models can pick up on annotator bias by noting that “models might pick up on annotator bias, modelling the annotators themselves rather than capturing the intended reasoning phenomenon” and that they therefore used “exclusive” workers whose data would only be included in the test set to avoid overfitting to annotator writing-style biases and to assess how much individual annotator bias was present in the main data ([1]). They also note that model error rates changed across dataset-collection rounds, with the first round having about “1 in every 5 examples” verified as model errors and later rounds dropping to “less than 1 in 10,” showing that the collection process and context diversity affected model performance ([11]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1998,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6170531526207924,
+      "fitness_end": 0.6226901635527611,
+      "generations": 25
+    }
+  },
+  {
+    "q_idx": 194,
+    "question": "How id Depechemood trained?",
+    "ground_truth": "By multiplying crowd-annotated document-emotion matrix with emotion-word matrix. ",
+    "paper_title": "Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group",
+    "ga_vs_greedy": {
+      "answer_a": "The provided evidence does **not** say how Depechemood itself was trained. It only says that Depechemood is “a lexicon-based emotion detection method” and that it “creates dictionaries of words where each word has scores between 0 and 1 for all of these 8 emotion categories” [30]. It also says it was “gathered from crowd-annotated news” and derived from document-emotion and word-document matrices [30].\n\nSo, based on the evidence, **Depechemood was built as a lexicon from crowd-annotated news data, using document-emotion and word-document matrices to derive word emotion scores** [30]. Evidence is insufficient to describe any further training procedure.",
+      "answer_b": "Depechemood is trained by using crowd-annotated news articles: approximately 23.5K documents from rappler.com were used, where subjects reported their emotions after reading each article. The researchers then multiplied the document-emotion matrix and word-document matrix to derive an emotion-word matrix, which was turned into dictionaries of words with scores from 0 to 1 for eight emotion categories ([6]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not** say how Depechemood was trained. It only states that Depechemood is “a lexicon-based emotion detection method” and that researchers “asked subjects to report their emotions after reading each article,” then “multiplied the document-emotion matrix and word-document matrix to derive emotion-word matrix” ([8]). This describes how the lexicon was constructed, but not a full training procedure.",
+      "answer_b": "Depechemood is trained by using crowd-annotated news articles: approximately 23.5K documents from rappler.com were used, where subjects reported their emotions after reading each article. The researchers then multiplied the document-emotion matrix and word-document matrix to derive an emotion-word matrix, which was turned into dictionaries of words with scores from 0 to 1 for eight emotion categories ([6]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1998,
+      "greedy_chunks": 34,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.4802852854132652,
+      "fitness_end": 0.5051027305424214,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 195,
+    "question": "What evaluation metrics do they use?",
+    "ground_truth": "BLEU-1; Meteor ; Rouge-L ",
+    "paper_title": "TWEETQA: A Social Media Focused Question Answering Dataset",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says the systems are evaluated using **micro-average precision, recall, and F1-score** in all scenarios ([6]).",
+      "answer_b": "The paper says they use **three evaluation metrics**, but the specific metrics are **not named in the provided evidence** ([1]). So, based on the evidence given, the exact evaluation metrics cannot be determined.\n\nIf you meant a different paper in the evidence set, please specify which one.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper says the systems are evaluated using **micro-average precision, recall, and F1-score** in all scenarios ([6]).",
+      "answer_b": "The paper does not specify the evaluation metrics in the provided evidence. Evidence chunk **[1]** only says, “We use the following three evaluation metrics,” but the actual metrics are not included in the excerpt. So the metrics cannot be identified from the provided evidence alone.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1996,
+      "greedy_chunks": 31,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 31,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5918427050113678,
+      "fitness_end": 0.600775021314621,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 196,
+    "question": "How does car speak pertains to a car's physical attributes?",
+    "ground_truth": "we do not know exactly",
+    "paper_title": "Understanding Car-Speak: Replacing Humans in Dealerships",
+    "ga_vs_greedy": {
+      "answer_a": "Car-speak is described as “abstract language that pertains to a car’s physical attribute(s)” [6], and the paper gives “fast” as an example: it could refer to physical attributes such as the car’s horsepower or its form factor (how the car looks), though the exact attribute is not known [11]. The paper also says car-speak words like “safety” and “luxury” are abstract descriptions associated with physical characteristics [8].",
+      "answer_b": "Car-speak is described as **abstract language that pertains to a car’s physical attributes** [6]. The paper gives “fast” as an example: it may refer to physical attributes such as **horsepower** or the car’s **form factor/appearance**, though the exact attribute is not known [7]. More generally, the paper says car-speak terms like “safety” and “luxury” are abstract descriptions that have associated physical characteristics [11].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Car-speak is described as “abstract language that pertains to a car’s physical attribute(s)” [6], and the paper gives “fast” as an example: it could refer to physical attributes such as the car’s horsepower or its form factor (how the car looks), though the exact attribute is not known [11]. The paper also says car-speak words like “safety” and “luxury” are abstract descriptions associated with physical characteristics [8].",
+      "answer_b": "Car-speak is described as **abstract language that pertains to a car’s physical attributes** [7, 10]. The paper gives examples showing that a term like **“fast”** can refer to physical attributes such as **horsepower** or the car’s **form factor** (how the car looks), though the exact attribute is not always known [7]. It also says car-speak terms like **“safety”** and **“luxury”** are abstract descriptions associated with physical characteristics [9].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1992,
+      "greedy_chunks": 25,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6302059680223465,
+      "fitness_end": 0.6386509388685226,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 197,
+    "question": "What kind of issues (that are not on the forefront of computational text analysis) do they tackle?",
+    "ground_truth": "identifying the questions we wish to explore; Can text analysis provide a new perspective on a “big question” that has been attracting interest for years?; How can we explain what we observe?; hope to connect to multiple disciplines",
+    "paper_title": "How we do things with words: Analyzing text as social and cultural data",
+    "ga_vs_greedy": {
+      "answer_a": "They tackle “thorny issues” in computational text analysis that are often not at the forefront of method discussions, specifically the challenges of working with thick social and cultural concepts, including the fact that texts are socially and culturally situated, meanings are subtle and hard to capture computationally, and many concepts are contested and difficult to operationalize without risking weak conceptual validity or shallow conclusions [1], [6], [9].",
+      "answer_b": "They tackle several “thorny issues” that are not always at the forefront of computational text analysis, especially when working with social and cultural concepts. Specifically, they discuss:\n\n- **How to combine computational and qualitative approaches** rather than treating computational text analysis as a replacement for other methods [2].\n- **How to interpret large-scale patterns without losing individual stories or context** [2], [5].\n- **How to use computational models to reveal alternative organizations of categories** like hate speech and metadata, and to see where those categories may or may not manifest clearly [3], [12].\n- **How to choose and handle datasets appropriately**, including the fact that bigger is not always better, that some large archives mix distinct processes, and that dataset size depends on the research goal [7].\n- **How to deal with ambiguity and the limits of human vs. machine understanding**, since humans better resolve ambiguities and apply cultural knowledge, while computers can reveal aggregate patterns [5].\n- **How to frame research questions and concepts in ways that are theoretically grounded and recognizable**, such as defining and studying hate speech, influence, copying, and language patterns [12].\n- **How to promote interdisciplinary collaboration** as essential for studying social and cultural concepts with computational text analysis [1].\n\nThe evidence does not provide a more exhaustive list beyond these themes.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They tackle several “thorny issues” that are not always at the forefront of computational text analysis, especially when working with social and cultural concepts. Specifically, they discuss:\n\n- **How to combine computational and qualitative approaches** rather than treating computational text analysis as a replacement for other methods [2].\n- **How to interpret large-scale patterns without losing individual stories or context** [2], [5].\n- **How to use computational models to reveal alternative organizations of categories** like hate speech and metadata, and to see where those categories may or may not manifest clearly [3], [12].\n- **How to choose and handle datasets appropriately**, including the fact that bigger is not always better, that some large archives mix distinct processes, and that dataset size depends on the research goal [7].\n- **How to deal with ambiguity and the limits of human vs. machine understanding**, since humans better resolve ambiguities and apply cultural knowledge, while computers can reveal aggregate patterns [5].\n- **How to frame research questions and concepts in ways that are theoretically grounded and recognizable**, such as defining and studying hate speech, influence, copying, and language patterns [12].\n- **How to promote interdisciplinary collaboration** as essential for studying social and cultural concepts with computational text analysis [1].\n\nThe evidence does not provide a more exhaustive list beyond these themes.",
+      "answer_b": "They tackle “thorny issues” related to working with “thick social and cultural concepts” in computational text analysis, which the authors say are “not always at the forefront of discussions about computational text analysis methods” ([1]). They also discuss how errors and failures in supervised text analysis can be useful for interpretation and reflection on conceptualizations ([3]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.5,
+      "greedy": 0.5,
+      "mmr": 0.5,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1986,
+      "greedy_chunks": 10,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 16,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5883822321891785,
+      "fitness_end": 0.5987746879458427,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 198,
+    "question": "how was the data collected?",
+    "ground_truth": "The data was collected using 3 components: describe a series of pilot studies that were conducted to collect commonsense inference questions, then discuss the resulting data collection of questions, texts and answers via crowdsourcing on Amazon Mechanical Turk and gives information about some necessary postprocessing steps and the dataset validation.",
+    "paper_title": "MCScript: A Novel Dataset for Assessing Machine Comprehension Using Script Knowledge",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify a single dataset or provide enough context to determine exactly how “the data” was collected. The only explicit collection methods mentioned are:\n\n- Crowdsourcing via an Android application for the DeepMine speech corpus ([21]).\n- Web scraping for car reviews in the Car-Speak dataset ([26]).\n- Collecting bilingual ancient-modern Chinese articles from the internet ([4]).\n- Crawling Reddit articles/comments and Twitter data ([19]).\n\nBecause the question is underspecified, the evidence is insufficient to answer definitively.",
+      "answer_b": "The evidence does not provide enough information to answer **how the data was collected** for the specific paper in question. The only directly relevant collection details available are from other papers, such as:\n\n- **Crowdsourcing using an Android app** for the DeepMine speech corpus ([22]).\n- **Internet collection of bilingual articles** for the ancient-modern Chinese dataset ([2]).\n- **Crawling Reddit and Twitter data** for sentiment analysis ([23]).\n- **Pre-filtering questions and answers** for X-Stance ([24]).\n\nHowever, none of the evidence chunks identify the data collection method for the target paper itself. So, based only on the provided evidence, **the data collection method cannot be determined**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient to answer this generally** because the question does not specify **which dataset/paper** it refers to, and the provided evidence contains multiple different data-collection descriptions.\n\nExamples of collection methods in the evidence include:\n- **Web scraping** of publicly available car reviews using tools like BeautifulSoup ([4]).\n- **Internet collection** of bilingual ancient-modern Chinese articles ([5]).\n- **Crowdsourcing** for the Deepmine speech corpus ([24]).\n- **Scraping from Food.com** for recipes and user-recipe interactions ([13]).\n- **Filtering existing questions and answers** for the X-Stance dataset ([9]).\n\nIf you mean a specific paper, please specify which one.",
+      "answer_b": "The evidence does not provide enough information to answer **how the data was collected** for the specific paper in question. The only directly relevant collection details available are from other papers, such as:\n\n- **Crowdsourcing using an Android app** for the DeepMine speech corpus ([22]).\n- **Internet collection of bilingual articles** for the ancient-modern Chinese dataset ([2]).\n- **Crawling Reddit and Twitter data** for sentiment analysis ([23]).\n- **Pre-filtering questions and answers** for X-Stance ([24]).\n\nHowever, none of the evidence chunks identify the data collection method for the target paper itself. So, based only on the provided evidence, **the data collection method cannot be determined**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1992,
+      "greedy_chunks": 28,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 33,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5351274281740188,
+      "fitness_end": 0.5438124909996986,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 199,
+    "question": "How big is imbalance in analyzed corpora?",
+    "ground_truth": "Women represent 33.16% of the speakers",
+    "paper_title": "Gender Representation in French Broadcast Corpora and Its Impact on ASR Performance",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that the imbalance varies by corpus/task, but the exact size depends on the dataset:\n\n- In NER, the majority label **O** is **5 times** as frequent as entity labels in **CoNLL03** and **8 times** as frequent in **OntoNotes5.0** ([1]).\n- In machine reading comprehension tasks, the **negative-positive ratio is 50–200** ([1]).\n- More generally, one paper states that class imbalance means one class can comprise a **significantly larger proportion** of the dataset than the others, but it does not give a single universal size ([14]).\n\nSo, the imbalance is reported as ranging from **5× to 8×** in the NER examples and **50–200×** in MRC examples ([1]).",
+      "answer_b": "The evidence indicates that imbalance can be substantial, but the exact size varies by corpus/task:\n\n- In NER, the majority label **O** is **5×** the entity labels in **CoNLL03** and **8×** in **OntoNotes5.0** ([1]).\n- For machine reading comprehension tasks, the **negative-positive ratio is 50–200** ([1]).\n- More generally, the paper on imbalanced classification says the minority class can be “significantly lower” than the other classes, but does not give a single universal ratio ([8]).\n\nSo, based on the provided evidence, imbalance ranges from moderate in some tagging corpora to very severe in MRC corpora ([1], [8]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that imbalance can be substantial, but the exact size varies by corpus/task:\n\n- In NER, the majority label **O** is **5×** the entity labels in **CoNLL03** and **8×** in **OntoNotes5.0** ([1]).\n- For machine reading comprehension tasks, the **negative-positive ratio is 50–200** ([1]).\n- More generally, the paper on imbalanced classification says the minority class can be “significantly lower” than the other classes, but does not give a single universal ratio ([8]).\n\nSo, based on the provided evidence, imbalance ranges from moderate in some tagging corpora to very severe in MRC corpora ([1], [8]).",
+      "answer_b": "The evidence does not provide a single overall imbalance size for the analyzed corpora. It only gives examples of imbalance in specific datasets/tasks:\n\n- In NER, the background class **O** is **5×** entity labels in **CoNLL03** and **8×** in **OntoNotes5.0** ([1]).\n- In MRC tasks, the **negative-positive ratio is 50–200** ([1]).\n- In the Twitter stock-prediction study, the datasets had **20% positive** microposts in one corpus and **27% positive** in another, implying imbalance but not a single corpus-wide ratio ([11]).\n\nSo, based on the provided evidence, the imbalance varies by corpus and task, and the paper does not state one universal size of imbalance ([1], [11]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1998,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5981072753667831,
+      "fitness_end": 0.6000180274248124,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 200,
+    "question": "Is datasets for sentiment analysis balanced?",
+    "ground_truth": "No",
+    "paper_title": "Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets",
+    "ga_vs_greedy": {
+      "answer_a": "Evidence is insufficient to say that sentiment analysis datasets are generally balanced. The provided evidence shows both balanced and unbalanced examples:\n\n- A balanced sentiment dataset was created by selecting equal numbers of positive and negative tweets: 7,020 positive and 7,020 negative tweets ([1]).\n- Another sentiment dataset was explicitly made unbalanced by randomly removing positive-class documents ([7]).\n- One paper also notes that sentiment labels can be highly unbalanced ([15]).\n\nSo, based on the evidence, sentiment analysis datasets are **not necessarily balanced**; balance depends on the specific dataset and experimental setup ([1], [7], [15]).",
+      "answer_b": "Yes, some sentiment analysis datasets are balanced, but not all.\n\nEvidence:\n- The movie corpus in chunk [1] is balanced, with “5,331 positive reviews and 5,331 negative reviews.”\n- The IMDb movie review dataset in chunk [4] is also balanced, with “25,000 positive and 25,000 negative reviews.”\n- The Amazon benchmark in chunk [11] is balanced per domain, with “1000 positive and 1000 negative reviews respectively.”\n- However, other datasets are not balanced; for example, chunk [7] says the SemEval-2016 fine-grained Twitter dataset is “highly unbalanced and skewed towards the positive sentiment.”\n\nSo, sentiment analysis datasets can be balanced, but balance depends on the specific dataset [1], [4], [11], [7].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence suggests that sentiment analysis datasets are **not always balanced**.\n\n- One sentiment dataset in the evidence is explicitly **balanced**: the Twitter dataset was sampled to create “a balanced dataset” with **7,020 positive tweets and 7,020 negative tweets** ([1]).\n- However, another sentiment-related dataset is described as having **highly unbalanced** prediction targets ([2]).\n\nSo, based on the provided evidence, the answer is: **sometimes yes, but not necessarily; sentiment analysis datasets can be balanced or imbalanced depending on how they are constructed** ([1], [2]).",
+      "answer_b": "Evidence is insufficient to say that sentiment analysis datasets are generally balanced. The provided evidence shows both balanced and unbalanced examples:\n\n- A balanced sentiment dataset was created by selecting equal numbers of positive and negative tweets: 7,020 positive and 7,020 negative tweets ([1]).\n- Another sentiment dataset was explicitly made unbalanced by randomly removing positive-class documents ([7]).\n- One paper also notes that sentiment labels can be highly unbalanced ([15]).\n\nSo, based on the evidence, sentiment analysis datasets are **not necessarily balanced**; balance depends on the specific dataset and experimental setup ([1], [7], [15]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1996,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5882668852806091,
+      "fitness_end": 0.5993398606777192,
+      "generations": 41
+    }
+  }
+]

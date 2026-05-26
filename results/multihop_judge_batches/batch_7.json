@@ -1,0 +1,1084 @@
+[
+  {
+    "q_idx": 151,
+    "question": "Was there inconsistency in the portrayal of Sam Bankman-Fried's actions related to the FTX exchange between the TechCrunch report published on October 1, 2023, and the Fortune report on the opening statements in the same trial published on October 4, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch October 1 2023 report on Sam Bankman-Fried and FTX actions",
+      "Fortune October 4 2023 opening statements report in the FTX trial",
+      "compare descriptions of Bankman-Fried's role in FTX between the two reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch report says FTX’s collapse was tied to “financial discrepancies” between FTX and Alameda Research and suggests Bankman-Fried may have failed to manage crypto risk, while the Fortune report on opening statements frames him as either a “liar and a fraud” or someone who acted “in good faith.” These portrayals differ in emphasis and characterization of his actions.",
+      "answer_b": "Yes. The evidence shows a difference in portrayal: the TechCrunch report says the trial was about “the friends screwed along the way,” emphasizing harm to people close to Bankman-Fried, while the Fortune opening-statements report frames the case as a question of whether he was “a liar and a fraud” or acted in good faith.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch report says FTX’s collapse was tied to “financial discrepancies” between FTX and Alameda Research and suggests Bankman-Fried may have failed to manage crypto risk, while the Fortune report on opening statements frames him as either a “liar and a fraud” or someone who acted “in good faith.” These portrayals differ in emphasis and characterization of his actions.",
+      "answer_b": "Yes. The October 1 TechCrunch report says Bankman-Fried was trying to raise money from Apollo during the days when FTX imploded, while the October 4 Fortune opening-statements report says the prosecution presented evidence that FTX’s collapse involved internal company files, customer statements, co-conspirator testimony, and Bankman-Fried’s own words. These portrayals are different, but the evidence does not show a direct contradiction.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1985,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.6199517697095871,
+      "fitness_end": 0.6255622714757919,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 152,
+    "question": "After The Roar | Sports Writers Blog reported on the All Blacks' performance against Argentina in Christchurch on October 18, 2023, and again on their handling in the World Cup final against the Springboks on October 28, 2023, was the consistency in reporting on the All Blacks' gameplay maintained?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "After The Roar Sports Writers Blog October 18 2023 All Blacks Argentina Christchurch report",
+      "After The Roar Sports Writers Blog October 28 2023 World Cup final Springboks handling report",
+      "compare wording and evaluation of All Blacks gameplay across both After The Roar articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The reporting was consistent: both pieces portray the All Blacks as competitive but under pressure, with the Argentina match described as a hard-fought win and the World Cup final as a dramatic, tightly contested loss.",
+      "answer_b": "Yes. The reporting was consistent: both pieces describe the All Blacks negatively, noting their loss to Argentina in Christchurch and their defeat to the Springboks in the World Cup final.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The reporting was consistent: both pieces portray the All Blacks as competitive but under pressure, with the Argentina match described as a hard-fought win and the World Cup final as a dramatic, tightly contested loss.",
+      "answer_b": "Yes. The reporting was consistent in both pieces: the All Blacks were described negatively in each, with the Argentina article noting they had “downplayed” issues and were under pressure, and the World Cup final article saying they “fought” hard but came up “within a whisker” of winning.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1972,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1975,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.5744807288050651,
+      "fitness_end": 0.5830560594797134,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 153,
+    "question": "Between Polygon's article on 'The Halloween Countdown: 31 days of horror to watch' published on October 10, 2023, and the article discussing how 'Jack Skellington turned legendary composer Danny Elfman into a weirdo rock star' published on October 13, 2023, did Polygon's portrayal of Disney's marketing approach to 'The Nightmare Before Christmas' remain consistent or change?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "Polygon October 10 2023 Halloween Countdown Nightmare Before Christmas marketing description",
+      "Polygon October 13 2023 Jack Skellington Danny Elfman weirdo rock star article marketing portrayal",
+      "compare Polygon's Disney marketing framing for The Nightmare Before Christmas across both articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided excerpts discuss Polygon’s Halloween countdown and Danny Elfman’s career, but they do not describe Disney’s marketing approach to *The Nightmare Before Christmas* in a way that allows a comparison between the two articles.",
+      "answer_b": "Insufficient evidence to determine whether Polygon’s portrayal of Disney’s marketing approach to *The Nightmare Before Christmas* remained consistent or changed between those two articles.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided excerpts do not include Polygon’s portrayal of Disney’s marketing approach to *The Nightmare Before Christmas* in the October 10 article, so I can’t determine whether it stayed consistent or changed.",
+      "answer_b": "Insufficient evidence to determine whether Polygon’s portrayal of Disney’s marketing approach to *The Nightmare Before Christmas* remained consistent or changed between those two articles.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1989,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.6243228495121003,
+      "fitness_end": 0.6341463997960091,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 154,
+    "question": "Does the TalkSport article suggest a positive future for Manchester United with Jim Ratcliffe's vision, while the Sporting News article indicates a setback for Manchester United in European competitions?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TalkSport article on Jim Ratcliffe's vision for Manchester United's future",
+      "Sporting News article about Manchester United setback in European competitions",
+      "bridge: Manchester United's future vision versus European competition results"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TalkSport evidence says Ratcliffe’s vision could “signal exactly the change in fortunes” supporters want and emphasizes long-term stability and success. The Sporting News evidence says Manchester United may move on from Ten Hag “in the hopes of salvaging the 2023/24 season,” which suggests a setback.",
+      "answer_b": "Yes. The TalkSport evidence says Ratcliffe’s plans could bring “change in fortunes” and focus on “long-term stability and success” at Manchester United. The Sporting News evidence says United were “out of Europe after defeat to Bayern Munich,” which is a setback in European competition.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TalkSport evidence says Ratcliffe’s plans could bring “change in fortunes” and focus on “long-term stability and success” at Manchester United. The Sporting News evidence says United were “out of Europe after defeat to Bayern Munich,” which is a setback in European competition.",
+      "answer_b": "Yes. The TalkSport evidence says Ratcliffe’s vision could “signal exactly the change in fortunes” Manchester United supporters want, while the Sporting News evidence says United were “out of Europe after defeat to Bayern Munich,” indicating a setback in European competition.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1962,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1972,
+      "fitness_start": 0.6211549937725067,
+      "fitness_end": 0.6394049748778343,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 155,
+    "question": "Between the TechCrunch report on OpenAI's launch of GPT-3 without vision and the TechCrunch report on OpenAI's push for an \"app store for AI\" as the primary platform for obtaining AI tools, was there a change in OpenAI's strategic focus as reported by TechCrunch?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch report on OpenAI launching GPT-3 without vision capabilities",
+      "TechCrunch report on OpenAI pushing an app store for AI tools",
+      "how OpenAI's product strategy shifted from model release to AI platform ecosystem"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows a shift from launching GPT-3 as a model/product to pushing an “app store for AI” as the main platform for getting AI tools, indicating a broader product/platform strategy.",
+      "answer_b": "Yes. TechCrunch reported a shift from launching GPT-3 as a model to pushing a more product/platform-oriented strategy, including the GPT store described as an “app store for AI” and a “ship it” mindset.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows a shift from launching GPT-3 as a model/product to pushing an “app store for AI” as the main platform for getting AI tools, indicating a broader product/platform strategy.",
+      "answer_b": "Yes. TechCrunch reported a shift from OpenAI launching GPT-3 without vision to OpenAI pushing an “app store for AI” as the main platform for getting AI tools, indicating a move toward a more product- and market-focused strategy.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1987,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.6584742069244385,
+      "fitness_end": 0.6682359099388122,
+      "generations": 42
+    }
+  },
+  {
+    "q_idx": 156,
+    "question": "Considering the allegations in the unredacted lawsuit obtained by the attorneys general of 42 states and the reported experiences of Palestinians, what company is implied to have both potentially violated the Children’s Online Privacy Protection Act and is accused of having a moderation bias that suppresses certain voices, according to articles from TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Meta",
+    "sub_aspects": [
+      "TechCrunch article on 42-state lawsuit alleging COPPA violations by Meta",
+      "TechCrunch report on Palestinians experiencing moderation bias and suppressed voices",
+      "bridge: company named in both lawsuit allegations and Palestinian moderation complaints"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Meta",
+      "answer_b": "Meta.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Meta",
+      "answer_b": "Meta",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1965,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1979,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5828041523694992,
+      "fitness_end": 0.5878259122371673,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 157,
+    "question": "Who is the individual reported by The Verge to have struggled with managing two companies due to their growth and also decided to use $1 billion of customer funds for a buyout, and is the same person mentioned by TechCrunch as having pleaded not-guilty to charges of fraud and conspiracy, with allegations of committing fraud for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge report on someone struggling to manage two growing companies",
+      "The Verge article about using $1 billion of customer funds for a buyout",
+      "Bridge: identify the same person later covered by TechCrunch fraud and conspiracy charges",
+      "TechCrunch report on pleaded-not-guilty fraud and conspiracy allegations for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1996,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 21,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5122715666890144,
+      "fitness_end": 0.5350116029381752,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 158,
+    "question": "Between the TechCrunch report on EU's call for AI safeguards related to deepfake election risks and the subsequent TechCrunch report on a news publisher filing an antitrust suit against Google, citing AI's harm to their bottom line, was there a change in the portrayal of Google's involvement with AI-related issues?",
+    "question_type": "temporal_query",
+    "ground_truth": "No",
+    "sub_aspects": [
+      "TechCrunch EU calls for AI safeguards against deepfake election risks",
+      "TechCrunch news publisher antitrust suit against Google citing AI harms",
+      "Google's role in AI-related election risks and publisher revenue loss"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. In the EU deepfake-election report, Google is portrayed as an early adopter of generative AI in search and as saying it is committed to responsible development and safeguards. In the later antitrust-suit report, Google is portrayed as causing AI-related harm to publishers’ bottom lines, with its AI in search expected to reduce clicks and traffic.",
+      "answer_b": "Yes. In the EU deepfake-safeguards report, Google is portrayed as an early adopter of generative AI in search and as saying it has AI Principles and governance to address risks like misinformation. In the later antitrust-suit report, Google is portrayed more negatively, with AI described as harming publishers’ traffic and bottom line.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. In the EU deepfake-election report, Google is portrayed as an early adopter of generative AI in search and as saying it is committed to responsible development and safeguards. In the later antitrust-suit report, Google is portrayed as causing AI-related harm to publishers’ bottom lines, with its AI in search expected to reduce clicks and traffic.",
+      "answer_b": "Yes. In the EU deepfake-election report, Google is not mentioned; the focus is on platforms and OpenAI. In the later antitrust suit report, Google is directly implicated, with the publisher citing AI-related harms to its bottom line and concerns about Google’s AI training data practices.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1981,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.6891391009092331,
+      "fitness_end": 0.6960544407367706,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 159,
+    "question": "Does the article from The Verge claim that Google lacks the ability to resolve issues with Android app distribution and in-app payment systems, while the TechCrunch articles, one discussing Google's Gemini and the other an antitrust suit, both portray Google's actions or products in a positive light?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Verge article's claim about Google failing Android app distribution and payments",
+      "TechCrunch article praising Google's Gemini product or capabilities",
+      "TechCrunch antitrust suit article portraying Google's actions positively",
+      "bridge between Google platform disputes and positive TechCrunch coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says Epic argued Google had illegal monopolies in “Android app distribution” and “Android in-app payment processing,” and Tim Sweeney said it was “always been in Google’s power to solve this problem.” But the provided TechCrunch evidence does not show the Gemini article, and the antitrust-suit articles describe harms and anticompetitive effects, not a positive portrayal.",
+      "answer_b": "No. The evidence says Tim Sweeney argued it was “always been in Google’s power to solve this problem” regarding Android app distribution and payments [14], so the article does not claim Google lacks that ability. Also, the TechCrunch Gemini article is only described as “Early impressions of Google’s Gemini aren’t great” [17], and the antitrust suit article says Google’s actions cause “profound harm” [16], so they are not both positive.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says Tim Sweeney argued it was “always been in Google’s power to solve this problem” regarding Android app distribution and payments [14], so the article does not claim Google lacks that ability. Also, the TechCrunch Gemini article is only described as “Early impressions of Google’s Gemini aren’t great” [17], and the antitrust suit article says Google’s actions cause “profound harm” [16], so they are not both positive.",
+      "answer_b": "No. The evidence does not support that claim.\n\n- The Verge-related evidence says Epic will argue Google restrains competition in Android app distribution and payment processing, and that Google’s app store future is at stake.\n- The TechCrunch Gemini item only says “Early impressions of Google’s Gemini aren’t great,” which is not positive.\n- The TechCrunch antitrust-suit evidence says Google’s scheme causes “profound harm” and describes anticompetitive effects, which is also not positive.\n\nSo the articles do not all portray Google positively, and the evidence is insufficient to say The Verge claims Google lacks the ability to resolve those issues.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1992,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6496972411870956,
+      "fitness_end": 0.6528919041156769,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 160,
+    "question": "Does the Sporting News article attribute the responsibility for the narrative focus on Orlando Arcia's comments to the Atlanta Braves, while The Verge article credits the storytelling depth in 'Castlevania: Nocturne' to the game's own lore and thematic exploration?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on Orlando Arcia comments blaming Atlanta Braves narrative focus",
+      "The Verge Castlevania: Nocturne article citing lore and thematic exploration for depth",
+      "bridge between sports journalism attribution and entertainment storytelling analysis"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says, “If the Braves let this be the story of their series, that’s on them,” attributing the narrative focus to the Atlanta Braves. The Verge article says *Castlevania: Nocturne* uses major pieces of lore from the games to tell its story, crediting the depth to the franchise’s own lore and thematic exploration.",
+      "answer_b": "Yes. The Sporting News article says, “If the Braves let this be the story of their series, that’s on them,” attributing the narrative focus to the Atlanta Braves. The Verge article says *Castlevania: Nocturne* expands its mythology through “major pieces of lore” from the games and its exploration of “Afro Caribbean syncretism,” crediting the game lore and thematic exploration.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article says, “If the Braves let this be the story of their series, that’s on them,” attributing the narrative focus to the Atlanta Braves. The Verge article says *Castlevania: Nocturne* expands its mythology through “major pieces of lore” from the games and its exploration of “Afro Caribbean syncretism,” crediting the game lore and thematic exploration.",
+      "answer_b": "Yes. The Sporting News article says the Braves “do not feel they can handle a motivated Bryce Harper,” implying they are tied to the backlash over Arcia’s comments. The Verge article says *Castlevania: Nocturne* uses lore from *Rondo of Blood* and *Symphony of the Night* to tell its story about colonial hypocrisy.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1998,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.592711390554905,
+      "fitness_end": 0.5939176604151726,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 161,
+    "question": "Does the TechCrunch article suggest that users are turning to Snapchat for information about a specific region due to distrust in other platforms, while The Guardian article claims that Snapchat's platform has facilitated a different type of activity unrelated to information sharing?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article on users turning to Snapchat for Gaza information due distrust",
+      "The Guardian article on Snapchat facilitating drug dealing or other illicit activity",
+      "bridge between Snapchat as information source and Snapchat enabling unrelated activity"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch article says users are turning to Snapchat for information about Gaza because of distrust in platforms like Instagram and Facebook. The Guardian article says Snapchat has been used to facilitate drug-related activity, which is unrelated to information sharing.",
+      "answer_b": "Yes. The TechCrunch article says users are turning to Snapchat/Snap Map for information about Gaza amid distrust in platforms like Instagram and Facebook. The Guardian article says Snapchat’s platform facilitated drug sales to young customers, which is unrelated to information sharing.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch article says users are turning to Snapchat for information about Gaza because of distrust in platforms like Instagram and Facebook. The Guardian article says Snapchat has been used to facilitate drug-related activity, which is unrelated to information sharing.",
+      "answer_b": "Yes. The TechCrunch article says people are turning to Snap Map for firsthand perspectives from Gaza, with distrust in platforms like Instagram and Facebook. The Guardian article says Snapchat was used to buy drugs, which is a different activity unrelated to information sharing.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1981,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 20,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.608096320927143,
+      "fitness_end": 0.6181073933839798,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 162,
+    "question": "Which group of individuals could benefit from guides on selecting the right headphones on The Verge, access July Prime Day deals again in October according to Engadget, still find discounts on Apple products post-Black Friday also reported by Engadget, and are the focus of Mozilla's decentralized social networking future as discussed by TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Consumers.",
+    "sub_aspects": [
+      "The Verge guide on choosing the right headphones for buyers",
+      "Engadget article about October access to July Prime Day deals",
+      "Engadget report on post-Black Friday discounts for Apple products",
+      "TechCrunch article on Mozilla's decentralized social networking future for users",
+      "bridge: identify the group benefiting from headphones deals, Apple discounts, and decentralized social networking"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a specific group of individuals.",
+      "answer_b": "The evidence is insufficient to identify a specific group of individuals.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a specific group of individuals.",
+      "answer_b": "Consumers.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1992,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1970,
+      "fitness_start": 0.5992728292942047,
+      "fitness_end": 0.6265538543462754,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 163,
+    "question": "Does 'The Independent - Life and Style' article suggesting Prince William's emotional state regarding Princess Diana's death conflict with the same publication's depiction of the events leading up to her death in 'The Crown season six'?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Independent Life and Style article on Prince William's emotions about Diana's death",
+      "The Independent review of The Crown season six depicting events leading to Diana's death",
+      "bridge: compare The Independent's portrayal of William's grief with its Diana death narrative",
+      "whether The Independent's two articles present conflicting interpretations of Princess Diana's death"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The same publication says William was “left heartbroken with grief and angry at his family’s response” after Diana’s death, and it also depicts the events leading up to her death in *The Crown* season six, including Diana’s final phone call with William and Harry before the fatal crash.",
+      "answer_b": "No. The publication’s “heartbreaking” scene article says viewers found William’s reaction to Diana’s death emotional, and its season 6 fact-check article describes the events leading up to Diana’s death in Paris. The evidence does not show a contradiction between the two.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The publication’s “heartbreaking” scene article says viewers found William’s reaction to Diana’s death emotional, and its season 6 fact-check article describes the events leading up to Diana’s death in Paris. The evidence does not show a contradiction between the two.",
+      "answer_b": "No. The evidence shows the same publication says William was “left heartbroken with grief and angry at his family’s response” after learning of Diana’s death, while its season 6 coverage discusses the events leading up to Diana’s death. These are not conflicting depictions.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1974,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5511054106056691,
+      "fitness_end": 0.5626024328172207,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 164,
+    "question": "Who is the individual that was once likened to a prominent investor, admitted to challenges in overseeing a rapidly expanding crypto company, faced allegations of fraud in a legal setting, and discussed corporate governance intentions with a venture firm, as reported by TechCrunch, The Verge, Cnbc, and TechCrunch respectively?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article comparing the crypto founder to a prominent investor",
+      "The Verge interview where the founder admits difficulty overseeing rapid company growth",
+      "CNBC report on fraud allegations against the founder in a legal case",
+      "TechCrunch coverage of governance intentions discussed with a venture firm"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 2000,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.557066696882248,
+      "fitness_end": 0.5790377467870712,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 165,
+    "question": "Which company, known for its e-reader lineup dominance and hosting sale events like Prime-themed and Cyber Monday sales that feature deals from Black Friday, provides a platform described by sellers as a life-changing opportunity, and has been covered by Wired, Mashable, The Verge, and Cnbc | World Business News Leader?",
+    "question_type": "inference_query",
+    "ground_truth": "Amazon",
+    "sub_aspects": [
+      "company dominating e-reader lineup and hosting Prime Day Cyber Monday sales",
+      "seller describes the company’s platform as a life-changing opportunity",
+      "Wired Mashable The Verge CNBC coverage of sellers on that platform"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Amazon.",
+      "answer_b": "Amazon",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Amazon.",
+      "answer_b": "Amazon",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1972,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1981,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5744223043322563,
+      "fitness_end": 0.6011385023593903,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 166,
+    "question": "Between the 'Fortune' report on Donald Trump's real estate valuations published on September 26, 2023, and the 'The Age' report alleging Donald Trump increased the value of his penthouse apartment, is there agreement on the matter of inflating property values?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune September 26 2023 report on Trump real estate valuations",
+      "The Age report alleging Trump increased the value of his penthouse apartment",
+      "whether both reports describe inflating property values as a shared allegation"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both reports indicate Trump inflated property values: the Fortune report says he was defrauding banks with “fantasy” valuations, and The Age report says he increased his penthouse’s value from $200 million to $327 million, which the prosecution argued was to mask a drop in another property’s value.",
+      "answer_b": "Yes. Both reports indicate Trump inflated property values. The Fortune report says Bloomberg’s valuations were below Trump’s and that New York state claimed some Trump properties were overvalued, while The Age report specifically says Trump increased his penthouse’s value from $200 million to $327 million and that the prosecution argued this was fraudulent.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. Both reports indicate Trump inflated property values: the Fortune report says he and his company repeatedly lied about asset values on financial statements, and The Age report says he increased his penthouse’s value from $200 million to $327 million, which the prosecution argued was to mask a drop in another property’s value.",
+      "answer_b": "Yes. Both reports indicate Trump inflated property values: the Fortune report says he was defrauding banks with “fantasy” valuations, and The Age report says he increased his penthouse’s value from $200 million to $327 million, which the prosecution argued was to mask a drop in another property’s value.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1966,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1967,
+      "fitness_start": 0.5701215878129006,
+      "fitness_end": 0.5879860892891884,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 167,
+    "question": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge article on cryptocurrency industry criminal trial fraud conspiracy charges",
+      "TechCrunch report on crypto figure accused by prosecutors of fraud for personal gain",
+      "bridge: identify the same cryptocurrency-industry individual named in both reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried, the founder of FTX, is the individual facing a criminal trial on fraud and conspiracy charges. The evidence says prosecutors allege he lied and “stole billions of dollars from thousands of victims,” but it does not explicitly state “for personal gain.”",
+      "answer_b": "Sam Bankman-Fried, the founder of FTX, is the individual facing a criminal trial on fraud and conspiracy charges and accused by prosecutors of fraud for personal gain.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried. The evidence says he is on trial for wire fraud and conspiracy, and prosecutors accuse him of fraud for personal gain.",
+      "answer_b": "Sam Bankman-Fried, the founder of FTX, is the individual facing a criminal trial on fraud and conspiracy charges. The evidence says prosecutors allege he lied and “stole billions of dollars from thousands of victims,” but it does not explicitly state “for personal gain.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 19,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.5851848542690277,
+      "fitness_end": 0.5963330641388893,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 168,
+    "question": "Does the TechCrunch article suggest that users are turning to Snapchat for entertainment purposes due to trust in other platforms, while The Guardian article claims that Snapchat's platform has facilitated a different type of activity unrelated to information sharing?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch article on users turning to Snapchat for entertainment due to trust",
+      "The Guardian article on Snapchat facilitating a different non-information-sharing activity",
+      "bridge between Snapchat entertainment use and Snapchat-enabled activity in another article"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The TechCrunch article says users are turning to Snapchat/Snap Map for firsthand perspectives from Gaza because of distrust in platforms like Instagram and Facebook. The Guardian article says Snapchat has been accused of facilitating drug sales through its features.",
+      "answer_b": "Yes. The TechCrunch article says users are turning to Snapchat/Snap Map for firsthand perspectives from Gaza amid distrust in platforms like Instagram and Facebook. The Guardian article says Snapchat’s features have facilitated drug sales by connecting dealers to young customers.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The TechCrunch article says users are turning to Snapchat/Snap Map for firsthand perspectives from Gaza because of distrust in platforms like Instagram and Facebook. The Guardian article says Snapchat has been accused of facilitating drug sales through its features.",
+      "answer_b": "No. The TechCrunch article says people are turning to Snap Map for firsthand perspectives from Gaza because they distrust platforms like Instagram and Facebook and have low trust in national news outlets. The Guardian article says kids died after buying drugs on Snapchat, which is unrelated to information sharing.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1980,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1966,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5843400910496712,
+      "fitness_end": 0.5934763118624687,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 169,
+    "question": "Between the Sporting News report on Lionel Messi's involvement with Inter Miami published on October 7, 2023, and the Sporting News report on Lionel Messi's contribution to Argentina's youth movement in the forward line published on October 12, 2023, was there no change in the focus of Messi's football activities as reported by the same news source?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News October 7 2023 Lionel Messi Inter Miami involvement report focus",
+      "Sporting News October 12 2023 Lionel Messi Argentina youth movement forward line report",
+      "bridge between Messi Inter Miami club role and Argentina national team youth attack"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. On October 7, Sporting News reported Messi’s involvement with Inter Miami and that he was likely to get minutes against FC Cincinnati. On October 12, it reported Messi’s role with Argentina, including that he was likely to play for the national team and help usher in a youth movement up front.",
+      "answer_b": "No. The October 7 Sporting News report focused on Messi’s involvement with Inter Miami and whether he would get minutes against FC Cincinnati, while the October 12 report focused on his role with Argentina, including not starting against Paraguay and helping usher in a youth movement up front.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The October 7 Sporting News report focused on Messi’s involvement with Inter Miami and whether he would get minutes against FC Cincinnati, while the October 12 report focused on his role with Argentina, including not starting against Paraguay and helping usher in a youth movement up front.",
+      "answer_b": "No. The October 7 Sporting News report focused on Messi’s involvement with Inter Miami and MLS playoffs, while the October 12 report focused on Messi’s role with Argentina and its youth movement in the forward line.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1977,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 20,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6050192624330522,
+      "fitness_end": 0.6178722307085991,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 170,
+    "question": "Does 'The New York Times' article attribute the failure of the Buffalo Bills' defense to the contributions of Jordan Poyer, while the 'Sporting News' article suggests that the Baltimore Ravens' defense needs to improve before their game against the Cincinnati Bengals?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "New York Times article on Buffalo Bills defense and Jordan Poyer",
+      "Sporting News article on Baltimore Ravens defense before Bengals game",
+      "bridge: compare whether each article blames or urges improvement for team defense"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says the Bills’ defense is plagued by injuries and can’t tolerate Josh Allen’s mistakes, while Jordan Poyer is described as helping the defense through versatility and communication. It also says the Ravens’ defense needs to pick up the pieces ahead of facing the Bengals.",
+      "answer_b": "Yes. The New York Times article says the Bills’ defense is “plagued by injuries” and notes Poyer “hasn’t made as many big plays as he would like,” while the Sporting News piece says the Ravens’ defense “needs to pick up the pieces” and improve ahead of facing the Bengals.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says the New York Times article describes Jordan Poyer as a Bills safety and says he is “a new Jordan Poyer because of ayahuasca,” but it does not attribute the Bills’ defensive failure to him. The Sporting News evidence says the Ravens’ defense “needs to pick up the pieces” ahead of facing the Bengals, so that part is supported.",
+      "answer_b": "Yes. The New York Times article says the Bills’ defense is “plagued by injuries” and notes Poyer “hasn’t made as many big plays as he would like,” while the Sporting News piece says the Ravens’ defense “needs to pick up the pieces” and improve ahead of facing the Bengals.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1955,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1973,
+      "fitness_start": 0.5328541576862336,
+      "fitness_end": 0.5492631644010544,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 171,
+    "question": "Who is the pop star that was rumored to have a secret start to her relationship with a Chiefs TE, known for experiencing major events privately and for not letting paparazzi affect her, and was also the subject of a story on CBSSports.com where a friendship bracelet played a role?",
+    "question_type": "inference_query",
+    "ground_truth": "Taylor Swift",
+    "sub_aspects": [
+      "which pop star was rumored to secretly start dating a Chiefs tight end",
+      "which celebrity is known for handling major events privately and ignoring paparazzi",
+      "CBSSports.com story about a friendship bracelet involving the pop star and Chiefs TE"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Taylor Swift",
+      "answer_b": "Taylor Swift",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Taylor Swift",
+      "answer_b": "Taylor Swift",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1974,
+      "fitness_start": 0.5714188650250435,
+      "fitness_end": 0.5884651422500611,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 172,
+    "question": "Did the article from 'The Roar | Sports Writers Blog' attribute the JackJumpers' significant comeback to a specific scoring run, and does the 'Sporting News' article credit the Pakistan cricket team's historic victory to a comeback in the tournament?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Roar JackJumpers comeback article mentions a specific scoring run",
+      "Sporting News Pakistan cricket historic victory article credits a tournament comeback",
+      "bridge: compare comeback attribution in basketball and cricket articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Roar article says Jordon Crawford sparked the JackJumpers’ comeback with a “stunning 14-2 run.” The Sporting News cricket article credits Pakistan’s historic victory to a comeback in the tournament.",
+      "answer_b": "Yes. The Roar article says the JackJumpers “pulled off a remarkable comeback” after Melbourne led by as many as 16, but it does not attribute it to a specific scoring run in the provided evidence. The Sporting News cricket article does credit Pakistan’s historic victory to a comeback in the tournament.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Roar article says the JackJumpers “kept alive their record of winning every fourth term this season,” attributing their comeback to that fourth-quarter scoring run. The Sporting News article does not mention Pakistan or credit any Pakistan victory to a tournament comeback, so the evidence is insufficient for that part.",
+      "answer_b": "Yes. The Roar article says the JackJumpers “pulled off a remarkable comeback” after Melbourne led by as many as 16, but it does not attribute it to a specific scoring run in the provided evidence. The Sporting News cricket article does credit Pakistan’s historic victory to a comeback in the tournament.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1973,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1976,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1981,
+      "fitness_start": 0.544069792330265,
+      "fitness_end": 0.5594371199607849,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 173,
+    "question": "Has the broadcasting platform for NFL 'Thursday Night Football' games for NFL fans across the United States as reported by Sporting News changed between the game featuring the Detroit Lions and Green Bay Packers on September 28, 2023, and the game featuring the Chicago Bears and Carolina Panthers on November 9, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "No",
+    "sub_aspects": [
+      "Sporting News report on Lions vs Packers Thursday Night Football broadcast platform September 28 2023",
+      "Sporting News report on Bears vs Panthers Thursday Night Football broadcast platform November 9 2023",
+      "compare Sporting News Thursday Night Football broadcast platform listings across those two 2023 games"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Lions-Packers game on Sept. 28, 2023 was aired on Amazon Prime Video in the U.S. [10], and the Bears-Panthers game on Nov. 9, 2023 was also aired on Amazon Prime Video in the U.S. [14].",
+      "answer_b": "Yes. The Lions-Packers game on Sept. 28 was streamed on **Amazon Prime Video** in the U.S. [3], and the Bears-Panthers game on Nov. 9 was also on **Amazon** with local over-the-air broadcasts in the teams’ markets [4]. So the U.S. broadcasting platform did **not** change.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Lions-Packers game on Sept. 28 was streamed on **Amazon Prime Video** in the U.S. [3], and the Bears-Panthers game on Nov. 9 was also on **Amazon** with local over-the-air broadcasts in the teams’ markets [4]. So the U.S. broadcasting platform did **not** change.",
+      "answer_b": "Yes. The Lions-Packers game was reported to air on **Amazon Prime Video** for U.S. viewers, and the Bears-Panthers game was also reported to air on **Amazon Prime Video**. So the broadcasting platform **did not change**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1982,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6433299243450165,
+      "fitness_end": 0.6572574332356453,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 174,
+    "question": "Does the article from The Verge suggest that Google has the capability to address issues with Android app distribution and in-app payment systems, while the TechCrunch articles imply that Google's practices in both app distribution and news content distribution are anticompetitive?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article on Google fixing Android app distribution and payments",
+      "TechCrunch article alleging Google app distribution practices are anticompetitive",
+      "TechCrunch article alleging Google news content distribution practices are anticompetitive",
+      "bridge between Android app distribution and news content distribution antitrust claims"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Verge evidence says Epic argued Google’s problems could have been solved by Google and that “it’s always been in Google’s power to solve this problem,” referring to Android app distribution and payment processing. The TechCrunch evidence says Google is accused of anticompetitive behavior in app distribution and of “siphon[ing] off” news publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "answer_b": "Yes. The Verge evidence says it has “always been in Google’s power to solve this problem” regarding Android app distribution and payment processing. The TechCrunch evidence says Google’s practices cause “anticompetitive effects” and harm competition, but it is about digital ad technologies/news, not Android app distribution.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Verge evidence says Google will argue Android app distribution and in-app payment processing are tied to safety, discovery, and developer tools, suggesting it can address those issues through its system. The TechCrunch evidence says Google’s app-store practices are “anticompetitive,” and its news/content practices are also described as anticompetitive and harming publishers’ bottom lines.",
+      "answer_b": "Yes. The Verge evidence says Epic argued Google’s problems could have been solved by Google and that “it’s always been in Google’s power to solve this problem,” referring to Android app distribution and payment processing. The TechCrunch evidence says Google is accused of anticompetitive behavior in app distribution and of “siphon[ing] off” news publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1998,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1975,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5991131454706192,
+      "fitness_end": 0.6158220171928406,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 175,
+    "question": "Does the Sporting News article featuring the SuperDraft app suggest Rashee Rice will be a key player in the Sunday morning game in Frankfurt, while the same source implies that New England's defensive strategy will provide Rashee Rice with more opportunities in Week 15, or do both articles agree on the significance of Rashee Rice's role in their respective games?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News SuperDraft app article on Rashee Rice key player Frankfurt game",
+      "Sporting News article on New England defensive strategy giving Rashee Rice opportunities Week 15",
+      "bridge: compare Rashee Rice role significance across Sporting News SuperDraft and Week 15 articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Both articles agree on the significance of Rashee Rice’s role in their respective games. The SuperDraft article says Rice “popped out as the first prop” and expects him to be “very busy” in Frankfurt, while the Week 15 DFS article says “Rice is not one of” the Chiefs’ receiver issues, indicating he is a key player.",
+      "answer_b": "Both articles agree on the significance of Rashee Rice’s role in their respective games. The SuperDraft app article says Rice “popped out as the first prop” and expects him to be “very busy” in Frankfurt, while the Week 15 article says New England may try to take away Travis Kelce, which could mean “opportunities could be coming even more often for Rice.”",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Both articles agree on the significance of Rashee Rice’s role in their respective games. Evidence says he should be “very busy through all four frames in Frankfurt” in the Sunday morning game, and in Week 15 he is described as Kansas City’s “best skill-position player” and a player who “quietly posted 57” with more opportunity due to Isiah Pacheco being banged up.",
+      "answer_b": "Both articles agree on the significance of Rashee Rice’s role in their respective games. The SuperDraft article says Rice “popped out as the first prop” and expects him to be “very busy” in Frankfurt, while the Week 15 DFS article says “Rice is not one of” the Chiefs’ receiver issues, indicating he is a key player.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 2000,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1967,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.543953363597393,
+      "fitness_end": 0.5497556522488594,
+      "generations": 50
+    }
+  }
+]

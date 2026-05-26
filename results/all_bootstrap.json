@@ -1,0 +1,165 @@
+{
+  "csml": {
+    "ga_vs_bm25": {
+      "wr_point": 0.4020100502512563,
+      "ci_low": 0.32160804020100503,
+      "ci_high": 0.47738693467336685,
+      "n_ga": 80,
+      "n_base": 119,
+      "n_tie": 1
+    },
+    "ablation_random_fitness_vs_greedy": {
+      "wr_point": 0.4292929292929293,
+      "ci_low": 0.36683417085427134,
+      "ci_high": 0.49230769230769234,
+      "n_ga": 85,
+      "n_base": 113,
+      "n_tie": 2
+    },
+    "ablation_no_subaspect_vs_greedy": {
+      "wr_point": 0.5736040609137056,
+      "ci_low": 0.51010101010101,
+      "ci_high": 0.635,
+      "n_ga": 113,
+      "n_base": 84,
+      "n_tie": 3
+    },
+    "ga_vs_greedy_PRIMARY": {
+      "wr_point": 0.5736040609137056,
+      "ci_low": 0.5,
+      "ci_high": 0.6482412060301508,
+      "n_ga": 113,
+      "n_base": 84,
+      "n_tie": 3
+    },
+    "ga_vs_mmr_PRIMARY": {
+      "wr_point": 0.601010101010101,
+      "ci_low": 0.545,
+      "ci_high": 0.6649746192893401,
+      "n_ga": 119,
+      "n_base": 79,
+      "n_tie": 2
+    },
+    "ablation_random_fitness_noconstraints_vs_greedy": {
+      "wr_point": 0.3979591836734694,
+      "ci_low": 0.34673366834170855,
+      "ci_high": 0.45918367346938777,
+      "n_ga": 78,
+      "n_base": 118,
+      "n_tie": 4
+    },
+    "hybrid_vs_greedy": {
+      "wr_point": 0.6934673366834171,
+      "ci_low": 0.6142131979695431,
+      "ci_high": 0.7839195979899497,
+      "n_ga": 138,
+      "n_base": 61
+    },
+    "hybrid_vs_bm25": {
+      "wr_point": 0.57,
+      "ci_low": 0.55,
+      "ci_high": 0.59,
+      "n_ga": 114,
+      "n_base": 86
+    },
+    "hybrid_vs_ga": {
+      "wr_point": 0.635,
+      "ci_low": 0.57,
+      "ci_high": 0.705,
+      "n_ga": 127,
+      "n_base": 73
+    }
+  },
+  "matsci": {
+    "ga_vs_bm25": {
+      "wr_point": 0.39195979899497485,
+      "ci_low": 0.35353535353535354,
+      "ci_high": 0.43,
+      "n_ga": 78,
+      "n_base": 121,
+      "n_tie": 1
+    },
+    "ablation_random_fitness_vs_greedy": {
+      "wr_point": 0.37185929648241206,
+      "ci_low": 0.2964824120603015,
+      "ci_high": 0.4321608040201005,
+      "n_ga": 74,
+      "n_base": 125,
+      "n_tie": 1
+    },
+    "ablation_no_subaspect_vs_greedy": {
+      "wr_point": 0.5583756345177665,
+      "ci_low": 0.49246231155778897,
+      "ci_high": 0.6275510204081632,
+      "n_ga": 110,
+      "n_base": 87,
+      "n_tie": 3
+    },
+    "ga_vs_greedy_PRIMARY": {
+      "wr_point": 0.5888324873096447,
+      "ci_low": 0.505,
+      "ci_high": 0.6683673469387755,
+      "n_ga": 116,
+      "n_base": 81,
+      "n_tie": 3
+    },
+    "ga_vs_mmr_PRIMARY": {
+      "wr_point": 0.6173469387755102,
+      "ci_low": 0.5333333333333333,
+      "ci_high": 0.711340206185567,
+      "n_ga": 121,
+      "n_base": 75,
+      "n_tie": 4
+    },
+    "ablation_random_fitness_noconstraints_vs_greedy": {
+      "wr_point": 0.36683417085427134,
+      "ci_low": 0.29949238578680204,
+      "ci_high": 0.43,
+      "n_ga": 73,
+      "n_base": 126,
+      "n_tie": 1
+    },
+    "hybrid_vs_greedy": {
+      "wr_point": 0.6565656565656566,
+      "ci_low": 0.5867346938775511,
+      "ci_high": 0.72,
+      "n_ga": 130,
+      "n_base": 68
+    },
+    "hybrid_vs_bm25": {
+      "wr_point": 0.4371859296482412,
+      "ci_low": 0.385,
+      "ci_high": 0.494949494949495,
+      "n_ga": 87,
+      "n_base": 112
+    },
+    "hybrid_vs_ga": {
+      "wr_point": 0.635,
+      "ci_low": 0.585,
+      "ci_high": 0.685,
+      "n_ga": 127,
+      "n_base": 73
+    },
+    "hybrid_z50_vs_greedy": {
+      "wr_point": 0.6532663316582915,
+      "ci_low": 0.615,
+      "ci_high": 0.6934673366834171,
+      "n_h": 130,
+      "n_b": 69
+    },
+    "hybrid_z50_vs_bm25": {
+      "wr_point": 0.495,
+      "ci_low": 0.435,
+      "ci_high": 0.565,
+      "n_h": 99,
+      "n_b": 101
+    },
+    "hybrid_z50_vs_ga": {
+      "wr_point": 0.6345177664974619,
+      "ci_low": 0.5736040609137056,
+      "ci_high": 0.696969696969697,
+      "n_h": 125,
+      "n_b": 72
+    }
+  }
+}

@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 201,
+    "question": "Do they report results only on English data?",
+    "ground_truth": "Yes",
+    "paper_title": "A Question-Entailment Approach to Question Answering",
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows they report results on multiple languages, not only English.\n\n- In **[11]**, X-Stance explicitly uses **German, French, and Italian** data: “From the remaining German and French data…” and “We designated Italian as a test-only language.”\n- In **[14]**, results are reported for **French and German** as well as English: “The results on the French and German datasets…” and “the overall performance for French and German are much smaller than those for English.”\n- In **[2]** and **[17]**, the paper discusses testing on **English, Chinese, Korean, Japanese, and French**.\n\nSo, based on the provided evidence, they do **not** report results only on English data.",
+      "answer_b": "No. The evidence shows that the paper reports results on non-English data as well, not only English.\n\n- In **[6]**, the authors explicitly discuss testing on **English and Chinese**, and also mention **Korean** and translated data into multiple languages.\n- In **[3]**, results are reported for **Chinese→English** translation and compare models on that task.\n- In **[9]**, the paper uses **Chinese-English**, **English-French**, and **English-Japanese** datasets.\n- In **[18]**, the multilingual sentiment analysis evaluation uses **four languages**.\n- In **[10]** and **[8]**, the X-Stance dataset includes **German, French, and Italian** data, with Italian as a test-only language.\n\nSo, based on the evidence, they do **not** report results only on English data.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence indicates they do **not** report results only on English data.\n\n- In **[1]**, the paper discusses **cross-lingual performance** and says it “clearly increases when all questions are given in English,” which implies evaluation involves more than English data.\n- In **[6]**, they explicitly use **Italian, German, and French** data splits.\n- In **[8]**, the dataset is translated into **eleven target languages** and annotated in both the translated set and the English set.\n- In **[11]**, they report BLEU scores for translation **from and into Latvian**, as well as English-Estonian and English-Latvian.\n- In **[24]**, results are reported on **X-Hindi pairs** with multiple source languages.\n- In **[25]**, the paper notes Portuguese NLI as a new dataset and baseline, indicating non-English data.\n\nSo, based on the evidence, the answer is **no**.",
+      "answer_b": "No. The evidence shows that the paper reports results on non-English data as well, not only English.\n\n- In **[6]**, the authors explicitly discuss testing on **English and Chinese**, and also mention **Korean** and translated data into multiple languages.\n- In **[3]**, results are reported for **Chinese→English** translation and compare models on that task.\n- In **[9]**, the paper uses **Chinese-English**, **English-French**, and **English-Japanese** datasets.\n- In **[18]**, the multilingual sentiment analysis evaluation uses **four languages**.\n- In **[10]** and **[8]**, the X-Stance dataset includes **German, French, and Italian** data, with Italian as a test-only language.\n\nSo, based on the evidence, they do **not** report results only on English data.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 26,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5749638348817826,
+      "fitness_end": 0.5880152434110641,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 202,
+    "question": "Do the authors report results only on English data?",
+    "ground_truth": "Yes",
+    "paper_title": "Revisiting Summarization Evaluation for Scientific Articles",
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows the authors report results on multiple languages, not only English.\n\n- In X-Stance, they discuss cross-lingual performance and note that it increases when all questions are given in English, implying evaluation beyond English-only settings [1].\n- The dataset filtering mentions English comments specifically, but that is about data preprocessing, not the only language used for results [2].\n- Other papers in the evidence explicitly report multilingual or non-English results, such as German, Latvian, Estonian, Chinese, Turkish, Portuguese, Spanish, French, Mandarin, and Japanese [3], [4], [6], [11], [12], [14], [17], [18], [15].\n\nSo, based on the provided evidence, the authors do not report results only on English data.",
+      "answer_b": "No. The authors report results on multiple languages, not only English.\n\nEvidence:\n- X-Stance includes multilingual data and discusses cross-lingual performance when questions are given in English [2], and it even designates Italian as a test-only language while using German and French data for validation/test splits [18].\n- Other papers in the evidence also explicitly report non-English or multilingual experiments/data, such as Chinese NLP tasks [10], translated and original Spanish test sets [12], and translation into multiple target languages [17].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The authors report results on multiple languages, not only English.\n\nEvidence:\n- X-Stance includes multilingual data and discusses cross-lingual performance when questions are given in English [2], and it even designates Italian as a test-only language while using German and French data for validation/test splits [18].\n- Other papers in the evidence also explicitly report non-English or multilingual experiments/data, such as Chinese NLP tasks [10], translated and original Spanish test sets [12], and translation into multiple target languages [17].",
+      "answer_b": "No. The authors do **not** report results only on English data.\n\nEvidence:\n- In **[5]**, the paper says experiments were conducted on **two datasets of Spanish clinical narrative**: NUBes-PHI and MEDDOCAN 2019.\n- In **[19]**, it states that **error annotations were only available for English**, so some scores were calculated on the **English CoNLL corpus**.\n- In **[24]**, the authors say they used **two datasets for both Turkish and English**.\n\nSo the evidence shows results on **multiple languages**, not English only.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1995,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5477798268198967,
+      "fitness_end": 0.5574622124433517,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 203,
+    "question": "What was the baseline for this task?",
+    "ground_truth": "The baseline system for the SLC task is a very simple logistic regression classifier with default parameters. The baseline for the FLC task generates spans and selects one of the 18 techniques randomly.",
+    "paper_title": "Findings of the NLP4IF-2019 Shared Task on Fine-Grained Propaganda Detection",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify a single specific task unambiguously enough to answer definitively. Several chunks mention baselines for different tasks, but the only explicit baseline descriptions are task-specific:\n\n- For the RUN task, the best baseline model was **NO-MOVE**; the paper also says the baselines were “simple baselines” providing lower bounds, with NO-MOVE reaching 30.3% accuracy on single sentences and 0.3 on complete paragraphs ([28]).\n- For the privacy policy QA task, the human baseline was computed by treating each reference answer as a prediction and averaging the maximum F1 across references ([29]).\n- For the propaganda detection tasks, one baseline was a random span/technique selector for FLC ([18]) and a logistic regression using sentence length for SLC ([20]).\n\nIf you meant one of these tasks, please specify which one.",
+      "answer_b": "The evidence does **not specify a single baseline** for “this task” in general. It only says that the paper considered **baselines** for the task, without naming them in the provided chunks ([1], [3], [25]).  \n\nIf you mean the **Article–Entity Placement** task in *Automated News Suggestions for Populating Wikipedia Entity Pages*, one baseline explicitly mentioned is:\n\n- **B1:** “The first baseline uses only the salience-based features by Dunietz and Gillick” ([25]).\n\nBut the provided evidence is **insufficient to identify all baselines** for the task.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify the baseline for “this task.” The only relevant chunk is **[1]**, which says, “Baselines. We consider the following baselines for this task,” but it does **not** list or describe them.",
+      "answer_b": "The evidence does not identify a single specific task unambiguously enough to answer definitively. Several chunks mention baselines for different tasks, but the only explicit baseline descriptions are task-specific:\n\n- For the RUN task, the best baseline model was **NO-MOVE**; the paper also says the baselines were “simple baselines” providing lower bounds, with NO-MOVE reaching 30.3% accuracy on single sentences and 0.3 on complete paragraphs ([28]).\n- For the privacy policy QA task, the human baseline was computed by treating each reference answer as a prediction and averaging the maximum F1 across references ([29]).\n- For the propaganda detection tasks, one baseline was a random span/technique selector for FLC ([18]) and a logistic regression using sentence length for SLC ([20]).\n\nIf you meant one of these tasks, please specify which one.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 32,
+      "ga_tokens": 1995,
+      "greedy_chunks": 47,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 36,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6124924704432488,
+      "fitness_end": 0.6149712473154068,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 204,
+    "question": "How was the dataset collected?",
+    "ground_truth": "from 3rd to 9th grade science questions collected from 12 US states",
+    "paper_title": "Multi-class Hierarchical Question Classification for Multiple Choice Science Exams",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to answer **how the dataset was collected** for a specific dataset, because the prompt does not identify which dataset is being asked about, and the evidence only gives collection details for some datasets.\n\nExamples of collection-related evidence include:\n- **[8]**: the ancient-modern Chinese dataset was collected by gathering **1.7K bilingual ancient-modern Chinese articles from the internet**.\n- **[16]**: the Google news dataset was built by retrieving documents by **event-related words** and combining documents from **30 events**.\n- **[28]**: the Twitter dataset was collected from **tweets published in December 2010 using the Twitter streaming API**.\n- **[35]**: Food.com data was **scraped from Food.com**.\n\nBut without knowing which dataset you mean, I can’t give a specific collection method from the evidence.",
+      "answer_b": "The evidence is insufficient to identify **which specific dataset** the question refers to. The provided chunks describe multiple different datasets and collection methods, for example:\n\n- **Crowdsourcing via CrowdFlower** for a dialog dataset ([5])\n- **Collected using Twitter API** for OLID ([8])\n- **Collected from the internet** for ancient-modern Chinese translation ([19])\n- **Scraped from Food.com** for recipe interactions ([32])\n\nBecause the question asks “How was the dataset collected?” without naming the dataset, I can’t answer specifically from the evidence alone.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify **which specific dataset** the question refers to. The provided chunks describe multiple different datasets and collection methods, for example:\n\n- **Crowdsourcing via CrowdFlower** for a dialog dataset ([5])\n- **Collected using Twitter API** for OLID ([8])\n- **Collected from the internet** for ancient-modern Chinese translation ([19])\n- **Scraped from Food.com** for recipe interactions ([32])\n\nBecause the question asks “How was the dataset collected?” without naming the dataset, I can’t answer specifically from the evidence alone.",
+      "answer_b": "The evidence is **insufficient to answer this question specifically**. None of the provided chunks identify a single dataset unambiguously and explain its collection method in enough detail to answer “How was the dataset collected?” in a dataset-specific way.\n\nThe closest relevant evidence is:\n- **[6]** DeepMine: “It was collected using crowdsourcing… The data collection was done using an Android application. Each respondent installed the application on his/her personal device and recorded several phrases in different sessions.”\n- **[7]** Car-speak data: “We can acquire this data using modern web-scraping tools such as beautiful-soup. The data is publicly available…”\n- **[10]** Food.com data: “Our raw data consists of 270K recipes and 1.4M user-recipe interactions (reviews) scraped from Food.com…”\n- **[13]** Ancient-Modern Chinese dataset: “we collected 1.7K bilingual ancient-modern Chinese articles from the internet.”\n- **[14]** Twitter profile-change dataset: “We first manually curate a set of political accounts on Twitter… then collect the profile information of all the followers…”\n\nBut since the question does not specify which dataset, and the evidence covers multiple different datasets with different collection methods, a precise answer cannot be given from the provided evidence alone.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 2000,
+      "greedy_chunks": 40,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 30,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5823126673698424,
+      "fitness_end": 0.5893545150756836,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 205,
+    "question": "How successful are the approaches used to solve word segmentation in Vietnamese?",
+    "ground_truth": "Their accuracy in word segmentation is about 94%-97%.",
+    "paper_title": "State-of-the-Art Vietnamese Word Segmentation",
+    "ga_vs_greedy": {
+      "answer_a": "The approaches used for Vietnamese word segmentation are reported as fairly successful, with machine learning methods achieving about **94%–97% accuracy** on annotated corpora ([7]). Specific SVM-based studies reported **94.05%** and **97.2%** results ([4]). The paper also notes that word segmentation toolkits have both advantages and disadvantages, and that the review was intended to shed light on system enhancement rather than claim a perfect solution ([1]). Evidence is insufficient to conclude that any approach fully solves the task.",
+      "answer_b": "The paper indicates that Vietnamese word segmentation approaches have been quite successful overall, but performance varies by method and corpus.\n\n- The review states that “all studies mentioned in the table have accuracy around 94–97% based on their provided corpus” [2].\n- For specific systems evaluated on the same EVBNews corpus, vnTokenizer achieved 95.6% and JVnSegmenter 93.4% [7].\n- For SVM-based methods, one study reported 94.05% and another 97.2% [11].\n\nSo, based on the evidence, the approaches are generally successful, with reported accuracies in the mid-90% range [2], [7], [11].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence suggests that Vietnamese word segmentation approaches have been **fairly successful, but performance varies by method and dataset**.\n\n- The review notes that existing Vietnamese word segmentation toolkits were evaluated on the same corpus to show their **advantages and disadvantages**, implying that methods differ in effectiveness rather than one universally dominating [1].\n- Specific SVM-based approaches achieved **94.05%** on a segmented corpus of 8,000 sentences and **97.2%** on 45,531 segmented sentences, showing strong performance for this approach [16].\n- The paper also states that the **best** Vietnamese word segmentation methods are **machine learning approaches trained on labeled corpora**, though it notes these are **hard and expensive to apply in other domains** [10].\n- More generally, Vietnamese word segmentation is described as a **basic task** in Vietnamese NLP, meaning it is important and actively studied, but the evidence does not provide a single overall success rate across all approaches [8].\n\nSo, based on the provided evidence, Vietnamese word segmentation methods appear **quite successful in practice**, with some reported high accuracies, but the evidence is **insufficient to conclude a single overall level of success across all approaches** [1][10][16].",
+      "answer_b": "The approaches used for Vietnamese word segmentation are reported as fairly successful, with machine learning methods achieving about **94%–97% accuracy** on annotated corpora ([7]). Specific SVM-based studies reported **94.05%** and **97.2%** results ([4]). The paper also notes that word segmentation toolkits have both advantages and disadvantages, and that the review was intended to shed light on system enhancement rather than claim a perfect solution ([1]). Evidence is insufficient to conclude that any approach fully solves the task.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1997,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 16,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.7491992354393004,
+      "fitness_end": 0.7503333002328872,
+      "generations": 25
+    }
+  },
+  {
+    "q_idx": 206,
+    "question": "which multilingual approaches do they compare with?",
+    "ground_truth": "BIBREF19; BIBREF20",
+    "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence only clearly identifies one multilingual approach being compared: **multilingual training paired with subsequent monolingual finetuning** in the Copenhagen SIGMORPHON study, which is said to outperform other architectures and improve over the baseline by 18.30% ([1]). It also mentions **multilingual training** more generally, with multilingual results 7.96% higher than monolingual ones on average ([13]).\n\nHowever, the evidence does **not specify the full set of multilingual approaches being compared against each other**. So the exact answer to “which multilingual approaches do they compare with?” is **insufficiently supported by the provided evidence**.",
+      "answer_b": "They compare the multilingual approach against **monolingual models** and against **other multilingual architectures**. Specifically, the paper says that “the multi-tasking approach paired with multilingual training and subsequent monolingual finetuning” outperforms “the other architectures” and that multilingual results are “7.96% higher than monolingual ones on average” [1, 6]. It also compares different multilingual pairings/models, noting that the best models show no strong linguistic patterns and mentioning pairings such as **en–sv**, **fr–es**, and **de–sv** [4]. \n\nEvidence is insufficient to identify a more detailed full list of all compared multilingual approaches beyond these descriptions.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence only clearly identifies one multilingual approach being compared: **multilingual training paired with subsequent monolingual finetuning** in the Copenhagen SIGMORPHON study, which is said to outperform other architectures and improve over the baseline by 18.30% ([1]). It also mentions **multilingual training** more generally, with multilingual results 7.96% higher than monolingual ones on average ([13]).\n\nHowever, the evidence does **not specify the full set of multilingual approaches being compared against each other**. So the exact answer to “which multilingual approaches do they compare with?” is **insufficiently supported by the provided evidence**.",
+      "answer_b": "The evidence is insufficient to identify which multilingual approaches they compare with. The only relevant evidence says they used “three method settings for comparison” ([2]), but it does not name the multilingual approaches.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1997,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.6172568812966347,
+      "fitness_end": 0.6190870180726051,
+      "generations": 22
+    }
+  },
+  {
+    "q_idx": 207,
+    "question": "Which hand-crafted features are combined with word2vec?",
+    "ground_truth": "three hand-crafted polarity scores, which are minimum, mean, and maximum polarity scores",
+    "paper_title": "Generating Word and Document Embeddings for Sentiment Analysis",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that **part-of-speech (POS) and morphological features** are combined with word2vec in one setup: the paper states **“word-surface-POS-morph” uses all the features (surface, POS, and morphological)** ([5]). It also notes that **extra handcrafted feature embedding such as pos-tagging are supported** in an embedding layer ([19]).\n\nHowever, the evidence is **insufficient to say that these are the only hand-crafted features combined with word2vec in general**.",
+      "answer_b": "The evidence does not identify a specific set of hand-crafted features that are combined with word2vec in general. It only states that in one sentiment-analysis study, word2vec embeddings were “combine[d] … with hand-crafted features to create document vectors” ([11]), but it does not specify which hand-crafted features those were. Evidence [20] mentions that “extra handcrafted feature embedding such as pos-tagging are supported,” but it does not say these were combined with word2vec in the cited study. So the evidence is insufficient to name the exact hand-crafted features.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence shows that **hand-crafted features are combined with word2vec by concatenating supervised polarity scores to word vectors** in the sentiment analysis paper: “All of our approaches performed better when we used the supervised scores, which are extracted on a review basis, and concatenated them to word vectors” [17]. It also specifies that the hand-crafted features include **minimum, mean, and maximum polarity scores** (“3 feats”) and that the **supervised 4-scores feature** performed best [17].\n\nSo, the hand-crafted features combined with word2vec are **polarity-score features**: **minimum, mean, maximum, and supervised 4-score features** [17].",
+      "answer_b": "The evidence indicates that **part-of-speech (POS) and morphological features** are combined with word2vec in one setup: the paper states **“word-surface-POS-morph” uses all the features (surface, POS, and morphological)** ([5]). It also notes that **extra handcrafted feature embedding such as pos-tagging are supported** in an embedding layer ([19]).\n\nHowever, the evidence is **insufficient to say that these are the only hand-crafted features combined with word2vec in general**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 2000,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5993287414312363,
+      "fitness_end": 0.6137287825345993,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 208,
+    "question": "What data was presented to the subjects to elicit event-related responses?",
+    "ground_truth": "7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw)",
+    "paper_title": "Deep Learning the EEG Manifold for Phonological Categorization from Active Thoughts",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence says ERP components are “triggered by an event (in our case the presentation of a new word to a participant in an experiment)” [1]. So the data presented to the subjects was **a new word** [1].",
+      "answer_b": "The evidence does not specify what data was presented to the subjects to elicit event-related responses. The closest relevant evidence only says that the ISEAR dataset was created by collecting questionnaires where respondents reported situations in which they experienced emotions, but it does not explicitly state the exact data presented to subjects for eliciting event-related responses ([2]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The subjects were presented with **the presentation of a new word to a participant in an experiment**, which triggered ERP/event-related responses such as the N400 and P600 ([1]). Evidence [1] states that ERP components are “triggered by an event (in our case the presentation of a new word to a participant in an experiment).”",
+      "answer_b": "The evidence does not specify what data was presented to the subjects to elicit event-related responses. The closest relevant evidence only says that the ISEAR dataset was created by collecting questionnaires where respondents reported situations in which they experienced emotions, but it does not explicitly state the exact data presented to subjects for eliciting event-related responses ([2]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1996,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 20,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5685770973563194,
+      "fitness_end": 0.5753127723932266,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 209,
+    "question": "How many annotators tagged each text?",
+    "ground_truth": "three annotators",
+    "paper_title": "Humor Detection in English-Hindi Code-Mixed Social Media Content : Corpus and Baseline System",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does **not** provide a single answer for “How many annotators tagged each text?” across all papers.\n\nWhat is stated is:\n- In the argumentation mining study, **three independent annotators** annotated all documents ([1]).\n- In the machine reading comprehension gold standard study, **one annotator** annotated the samples, and **a second annotator** checked 20% of them ([4]).\n- In Multi-SimLex, **each annotator** scored all pairs, but the number of annotators per language was at least **ten valid annotations per word pair** ([2], [17]).\n\nSo, **insufficient evidence for one universal number**.",
+      "answer_b": "The evidence is insufficient to determine how many annotators tagged each text.\n\nWhat the paper evidence does say is that in Multi-SimLex, “145 human annotators were asked to score all 1,888 pairs” [2], and “each annotator must score the entire set of 1,888 pairs” [1]. However, it does not state how many annotators tagged each individual text/pair beyond that overall annotation setup.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine how many annotators tagged **each text** in general.\n\nWhat the evidence does show is:\n- In one study, **three independent annotators** annotated all documents ([1]).\n- In another corpus, **one of eight annotators** manually annotated each note ([16]).\n- In Multi-SimLex, **each annotator scored the entire set**, but the number of annotators per text is not explicitly stated in the provided chunk ([5], [20]).\n\nSo, based only on the provided evidence, there is **no single number** that applies to “each text.”",
+      "answer_b": "The evidence is insufficient to determine how many annotators tagged each text.\n\nWhat the paper evidence does say is that in Multi-SimLex, “145 human annotators were asked to score all 1,888 pairs” [2], and “each annotator must score the entire set of 1,888 pairs” [1]. However, it does not state how many annotators tagged each individual text/pair beyond that overall annotation setup.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 1995,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6425139293074609,
+      "fitness_end": 0.655318933725357,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 210,
+    "question": "What is te core component for KBQA?",
+    "ground_truth": "answer questions by obtaining information from KB tuples ",
+    "paper_title": "Improved Neural Relation Detection for Knowledge Base Question Answering",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that KBQA systems have **two key tasks**: **entity linking** and **relation detection** [14]. It also says KBQA systems typically **generate a KB query** from the question [14], and that the pipeline in one system uses an existing entity linker to produce top-K linked entities before generating KB queries [20].  \n\nHowever, the evidence is **insufficient to identify a single “core component”** for KBQA, because the paper describes multiple key components rather than one uniquely core component [14, 20].",
+      "answer_b": "The core components for KBQA are **entity linking** and **relation detection**. Evidence: the paper states that a KBQA system performs two key tasks: “(1) entity linking … and (2) relation detection” [17]. It also says the system “takes an existing entity linker” and then generates KB queries [7], and that relation detection helps re-rank entities and improve KBQA performance [5].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify the core component for KBQA. The provided paper evidence only says that KBQA “aims to answer questions based on an external large-scale KB such as Freebase or ProBase” and contrasts it with KBMRC, but it does not state a specific “core component” for KBQA ([2]).",
+      "answer_b": "The evidence indicates that KBQA systems have **two key tasks**: **entity linking** and **relation detection** [14]. It also says KBQA systems typically **generate a KB query** from the question [14], and that the pipeline in one system uses an existing entity linker to produce top-K linked entities before generating KB queries [20].  \n\nHowever, the evidence is **insufficient to identify a single “core component”** for KBQA, because the paper describes multiple key components rather than one uniquely core component [14, 20].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 32,
+      "ga_tokens": 1995,
+      "greedy_chunks": 38,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 41,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.574258990585804,
+      "fitness_end": 0.5804887942969799,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 211,
+    "question": "What dataset does this approach achieve state of the art results on?",
+    "ground_truth": "the English-German dataset",
+    "paper_title": "Distilling Translations with Visual Awareness",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify **which dataset** “this approach” achieves state-of-the-art results on. The closest relevant evidence says that in one experiment, “our model achieves 79.99% accuracy with ensemble model and is the state of the art” on **the test set** of the dataset used in that study, but the dataset name is not given in the provided chunk [27].",
+      "answer_b": "The evidence indicates the approach achieves state-of-the-art results on the **test set of the text similarity dataset used in Query-based Attention CNN for Text Similarity Map**: “our model achieves **79.99% accuracy with ensemble model and is the state of the art**” [8]. \n\nEvidence is insufficient to identify the dataset by a specific named benchmark from the provided chunk alone [8].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates the approach achieves state-of-the-art results on the **test set of the text similarity dataset used in Query-based Attention CNN for Text Similarity Map**: “our model achieves **79.99% accuracy with ensemble model and is the state of the art**” [8]. \n\nEvidence is insufficient to identify the dataset by a specific named benchmark from the provided chunk alone [8].",
+      "answer_b": "The evidence is insufficient to identify a single specific dataset for “this approach.”\n\nThe closest relevant evidence says the approach was evaluated on “multiple real-world datasets” and “significantly improves the state of the art” by 24.3% AUC, but it does not name which dataset(s) achieved state-of-the-art results ([7]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 32,
+      "ga_tokens": 1999,
+      "greedy_chunks": 33,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 30,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5691939175128936,
+      "fitness_end": 0.5740059837698936,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 212,
+    "question": "How are sentences selected from the summary graph?",
+    "ground_truth": " finding the important sentences from the story; extracting the key information from those sentences using their AMR graphs",
+    "paper_title": "Text Summarization using Abstract Meaning Representation",
+    "ga_vs_greedy": {
+      "answer_a": "Sentences are selected from the summary graph by **finding the words aligned with the selected graph and outputting them as the predicted summary**; the alignments map words in the original sentence to nodes or edges in the AMR graph ([2]). More specifically, the pipeline first identifies **few important sentences** from the story, then extracts a **sub-graph** from those sentences to form the summary graph ([1], [4], [6]). The paper also describes selecting the **subtree hanging from the verb closest to the most referred entity** as the summary AMR ([9]).",
+      "answer_b": "Sentences are selected by first identifying the **most referred entity** in the graph, then finding the **closest verb** to that entity, and finally selecting the **subtree hanging from that verb** as the summary AMR/sentence representation [13]. The paper also states that the step is to first find the **important sentences from the story** and then extract key information from those sentences using their AMR graphs [12].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sentences are selected by first identifying the **most referred entity** in the graph, then finding the **closest verb** to that entity, and finally selecting the **subtree hanging from that verb** as the summary AMR/sentence representation [13]. The paper also states that the step is to first find the **important sentences from the story** and then extract key information from those sentences using their AMR graphs [12].",
+      "answer_b": "Sentences are selected from the summary graph by first identifying the **most referred entity** in the graph, then finding the **closest verb** to that entity, and finally selecting the **subtree hanging from that verb** as the summary AMR ([6]). The paper also describes the overall pipeline as extracting summary graphs from story sentence graphs before generating sentences from those extracted summary graphs ([19]). \n\nEvidence is **insufficient** to say more about any additional selection criteria beyond this subtree-based procedure.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 17,
+      "ga_tokens": 1999,
+      "greedy_chunks": 17,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.6614282071590424,
+      "fitness_end": 0.668339242041111,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 213,
+    "question": "How much time takes its training?",
+    "ground_truth": "20 minutes",
+    "paper_title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine the training time for “its” training. The provided chunks mention training durations for several different papers/models, such as “about 10 minutes” per epoch in [3], “between 2-4 days” in [8], “about three weeks” in [13], and “approximately two weeks to converge” in [24], but none clearly identify which specific model or paper the question refers to.",
+      "answer_b": "The evidence is insufficient to determine how much time its training takes. The only relevant statement is that the paper describes baselines, including a human performance baseline, but it does not provide any training time for the system in the provided evidence chunk [24].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine how much time “its training” takes. The only explicit training-time information in the provided chunks is for other papers/models, such as “training lasted for about three weeks” [17], “each epoch ... required about 10 minutes” [28], or “training took between 2-4 days” [5]. The Copenhagen baseline chunks only mention that models are trained for 20 epochs and that training data is subsampled, but they do not state total training time [32][33].",
+      "answer_b": "The evidence is insufficient to determine how much time its training takes. The only relevant statement is that the paper describes baselines, including a human performance baseline, but it does not provide any training time for the system in the provided evidence chunk [24].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 24,
+      "ga_tokens": 1998,
+      "greedy_chunks": 30,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 34,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5596110194921493,
+      "fitness_end": 0.5693296641111374,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 214,
+    "question": "Is fine-tuning required to incorporate these embeddings into existing models?",
+    "ground_truth": "No",
+    "paper_title": "DOLORES: Deep Contextualized Knowledge Graph Embeddings",
+    "ga_vs_greedy": {
+      "answer_a": "Yes, **fine-tuning is required in at least some cases**, based on the evidence.\n\n- In **[10]**, the paper says they **initialize target language word embeddings in the English embedding space**, then **“fine-tune target embeddings while keeping Ψ() fixed”**, and later **“fine-tune all the parameters”** when constructing the bilingual LM. This shows that incorporating the embeddings into the model involves fine-tuning.\n- In **[11]**, the paper says Dolores embeddings can be used as input representations for predictive models and that existing models can **“replace those representations with Dolores representations”** to improve performance, but it does **not** say fine-tuning is required.\n\nSo, the evidence indicates that **fine-tuning is used/required in the described adaptation procedure** ([10]), but **the provided evidence is insufficient to conclude that fine-tuning is universally required for all embeddings or all existing models**.",
+      "answer_b": "No. The evidence says the learned Dolores embeddings can be incorporated into existing predictive models as a “drop-in replacement,” where the only requirement is that the model accepts an embedding layer; the embeddings are used by initializing that layer, with no mention that fine-tuning is required ([7]). Evidence [4] does mention that fine-tuning initialized GloVe embeddings performed better than frozen embeddings, but that is about performance, not a requirement for incorporation ([4]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Evidence is insufficient to say that fine-tuning is required in general.\n\nWhat the evidence does show is that some approaches incorporate embeddings by fine-tuning existing models or embeddings:\n- In multilingual transfer learning, the pre-trained model is fine-tuned on in-domain or mixed parallel data ([2]).\n- In bilingual LM transfer, the target embeddings are fine-tuned while keeping the encoder fixed, and later all parameters are fine-tuned ([10]).\n- In visual dialog, fine-tuning initialized GloVe embeddings performed better than frozen embeddings ([18]).\n\nBut other evidence shows embeddings can be incorporated without fine-tuning:\n- Word embeddings can be initialized with GloVe vectors, while other parameters are randomly initialized ([6]).\n- Some methods use pre-trained embeddings directly as initialization or as part of the model design ([13], [21]).\n\nSo, based on the provided evidence, fine-tuning is sometimes used and can help, but it is not shown to be strictly required to incorporate embeddings into existing models.",
+      "answer_b": "Yes, **fine-tuning is required in at least some cases**, based on the evidence.\n\n- In **[10]**, the paper says they **initialize target language word embeddings in the English embedding space**, then **“fine-tune target embeddings while keeping Ψ() fixed”**, and later **“fine-tune all the parameters”** when constructing the bilingual LM. This shows that incorporating the embeddings into the model involves fine-tuning.\n- In **[11]**, the paper says Dolores embeddings can be used as input representations for predictive models and that existing models can **“replace those representations with Dolores representations”** to improve performance, but it does **not** say fine-tuning is required.\n\nSo, the evidence indicates that **fine-tuning is used/required in the described adaptation procedure** ([10]), but **the provided evidence is insufficient to conclude that fine-tuning is universally required for all embeddings or all existing models**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1983,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1975,
+      "fitness_start": 0.5743256598711014,
+      "fitness_end": 0.5835929587483406,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 215,
+    "question": "What kind of repetitive and time-consuming activities does their assistant handle?",
+    "ground_truth": " What kind of topic (or sub-topic) a student has a problem with; At which examination mode (i.e., quiz, chapter level training or exercise, section level training or exercise, or final examination) the student is working right now;  the exact question number and exact problem formulation",
+    "paper_title": "Multipurpose Intelligent Process Automation via Conversational Assistant",
+    "ga_vs_greedy": {
+      "answer_a": "The assistant handles repetitive and time-consuming **routine, low-cognitive tasks** in an intelligent process automation setting, including **answering specific questions and executing routine tasks ordinarily performed in natural language** such as customer support ([1]). In the e-learning platform example, it reduces repetitive activities related to **processing students’ questions**, helping tutors focus on complex questions ([11], [13]).",
+      "answer_b": "The assistant handles repetitive and time-consuming activities in an e-learning support setting, specifically by answering students’ questions and processing them so tutors can focus on more complex questions and other intelligent work. Evidence says it “reduces repetitive and time-consuming activities” and lets workers “focus solely on complex questions” [2, 12]. It also reduced “waiting times for students until their questions were processed” [14].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The assistant handles repetitive and time-consuming **routine, low-cognitive tasks** in an intelligent process automation setting, including **answering specific questions and executing routine tasks ordinarily performed in natural language** such as customer support ([1]). In the e-learning platform example, it reduces repetitive activities related to **processing students’ questions**, helping tutors focus on complex questions ([11], [13]).",
+      "answer_b": "The assistant handles “repetitive, routine and low-cognitive tasks” and “routine tasks that are ordinarily performed in a natural language,” such as customer support ([7]). The paper also says it reduces “repetitive and time-consuming activities” ([7], [15]) and, in the e-learning setting, helps with “reduced repetitive activities” and “reduced waiting times for students until their questions were processed” ([9]).  \n\nEvidence is insufficient to specify a more detailed list of activities beyond these general descriptions.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 13,
+      "ga_tokens": 1999,
+      "greedy_chunks": 14,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.4672427773475647,
+      "fitness_end": 0.483007225394249,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 216,
+    "question": "How are meaningful chains in the graph selected?",
+    "ground_truth": "utilize the machinery of language modeling using deep neural networks to learn Dolores embeddings.",
+    "paper_title": "DOLORES: Deep Contextualized Knowledge Graph Embeddings",
+    "ga_vs_greedy": {
+      "answer_a": "Meaningful chains are selected by **random walks in the knowledge graph**: the paper says it “adopt[s] a component of node2vec” to construct the set of entity-relation chains, performing a **2nd order random walk** with parameters **p** and **q** to control breadth-first vs. depth-first sampling, and using only this first component to generate the corpus of paths ([13]).  \n\nIf you mean a different paper’s graph-chain selection procedure, the evidence is insufficient to answer that specifically.",
+      "answer_b": "Meaningful chains are selected by the **Path Generator**, which “is responsible for generating a large set of entity-relation chains that reflect the varying contextual usages of entities and relations in the knowledge graph” ([4]).  \n\nHowever, the evidence does **not** specify the exact criterion or algorithm used to choose which of those chains are ultimately considered “meaningful.” So the selection method is **insufficiently described in the provided evidence** ([4]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Meaningful chains are selected by **performing random walks in the knowledge graph** to obtain entity-relation chains. Specifically, the paper says it uses a **2nd-order random walk** (inspired by node2vec) to generate a corpus of paths in the graph [11]. Evidence is **insufficient** to say more about any additional selection criterion beyond this random-walk generation.",
+      "answer_b": "Meaningful chains are selected by the **Path Generator**, which “is responsible for generating a large set of entity-relation chains that reflect the varying contextual usages of entities and relations in the knowledge graph” ([4]).  \n\nHowever, the evidence does **not** specify the exact criterion or algorithm used to choose which of those chains are ultimately considered “meaningful.” So the selection method is **insufficiently described in the provided evidence** ([4]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1996,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5511090382933617,
+      "fitness_end": 0.5573394551873208,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 217,
+    "question": "What baseline system is proposed?",
+    "ground_truth": "Answer with content missing: (Baseline Method section) We implemented a simple approach inspired by previous work on concept map generation and keyphrase extraction.",
+    "paper_title": "Bringing Structure into Summaries: Crowdsourcing a Benchmark Corpus of Concept Maps",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single proposed baseline system. The paper excerpts mention multiple different baseline setups across different papers, but none explicitly states one unique “proposed baseline system” for the question as asked. For example, one paper says it “re-implement[s] three kinds of baselines” [1], another says “our system is a modification of the provided CoNLL–SIGMORPHON 2018 baseline system” [10], and others list task-specific baselines [3], [5], [11], [19], [31]. However, no evidence chunk specifies a single baseline system being proposed in the sense requested.",
+      "answer_b": "The evidence does **not** identify a single “proposed” baseline system in general. It only describes baseline systems for a specific paper/task:\n\n- In the SIGMORPHON paper, the baseline system is an **encoder-decoder on character sequences** that takes a lemma as input and generates a word form, conditioned on context ([28]).\n- The paper also says the authors’ system is a **modification of the provided CoNLL–SIGMORPHON 2018 baseline system** ([7]).\n\nSo, based on the evidence, the proposed baseline system is the **CoNLL–SIGMORPHON 2018 baseline encoder-decoder model** ([28], [31]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not** identify a single “proposed” baseline system in general. It only describes baseline systems for a specific paper/task:\n\n- In the SIGMORPHON paper, the baseline system is an **encoder-decoder on character sequences** that takes a lemma as input and generates a word form, conditioned on context ([28]).\n- The paper also says the authors’ system is a **modification of the provided CoNLL–SIGMORPHON 2018 baseline system** ([7]).\n\nSo, based on the evidence, the proposed baseline system is the **CoNLL–SIGMORPHON 2018 baseline encoder-decoder model** ([28], [31]).",
+      "answer_b": "The evidence is insufficient to identify a single proposed baseline system. The provided chunks mention multiple different baseline systems across different papers, but none explicitly answers “What baseline system is proposed?” in a way that can be uniquely determined from the evidence alone. For example, one paper says it uses “the provided CoNLL–SIGMORPHON 2018 baseline system” as the basis for its system ([5]), while another describes a “very simple logistic regression classifier” as a baseline ([4]), and others mention majority-class or naive baselines ([8], [20]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 1998,
+      "greedy_chunks": 42,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.6183059006929397,
+      "fitness_end": 0.6212486550211906,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 218,
+    "question": "How do they analyze contextual similaries across datasets?",
+    "ground_truth": "They compare the tasks that the datasets are suitable for, average number of answer candidates per question, number of token types, average answer candidate lengths, average question lengths, question-answer word overlap.",
+    "paper_title": "Analysis of Wikipedia-based Corpora for Question Answering",
+    "ga_vs_greedy": {
+      "answer_a": "They analyze contextual similarities across datasets by comparing the **frequency counts of randomly sampled elements from different datasets** and using the **Wilcoxon signed-rank test** to determine whether the datasets have a **statistically similar distribution of elements** [13]. Evidence is insufficient to say more about any additional contextual-similarity method across datasets.",
+      "answer_b": "They analyze contextual similarities by using a **statistical method to establish the similarity of datasets** ([1]) and, in one paper, specifically by applying the **Wilcoxon signed-rank test** to compare frequency counts of randomly sampled elements from different datasets to determine whether the datasets have a statistically similar distribution of elements ([14]).\n\nFor contextual word representations, they also compare similarity using **cosine similarity-based measures** such as **self-similarity** and **intra-sentence similarity**, with separate baselines per layer and anisotropy adjustment ([3], [4], [8]). However, the evidence does **not** provide a single unified procedure for “across datasets” beyond these dataset-similarity and contextuality measures.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They analyze contextual similarities across datasets by using a **statistical method to establish dataset similarity** ([1]). However, the provided evidence does **not** give further methodological details about how the similarity is computed, so the exact procedure is insufficiently specified.",
+      "answer_b": "They analyze contextual similarities across datasets by comparing the **frequency counts of randomly sampled elements from different datasets** and using the **Wilcoxon signed-rank test** to determine whether the datasets have a **statistically similar distribution of elements** [13]. Evidence is insufficient to say more about any additional contextual-similarity method across datasets.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1999,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 15,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6079443573951722,
+      "fitness_end": 0.618776297569275,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 219,
+    "question": "What is MSD prediction?",
+    "ground_truth": "morphosyntactic descriptions (MSD)",
+    "paper_title": "Copenhagen at CoNLL--SIGMORPHON 2018: Multilingual Inflection in Context with Explicit Morphosyntactic Decoding",
+    "ga_vs_greedy": {
+      "answer_a": "MSD prediction is the auxiliary task of predicting the **morphosyntactic description (MSD) tag of the target form**. The paper says this auxiliary objective is meant “to increase the morpho-syntactic awareness of the encoder and to regularise the learning process” and that “MSD tag predictions are conditioned on the context encoding” ([16]). It also notes that MSD tags are generated component by component with an LSTM, and that this augmentation applies only where MSD tags are available ([13], [16]).",
+      "answer_b": "MSD prediction refers to predicting the **morphosyntactic description (MSD) tags**. In the paper, MSD tags are described as being available for Track 1, and the auxiliary task is explicitly called the “MSD prediction” decoder ([9], [13]). The paper also reports “average MSD-prediction accuracy,” showing it is a prediction task over morphosyntactic descriptions ([22]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "MSD prediction refers to predicting the **morphosyntactic description (MSD) tags**. In the paper, MSD tags are described as being available for Track 1, and the auxiliary task is explicitly called the “MSD prediction” decoder ([9], [13]). The paper also reports “average MSD-prediction accuracy,” showing it is a prediction task over morphosyntactic descriptions ([22]).",
+      "answer_b": "MSD prediction refers to predicting **morphosyntactic descriptions (MSD tags)**. In the paper, MSD tags are described as an auxiliary objective, and it is noted that “MSD tags are only available in Track 1” and that the augmentation applies only to that track ([11]). The ablation study also says the auxiliary objective is “MSD prediction” ([1]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 1993,
+      "greedy_chunks": 27,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 33,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5294367834925652,
+      "fitness_end": 0.5328779213130475,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 220,
+    "question": "Do the authors hypothesize that humans' robustness to noise is due to their general knowledge?",
+    "ground_truth": "Yes",
+    "paper_title": "Explicit Utilization of General Knowledge in Machine Reading Comprehension",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. In the introduction, the authors explicitly contrast MRC models with humans by saying that models are sensitive to injected noise, whereas “human beings are far less likely to suffer from this,” and they state: “The reason for these phenomena, we believe, is that MRC models can only utilize the knowledge contained in each given passage-question pair, but in addition to this, human beings can also utilize general knowledge” [4]. This directly supports the hypothesis that humans’ greater robustness to noise is due to their use of general knowledge [4].",
+      "answer_b": "Yes. The paper explicitly says that humans can “utilize general knowledge” and that this is “the reason for these phenomena,” referring to humans being less affected by injected noise than MRC models [14]. It also states that general knowledge is “essential to the reading comprehension ability of human beings” [14].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper explicitly says that humans can “utilize general knowledge” and that this is “the reason for these phenomena,” referring to humans being less affected by injected noise than MRC models [14]. It also states that general knowledge is “essential to the reading comprehension ability of human beings” [14].",
+      "answer_b": "Yes. The authors explicitly suggest that humans’ robustness to noise may come from their ability to use general knowledge. In [9], they state that MRC models are vulnerable to intentionally injected noise, while “human beings are far less likely to suffer from this,” and then explain: “The reason for these phenomena, we believe, is that MRC models can only utilize the knowledge contained in each given passage-question pair, but in addition to this, human beings can also utilize general knowledge.” They further add that such general knowledge is “essential to the reading comprehension ability of human beings” ([9]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1999,
+      "greedy_chunks": 16,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 27,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5619205385446548,
+      "fitness_end": 0.568211344629526,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 221,
+    "question": "What are the sources of the datasets?",
+    "ground_truth": "rupnik2016news; Deutsche Welle's news website",
+    "paper_title": "Multilingual Clustering of Streaming News",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that the datasets come from multiple sources, depending on the paper:\n\n- Some datasets were **collected from the internet** or **web sources**. For example, the ancient-modern Chinese dataset was built from “articles from the internet” and ancient Chinese history records/articles ([10]). The Google news dataset was a subset of the GDELT Event Database, with documents retrieved by event-related words ([14]).\n- Some datasets were **collected from Twitter** using the Twitter streaming API ([20]).\n- Some datasets were built from **Wikipedia/WikiData**. For example, WikiBio uses biography articles from English Wikipedia and infoboxes as structured input ([17]), and WikiReading uses Wikipedia articles plus corresponding WikiData pages ([25]).\n- Some datasets were created from **arXiv scientific articles** ([23]).\n- Some datasets were **downloaded from existing public datasets or repositories**, such as Deepset-AI Covid-QA ([12]) and NER datasets via GitHub instructions ([31]).\n- Some papers state only that the dataset was **constructed for the paper** or that it will be made available later ([9], [21], [26]).\n\nSo, the sources are varied: internet articles, history records, Wikipedia/WikiData, Twitter, GDELT/news articles, arXiv papers, and existing downloadable datasets/repositories ([10], [14], [17], [20], [23], [25], [12], [31",
+      "answer_b": "The paper evidence does not identify a single dataset source for all datasets; it describes multiple datasets with different sources. Based on the provided evidence, the sources include:\n\n- **Internet / online text / web sources**\n  - News articles retrieved from GDELT event-related words for the Google dataset in event extraction ([8]).\n  - Wikipedia entity pages and their revision history ([20]).\n  - Internet-collected bilingual ancient-modern Chinese articles ([21]).\n  - Documents from the internet and real user queries from Bing search for MS Marco ([10]).\n  - Various sources such as traditional media, web archives, Twitter, Facebook, campaign manifestos, etc. in a general data-acquisition discussion ([11]).\n\n- **Published corpora / archives / scientific articles**\n  - arXiv scientific articles in LaTeX format for Equation Embeddings ([7]).\n  - Wikipedia and arXiv datasets for document quality assessment ([13]).\n  - TAC 2014 pyramid annotations released via public repository ([32]).\n  - Gigafida 2.0 corpus for Slovene training data ([34]).\n\n- **Collected or constructed by the authors**\n  - A real-world dataset constructed for legal reading comprehension ([9]).\n  - A dataset collected for the paper’s title-based popularity prediction experiments ([14]).\n  - A dataset collected for interactive learning through dialog ([28]).\n  - A new dataset derived from Amazon datasets ([25]).\n  - A dataset extracted by a dataset extraction system ([12",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that the datasets come from multiple sources, depending on the paper:\n\n- Some datasets were **collected from the internet** or **web sources**. For example, the ancient-modern Chinese dataset was built from “articles from the internet” and ancient Chinese history records/articles ([10]). The Google news dataset was a subset of the GDELT Event Database, with documents retrieved by event-related words ([14]).\n- Some datasets were **collected from Twitter** using the Twitter streaming API ([20]).\n- Some datasets were built from **Wikipedia/WikiData**. For example, WikiBio uses biography articles from English Wikipedia and infoboxes as structured input ([17]), and WikiReading uses Wikipedia articles plus corresponding WikiData pages ([25]).\n- Some datasets were created from **arXiv scientific articles** ([23]).\n- Some datasets were **downloaded from existing public datasets or repositories**, such as Deepset-AI Covid-QA ([12]) and NER datasets via GitHub instructions ([31]).\n- Some papers state only that the dataset was **constructed for the paper** or that it will be made available later ([9], [21], [26]).\n\nSo, the sources are varied: internet articles, history records, Wikipedia/WikiData, Twitter, GDELT/news articles, arXiv papers, and existing downloadable datasets/repositories ([10], [14], [17], [20], [23], [25], [12], [31",
+      "answer_b": "The evidence is insufficient to identify a single set of dataset sources for all datasets mentioned. The paper excerpts show that different datasets come from different sources, for example:\n\n- Project Gutenberg books for BookTest ([22])\n- arXiv scientific articles for Equation Embeddings ([6])\n- Gigafida 2.0 corpus for Slovene training data ([9])\n- Food.com scraped data for recipes and user interactions ([10])\n- GDELT Event Database for the Google news dataset ([12])\n- OpenStreetMap for the RUN dataset ([31])\n- Twitter for sarcastic tweets ([27])\n\nOther excerpts only say that data were collected, downloaded, or compiled, without specifying a source ([2], [8], [30], [32]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 1998,
+      "greedy_chunks": 35,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 37,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6230616748332978,
+      "fitness_end": 0.626469300687313,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 222,
+    "question": "Which two news domains are country-independent?",
+    "ground_truth": "mainstream news and disinformation",
+    "paper_title": "A multi-layer approach to disinformation detection on Twitter",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence says the **differences between the two news domains** “might be country-independent” and are “due only to the typology of content shared” ([2]), and that “sharing patterns in the two news domains exhibit discrepancies which might be country-independent” ([1]). However, the paper excerpts do **not name the two news domains explicitly**, so the evidence is insufficient to identify them by name.",
+      "answer_b": "The evidence indicates that the **differences between the two news domains** are country-independent, but it does **not name the two domains explicitly** in the provided chunks. Specifically, the paper says “differences between the two news domains might be country-independent” and refers to “credible vs non-credible diffusion networks” / “mainstream and disinformation news” ([2], [6], [8], [11], [14]).  \n\nSo, based on the evidence, the two news domains are **mainstream news and disinformation news** ([6], [8], [11], [14]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence says the **differences between the two news domains** “might be country-independent” and are “due only to the typology of content shared” ([2]), and that “sharing patterns in the two news domains exhibit discrepancies which might be country-independent” ([1]). However, the paper excerpts do **not name the two news domains explicitly**, so the evidence is insufficient to identify them by name.",
+      "answer_b": "The paper says the differences between **the two news domains** “might be country-independent” and “due to the content that is being shared” ([1], [12]). However, the evidence does **not name which two specific news domains** these are. So the exact two domains cannot be identified from the provided evidence alone.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.5,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1997,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5977257192134857,
+      "fitness_end": 0.6019103363156318,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 223,
+    "question": "Which of the three pretraining tasks is the most helpful?",
+    "ground_truth": "SR",
+    "paper_title": "STEP: Sequence-to-Sequence Transformer Pre-training for Document Summarization",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine which of the three pretraining tasks is **most helpful**.\n\nThe paper evidence only says that the model **could employ all three tasks together** and that **each task was used for 1/3 of the time** during pre-training, but it does **not compare their individual helpfulness** or rank them ([15]). It also describes what the tasks are, such as NSG ([23]), but gives no result showing one task is more helpful than the others.",
+      "answer_b": "The evidence is **insufficient** to determine which of the three pretraining tasks is the most helpful.\n\n- Evidence [1] says the model can use all three tasks together and that each task is used for **1/3 of the time**, but it does **not compare their individual helpfulness**.\n- Evidence [16] discusses an ablation study and says removing **pre-training** hurts performance, but it does **not break down the three pretraining tasks** or identify one as most helpful.\n\nSo, based only on the provided evidence, **no specific task can be identified as the most helpful**.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine which of the three pretraining tasks is **most helpful**.\n\nThe paper evidence only says that the model **could employ all three tasks together** and that **each task was used for 1/3 of the time** during pre-training, but it does **not compare their individual helpfulness** or rank them ([15]). It also describes what the tasks are, such as NSG ([23]), but gives no result showing one task is more helpful than the others.",
+      "answer_b": "The evidence is insufficient to determine which of the three pretraining tasks is **most helpful**.\n\nThe only relevant evidence says that during pre-training, the model can use all three tasks together, and that **each task is used for 1/3 of the time** ([1]). However, no evidence chunk compares the effectiveness of the three tasks against each other or identifies one as the most helpful.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 29,
+      "ga_tokens": 1994,
+      "greedy_chunks": 30,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 27,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5747458726167678,
+      "fitness_end": 0.5781072348356247,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 224,
+    "question": "In what cases is attention different from alignment?",
+    "ground_truth": "For certain POS tags, e.g. VERB, PRON.",
+    "paper_title": "What does Attention in Neural Machine Translation Pay Attention to?",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence says attention is different from alignment in cases where it does not follow the manually aligned word and instead distributes focus across other words. Specifically, the paper notes examples where “the attention is not focused on the manually aligned word but distributed between the aligned word and other words” for target words like “will” and “come” [11]. It also states that attention “is different from alignment in some cases” and can capture “useful information other than alignments” [5].  \n\nHowever, the provided evidence does not specify a complete list of all such cases.",
+      "answer_b": "Attention is different from alignment in several cases, according to the paper:\n\n- **Verbs:** The paper says attention “captures other information rather than only the translational equivalent in the case of verbs” [3]. It also concludes that for verbs, “a large portion of attention [is] being paid to words other than alignment points,” because attention is already capturing other relevant information [12].\n- **Cases where attention does not follow manual alignments:** The paper explicitly states that “attention does not always comply with alignment” and that it examines cases where attention does not follow alignment [5][6].\n- **Different attention mechanisms / word types:** The paper says attention agrees with traditional alignment “to a certain extent,” but this “differs substantially by attention mechanism and the type of the word being generated” [12].\n- **Beyond alignment generally:** The paper states that attention “captures useful information other than alignments” and can attend to “context words influencing the current word translation” [5][8].\n\nSo, the clearest specific case given is **verbs**, while **nouns** are described as more closely matching traditional alignment [3][12].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence says attention is different from alignment in cases where it does not follow the manually aligned word and instead distributes focus across other words. Specifically, the paper notes examples where “the attention is not focused on the manually aligned word but distributed between the aligned word and other words” for target words like “will” and “come” [11]. It also states that attention “is different from alignment in some cases” and can capture “useful information other than alignments” [5].  \n\nHowever, the provided evidence does not specify a complete list of all such cases.",
+      "answer_b": "Attention is different from alignment when the attention mechanism is not simply capturing word-to-word correspondences, but is instead modeling broader relationships or other phenomena. The paper explicitly says it investigates “the differences between attention and alignment” and asks whether attention is “only capable of modelling alignment” ([1]). It also notes that attention can be used in ways that are not standard alignment, such as in multi-round alignment to address “attention redundancy and attention deficiency” ([7]) and in models where attention captures relevant patterns and semantics ([16]).\n\nHowever, the provided evidence is insufficient to give a precise, comprehensive list of all cases where attention differs from alignment. The clearest supported case is that attention may not correspond directly to word alignments and can instead reflect other relevant patterns or broader contextual relationships ([1], [14], [16]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1999,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6843218535184861,
+      "fitness_end": 0.6946288540959358,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 225,
+    "question": "what evaluation metrics are reported?",
+    "ground_truth": "precision, recall, F1 and accuracy",
+    "paper_title": "Automatic Judgment Prediction via Legal Reading Comprehension",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not specify the evaluation metrics reported for the model in question. The only relevant statement says the authors compare performance against state-of-the-art and evaluate early warning signs, but it does not name any metrics [20].",
+      "answer_b": "The evidence is **insufficient to identify a single set of evaluation metrics**, because the provided chunks describe **many different papers**, each reporting different metrics.\n\nExamples of reported metrics include:\n- **BLEU / METEOR / ROUGE-L** for question generation and summarization ([20], [26], [22])\n- **Precision, recall, and F1-score** for classification tasks ([13], [18], [23], [24], [25], [29])\n- **Macro-average F1** for stance detection and argumentation mining ([9], [30])\n- **Accuracy** for Sentence-BERT evaluation ([28])\n- **ROUGE and METEOR** for extractive summarization ([20])\n- **Human evaluation / adequacy / fluency / relative ranking** in machine translation ([16])\n- **GLEU and Max-Match** for grammatical error correction/style transfer ([11])\n\nIf you meant a specific paper, please specify which evidence chunk(s) to use.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify the evaluation metrics reported for the model in question. The only relevant statement says the authors compare performance against state-of-the-art and evaluate early warning signs, but it does not name any metrics [20].",
+      "answer_b": "The evidence reports several evaluation metrics, but it does **not** provide a single complete list for the paper in question. From the provided chunks, the reported metrics include:\n\n- **Accuracy** ([2], [7])\n- **Precision, recall, and F-score** ([2], [6], [15])\n- **ROUGE** ([9], [22])\n- **BLEU** ([11])\n- **Human evaluation metrics** such as **adequacy, fluency, and relative ranking** ([11])\n- **Mean Average Precision (MAP)** and **Normalized Discounted Cumulative Gain (nDCG)** ([12])\n- **Information Gain** ([13])\n- **Pearson correlation** between automatic metric scores and human scores ([14])\n- **Coverage**, **Avg. MCC**, and **avg. +ve F1 score** ([18])\n- **Quality-based evaluation ratings** ranging from -1 to 1 in one study ([3])\n\nIf you want the metrics for a **specific paper among these evidence chunks**, the evidence is insufficient to identify which one without more context.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1996,
+      "greedy_chunks": 31,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.6664132952690125,
+      "fitness_end": 0.6693063840270042,
+      "generations": 29
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "total": 400,
+  "tuning": {
+    "slice": "0:100",
+    "count": 100
+  },
+  "test": {
+    "slice": "100:150",
+    "count": 50
+  },
+  "final": {
+    "slice": "150:400",
+    "count": 250
+  }
+}

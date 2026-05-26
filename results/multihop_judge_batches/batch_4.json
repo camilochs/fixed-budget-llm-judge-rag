@@ -1,0 +1,1081 @@
+[
+  {
+    "q_idx": 76,
+    "question": "Between the TechCrunch report on Sam Bankman-Fried's trial published on October 6, 2023, and The Verge's coverage of the same topic, was there inconsistency in the portrayal of Sam Bankman-Fried's actions related to the FTX collapse?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch October 6 2023 Sam Bankman-Fried trial report portrayal of FTX collapse",
+      "The Verge coverage of Sam Bankman-Fried trial and FTX collapse actions",
+      "compare TechCrunch and The Verge descriptions of Sam Bankman-Fried's role in FTX collapse"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No clear inconsistency is shown. The TechCrunch report describes the trial as courtroom drama about the FTX collapse, while The Verge coverage portrays Bankman-Fried as having caused harm and fraud at FTX. These are different emphases, but the evidence does not show a direct contradiction.",
+      "answer_b": "Yes. The evidence shows both outlets portrayed Sam Bankman-Fried as involved in serious wrongdoing tied to the FTX collapse: TechCrunch describes the trial as about the collapse and updates from the courtroom, while The Verge says FTX was “basically a seething mass of scams,” that Bankman-Fried “blew up the lives” of people close to him, and that he was on trial for fraud and conspiracy.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No clear inconsistency is shown. The TechCrunch report describes the trial as courtroom drama about the FTX collapse, while The Verge coverage portrays Bankman-Fried as having caused harm and fraud at FTX. These are different emphases, but the evidence does not show a direct contradiction.",
+      "answer_b": "Yes. The TechCrunch report says the trial revealed FTX was “basically a seething mass of scams” and that Bankman-Fried’s trading firm Alameda “purloining its customers’ funds” collapsed FTX. The Verge coverage says the prosecution presented a “strong, comprehensive indictment” of Bankman-Fried’s behavior at FTX and Alameda, while the defense argued they were “in over their heads” and that FTX collapsed without ill-will.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1988,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1971,
+      "fitness_start": 0.6422349482774734,
+      "fitness_end": 0.6481044262647628,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 77,
+    "question": "Who is the individual under 30, previously associated with articles from 'The Verge' and 'TechCrunch', who allegedly used customer funds to pursue personal interests, including a buyout and potentially influencing political outcomes, and is now facing legal allegations of fraud in relation to a major cryptocurrency exchange's collapse?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge and TechCrunch articles about a young crypto founder under 30",
+      "allegations that FTX customer funds financed a buyout and political donations",
+      "legal fraud charges tied to FTX collapse against Sam Bankman-Fried"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1991,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1953,
+      "fitness_start": 0.5990828543901443,
+      "fitness_end": 0.6341273456811904,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 78,
+    "question": "Does the Fortune article attribute the cause of the worst war in Israel in 50 years to actions taken by Israel, while the TechCrunch article focuses on Paddy Cosgrave's public fight regarding the support for Israel in the conflict?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune article on worst war in Israel in 50 years cause",
+      "TechCrunch article about Paddy Cosgrave public fight over Israel support",
+      "bridge: compare whether both articles discuss Israel conflict and responsibility framing"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Fortune article says Gen Z saw “the worst war in Israel in 50 years” break out, but the evidence does not show it explicitly attributing the cause to actions taken by Israel. The TechCrunch article does focus on Paddy Cosgrave’s public fight with those supporting Israel in the Hamas conflict.",
+      "answer_b": "Yes. The Fortune article is about the war breaking out in Israel, and the TechCrunch article focuses on Paddy Cosgrave’s public fight over support for Israel in the conflict.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune article says Gen Z saw “the worst war in Israel in 50 years” break out, but the evidence does not attribute its cause to actions taken by Israel. The TechCrunch article does focus on Paddy Cosgrave’s public fight with those supporting Israel in the Hamas conflict.",
+      "answer_b": "Yes. The Fortune article is about the war breaking out in Israel, and the TechCrunch article focuses on Paddy Cosgrave’s public fight over support for Israel in the conflict.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5966396898031234,
+      "fitness_end": 0.6043074503540993,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 79,
+    "question": "Which sports betting platform, featured in articles by both Sporting News and CBSSports.com, provides a cash-out option to settle bets early and offers new customers up to $1000 in bonus bets if their first bet loses, including expected promotions for new sign-ups in Vermont?",
+    "question_type": "inference_query",
+    "ground_truth": "Caesars Sportsbook",
+    "sub_aspects": [
+      "Sporting News article on sports betting platform with cash-out option",
+      "CBSSports.com article on same platform offering up to $1000 bonus bets",
+      "bridge: new customer promotions for Vermont sign-ups on that betting platform"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Caesars Sportsbook. The evidence says Caesars offers a cash-out option to settle bets early and new sign-ups can receive up to a $1,000 Bonus Bet if their first bet loses, with that offer expected in Vermont.",
+      "answer_b": "Caesars Sportsbook. The evidence says Caesars offers a cash-out option to settle bets early and new sign-ups can receive up to $1,000 in Bonus Bets if their first bet loses, with that same offer expected for Vermont.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Caesars Sportsbook. The evidence says Caesars offers a cash-out option to settle bets early and new sign-ups can receive up to $1,000 in Bonus Bets if their first bet loses, with that same offer expected for Vermont.",
+      "answer_b": "Caesars Sportsbook. The evidence says Caesars offers a cash-out option to settle bets early and new sign-ups can receive up to a $1,000 Bonus Bet if their first bet loses, with the same offer expected in Vermont.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1981,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6792024970054626,
+      "fitness_end": 0.6838798850774765,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 80,
+    "question": "Who is the individual implicated by Fortune and multiple TechCrunch articles as having used a colleague as a front for unauthorized access to customer funds, was once likened to a prominent investor, allegedly directed the misappropriation of billions to settle debts, and is accused by prosecutors of committing fraud for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune article colleague used as front for unauthorized customer fund access",
+      "TechCrunch articles likening the person to a prominent investor and misappropriating billions",
+      "bridge: prosecutors accuse the same person of fraud for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1962,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5595398426055909,
+      "fitness_end": 0.5698792308568954,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 81,
+    "question": "Who is the individual whose legal circumstances are under scrutiny, who previously convinced a colleague from Jane Street to join his ventures at Alameda and FTX, is accused of misappropriating $1 billion in customer funds to settle with a competitor, and whose alleged fraudulent actions for personal gain are being prosecuted, as reported by Fortune, The Verge, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report on Sam Bankman-Fried legal scrutiny and fraud charges",
+      "The Verge article about Sam Bankman-Fried recruiting a Jane Street colleague to Alameda and FTX",
+      "TechCrunch coverage of FTX misappropriating $1 billion customer funds to settle with Binance",
+      "bridge: connect Sam Bankman-Fried's recruitment, fund misuse, and prosecution for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1991,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1972,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.5850930586457253,
+      "fitness_end": 0.6065962597727775,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 82,
+    "question": "Does the 'Business Line' article published before the 'The Guardian' article suggest that Leqembi (lecanemab) is the only approved drug for Alzheimer's, while 'The Guardian' mentions recent scientific developments in tackling dementia without specifying the approval status of new drugs?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Business Line article Leqembi only approved drug for Alzheimer's wording",
+      "The Guardian article recent scientific developments tackling dementia without approval status",
+      "BRIDGE: compare article claims about approved Alzheimer's drugs versus dementia research advances"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Business Line evidence says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s” in July 2023. The Guardian evidence says the first drugs to slow Alzheimer’s are being considered for approval in the UK and discusses recent developments, but it does not specify approval status for those new drugs in the same way.",
+      "answer_b": "Yes. The Business Line article says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s” in July 2023. The Guardian article discusses new Alzheimer’s drugs and recent developments in tackling dementia, but it does not specify approval status in that passage.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Business Line article says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s” in July 2023. The Guardian article discusses new Alzheimer’s drugs and recent developments in tackling dementia, but it does not specify approval status in that passage.",
+      "answer_b": "Yes. The Business Line article says Leqembi (lecanemab) was “the first and only approved drug for Alzheimer’s” in July 2023. The Guardian article says there have been “recent scientific developments” and that new drugs bring hope of slowing Alzheimer’s, but it does not specify approval status in the provided evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1998,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1975,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.6435494557023049,
+      "fitness_end": 0.6524744257330894,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 83,
+    "question": "Did 'The Independent - Life and Style' contradict their report later that same day regarding the nature of the relationship between Taylor Swift and Travis Kelce after 'The Age' reported on September 26, 2023, about Taylor Swift and Travis Kelce leaving the stadium separately?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Age September 26 2023 Taylor Swift Travis Kelce left stadium separately",
+      "The Independent Life and Style same-day report Taylor Swift Travis Kelce relationship status",
+      "bridge between separate-stadium departure report and relationship characterization in celebrity coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Independent later reported that Swift said she and Kelce “started hanging out right after” his podcast shoutout and that “this all started” then, which contradicts an earlier report that they left the stadium separately on Sept. 26.",
+      "answer_b": "Insufficient evidence to determine that. The provided evidence shows The Independent reported on the relationship and later described Swift and Kelce leaving together, but it does not show a same-day contradiction about them leaving the stadium separately after The Age’s September 26 report.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Independent later reported that Swift said she and Kelce “started hanging out right after” his podcast mention in July, which contradicts an earlier report that they were just leaving the stadium together/separately on Sept. 26.",
+      "answer_b": "Yes. The Independent later reported that Swift said she and Kelce “started hanging out right after” his podcast shoutout and that “this all started” then, which contradicts an earlier report that they left the stadium separately on Sept. 26.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1979,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.605459326505661,
+      "fitness_end": 0.6197333544492722,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 84,
+    "question": "Who is the individual that presented himself as a trustworthy figure in the cryptocurrency industry according to The Verge, was informed about a significant financial discrepancy after a judge's intervention, and is alleged by the prosecution in a TechCrunch article to have committed fraud for personal gains?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge article describing a crypto figure presented as trustworthy",
+      "judge intervention revealing a significant financial discrepancy in that case",
+      "TechCrunch prosecution allegation that the same person committed fraud for personal gains"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1987,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1958,
+      "fitness_start": 0.5447972595691681,
+      "fitness_end": 0.5635125413537025,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 85,
+    "question": "Which company, recently involved in an antitrust battle where it provided extensive evidence to counter claims of discovery misconduct, is also accused by both a news publisher and an individual of using its platform to maximise ad revenue and siphon off content and revenue from others, as reported by TechCrunch and The Age?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch article on company accused of maximizing ad revenue and siphoning content",
+      "The Age report on individual accusing same company of siphoning content and revenue",
+      "BRIDGE: antitrust battle where company provided extensive evidence against discovery misconduct claims"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google.",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1963,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5718793794512749,
+      "fitness_end": 0.5845214933156967,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 86,
+    "question": "Which company, recently criticized in a TechCrunch article for its anticompetitive practices towards news publishers and for the underwhelming architecture of its Gemini AI according to another TechCrunch report, also ensures its search engine's dominance through deals as mentioned by The Verge, and has been highlighted by TechCrunch for introducing new hardware at an annual event?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch criticism of company anticompetitive practices toward news publishers",
+      "TechCrunch report on underwhelming architecture of Gemini AI",
+      "The Verge report on search engine dominance maintained through deals",
+      "TechCrunch coverage of annual event introducing new hardware"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1989,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1973,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1979,
+      "fitness_start": 0.5813972279429436,
+      "fitness_end": 0.5898388624191284,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 87,
+    "question": "Does the article from Wired suggest that Sony headphones offer the best value in their class during the Walmart Cyber Monday Deals, while the article from Music Business Worldwide indicates that Artists are seeking deals that offer more control and better economics, or do both articles suggest a common trend in seeking value and control in their respective fields?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Wired Walmart Cyber Monday Deals Sony headphones best value in class",
+      "Music Business Worldwide artists seeking deals with more control and better economics",
+      "bridge between consumer deal value and artist deal control economics"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to support that comparison. The Wired article mentions Sony headphones as a discounted, high-quality option, but there is no evidence here about “best value in their class” during Walmart Cyber Monday Deals. The Music Business Worldwide article is not provided in the evidence, so its claims about artists seeking better control and economics cannot be verified.",
+      "answer_b": "The evidence is insufficient to support that comparison. The Wired article does not mention Sony headphones offering the best value in their class during Walmart Cyber Monday Deals, and the Music Business Worldwide article does not say artists are seeking deals with more control and better economics.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to support that comparison. The Wired article does not mention Sony headphones offering the best value in their class during Walmart Cyber Monday Deals, and the Music Business Worldwide article does not say artists are seeking deals with more control and better economics.",
+      "answer_b": "Insufficient evidence. The provided Wired metadata does not mention Sony headphones, value in their class, or Walmart Cyber Monday deal details, and the Music Business Worldwide excerpt does not mention artists seeking deals with more control and better economics.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1983,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.5763511806726456,
+      "fitness_end": 0.5876888155937194,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 88,
+    "question": "Which company, reported by TechCrunch to have invested billions to maintain its status as the default search engine and criticized by The Verge for altering the internet's landscape, is also accused in a TechCrunch article of harming news publishers' revenue and content through its business practices?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch company invested billions to remain the default search engine",
+      "The Verge criticized that company for altering the internet's landscape",
+      "TechCrunch article accused that company of harming news publishers' revenue and content"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.5879985839128494,
+      "fitness_end": 0.6019960090517997,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 89,
+    "question": "Which NFL team, featured in both CBSSports.com and Sporting News articles, has recently adjusted their offensive strategy by decreasing their passing play percentage and has seen similar offensive results with a new quarterback as they did with their previous one, thanks to contributions from their running game and defense?",
+    "question_type": "inference_query",
+    "ground_truth": "Minnesota Vikings",
+    "sub_aspects": [
+      "CBSSports article on NFL team decreasing passing play percentage recently",
+      "Sporting News article comparing new quarterback results to previous quarterback",
+      "team's running game and defense contributing to similar offensive results",
+      "bridge: identify the same NFL team discussed in both articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The **Kansas City Chiefs**. Evidence says their passing game has decreased, and their offense has had similar results because of stronger defense and contributions from the running game.",
+      "answer_b": "The Baltimore Ravens.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The **Minnesota Vikings**. Evidence says their new quarterback **Josh Dobbs** has produced the same offensive results as Kirk Cousins, with help from the **running game** and **defense**.",
+      "answer_b": "The Baltimore Ravens.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1975,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1969,
+      "fitness_start": 0.5553149625658989,
+      "fitness_end": 0.5664527595043183,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 90,
+    "question": "Did the 'Sport Grill' article attribute the winning penalty to Tessa Wullaert, while 'The Roar | Sports Writers Blog' attribute a stoppage-time penalty to Cole Palmer, and do these claims concern penalties scored at different times in their respective matches?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sport Grill article Tessa Wullaert winning penalty match report",
+      "The Roar Sports Writers Blog stoppage-time penalty Cole Palmer article",
+      "bridge: compare penalty scorer and timing details across both match reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sport Grill article says Tessa Wullaert scored the winning penalty in the 85th minute, while The Roar article says Cole Palmer scored a stoppage-time penalty. These were scored at different times in their matches.",
+      "answer_b": "Yes. The Sport Grill article says Tessa Wullaert scored the winning penalty in the 85th minute, while The Roar article says Cole Palmer scored a stoppage-time penalty in the 95th minute. These were penalties scored at different times in their matches.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says Tessa Wullaert scored Belgium’s winning penalty in the 85th minute, while Cole Palmer is described only as willing to take penalties; the provided evidence does not show him scoring a stoppage-time penalty. So the claims are not both supported, and the penalty times are different in the evidence.",
+      "answer_b": "Yes. The Sport Grill article says Tessa Wullaert scored the winning penalty in the 85th minute, while The Roar article says Cole Palmer scored a stoppage-time penalty in the 95th minute. These were penalties scored at different times in their matches.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1961,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1973,
+      "fitness_start": 0.5653816312551498,
+      "fitness_end": 0.5824718952178956,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 91,
+    "question": "Does the 'Fortune' article suggest that Sam Bankman-Fried's actions regarding the management of FTX and customer funds at Alameda Research were based on deceit and misuse, similarly to the allegations of fraud for personal gain mentioned in the 'TechCrunch' article?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune article claims about Sam Bankman-Fried managing FTX and Alameda funds",
+      "TechCrunch article allegations of fraud for personal gain against Sam Bankman-Fried",
+      "bridge: compare deceitful misuse of customer funds with fraud allegations for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says prosecutors alleged Bankman-Fried lied about protecting customer assets and that FTX customer funds were diverted to Alameda Research, used for his own interests and personal gain.",
+      "answer_b": "Yes. The Fortune evidence says FTX was “a fraud from the start,” with a “multi-billion-dollar deficiency caused by his own misappropriation of customer funds,” and that Alameda pulled funding directly from FTX customers. It also says Bankman-Fried allegedly used misappropriated customer deposits for his own real estate, investments, and political contributions.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says prosecutors alleged Bankman-Fried lied about protecting customer assets and that FTX customer funds were diverted to Alameda Research, used for his own interests and personal gain.",
+      "answer_b": "Yes. The Fortune evidence says the prosecution argued Bankman-Fried “stole customer funds” and “presided over” fraud at Alameda Research and FTX, including using customer deposits to keep Alameda afloat. It also says FTX was “basically a seething mass of scams” and that Alameda’s actions were “flagrantly wrong.”",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1951,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1975,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.6302220940589904,
+      "fitness_end": 0.6366244643926621,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 92,
+    "question": "Does the Polygon article claim that Zazie Beetz will not reprise her role in the Joker sequel, while the Essentially Sports article discusses Mary Jane's character in Marvel's Spider-Man 2 returning from the first game?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Polygon article Zazie Beetz not reprising role in Joker sequel",
+      "Essentially Sports article Mary Jane returning in Marvel's Spider-Man 2 from first game",
+      "bridge between Joker sequel casting news and Spider-Man 2 character return coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Polygon article says Zazie Beetz “will be back” as Sophie in the Joker sequel, and the Essentially Sports article discusses Mary Jane’s improved role and missions in Marvel’s Spider-Man 2 compared with the first game.",
+      "answer_b": "No. The Polygon evidence says Zazie Beetz “will be back” as Sophie in the Joker sequel, not that she will not reprise her role. The Essentially Sports article does discuss Mary Jane making a comeback from the first installment in Marvel’s Spider-Man 2.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says the Polygon article states that Zazie Beetz **will be back** as Sophie in the Joker sequel, not that she will not reprise her role. The Spider-Man 2 article does discuss Mary Jane’s character evolving from the first game.",
+      "answer_b": "Yes. The Polygon article says Zazie Beetz “will be back” as Sophie in the Joker sequel, and the Essentially Sports article discusses Mary Jane’s improved role and missions in Marvel’s Spider-Man 2 compared with the first game.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1968,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1974,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.5685323089361191,
+      "fitness_end": 0.5821427449584007,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 93,
+    "question": "Does the article from The Verge suggest that a GameStop gift card is a universally useful gift for gamers regardless of console preference, while the Polygon article recommends specific Nintendo Switch games, indicating a more targeted gift approach for owners of that console?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article saying GameStop gift cards suit gamers regardless of console",
+      "Polygon article recommending specific Nintendo Switch games as gifts",
+      "bridge between general gaming gift cards and console-specific game recommendations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Verge says a GameStop gift card is useful “if you don’t know which console your giftee prefers,” while Polygon’s Nintendo Switch article recommends specific games for new Switch owners, which is a more targeted approach.",
+      "answer_b": "Yes. The Verge article says a GameStop gift card is useful if you don’t know which console your giftee prefers, while the Polygon article recommends specific Nintendo Switch games for new Switch owners.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Verge article says a gift card can be used for “game downloads, in-game purchases, membership costs like Xbox Game Pass and more,” and notes there are other digital gift cards for different consoles too. The Polygon evidence specifically recommends Nintendo Switch games and a Nintendo Switch Family plan, which is a more targeted approach for Switch owners.",
+      "answer_b": "Yes. The Verge article says a GameStop gift card is useful if you don’t know which console your giftee prefers, while the Polygon article recommends specific Nintendo Switch games for new Switch owners.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1994,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6026222825050354,
+      "fitness_end": 0.6145378440618515,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 94,
+    "question": "Which company is at the center of claims involving the manipulation of search results to maximize ad revenue according to 'The Age', the lack of a valid alternative for search engine services as stated by 'The Verge', and the anticompetitive siphoning off of content, readers, and ad revenue from news publishers as reported by 'TechCrunch'?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "The Age article alleging search result manipulation to maximize ad revenue",
+      "The Verge statement that no valid alternative exists for search engine services",
+      "TechCrunch report on siphoning content readers and ad revenue from news publishers",
+      "bridge: identify the company common to these search and news publisher complaints"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1990,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.5977121919393539,
+      "fitness_end": 0.6061216577887535,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 95,
+    "question": "Do both articles from Sporting News suggest that bettors have a variety of betting options, with one discussing prop bets for a specific NFL game and the other detailing betting options in team golf events?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on prop bets for a specific NFL game",
+      "Sporting News article detailing betting options in team golf events",
+      "bridge: both Sporting News articles show bettors have varied wagering choices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News prop-betting article says prop bets offer “a massive variety of bets” and discusses NFL/Super Bowl props, while the golf article describes multiple betting options in team golf events, including prop bets.",
+      "answer_b": "Yes. The evidence says prop bets offer “greater variety,” and one Sporting News article discusses NFL prop bets, while the golf article describes multiple betting options in team golf events, including prop bets.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News articles indicate a variety of betting options: one mentions “a large menu of bet types” and prop bets for NFL games, and the golf article lists multiple betting options for golf, including bet to win, group matchups, nationality bets, and prop bets.",
+      "answer_b": "Yes. The evidence says prop bets offer “greater variety,” and one Sporting News article discusses NFL prop bets, while the golf article describes multiple betting options in team golf events, including prop bets.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1986,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.6507754921913147,
+      "fitness_end": 0.658037081360817,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 96,
+    "question": "Between the article from 'The Verge' published on October 4, 2023, emphasizing the thorough due diligence conducted by major VC firms before investing, and the 'Business Line' article from October 28, 2023, advising investors to evaluate historical performance and management teams before investing, is the advice provided to 'Investors' by these two news sources consistent or inconsistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "The Verge October 4 2023 article major VC firms due diligence before investing",
+      "Business Line October 28 2023 article investors evaluate historical performance and management teams",
+      "BRIDGE: compare whether both articles advise investors to assess before investing"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Consistent. Both sources advise investors to carefully assess an investment before committing, emphasizing due diligence and evaluation of key factors.",
+      "answer_b": "Consistent. Both sources advise investors to do careful evaluation before investing: one emphasizes thorough due diligence by VC firms, and the other recommends assessing historical performance and management teams.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Consistent. Both sources advise investors to carefully evaluate investments before committing, including due diligence and assessing performance/management.",
+      "answer_b": "Consistent. Both sources advise investors to do careful evaluation before investing: one emphasizes thorough due diligence by VC firms, and the other recommends assessing historical performance and management teams.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1977,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5347163572907447,
+      "fitness_end": 0.5428009063005448,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 97,
+    "question": "After TechCrunch reported on October 31, 2023, about Google's financial strategies to maintain its search engine dominance, and again on December 15, 2023, about a class action antitrust suit filed against Google, was there inconsistency in the portrayal of Google's competitive practices according to TechCrunch?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch October 31 2023 Google financial strategies search dominance article",
+      "TechCrunch December 15 2023 Google class action antitrust suit article",
+      "TechCrunch portrayal of Google's competitive practices in both 2023 articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows a consistent portrayal of Google as using anticompetitive or dominance-preserving practices: the October 31 report discusses Google’s business tactics and search dominance, and the December 15 report says a class action suit accused Google of anticompetitive behavior and “siphon[ing] off” publishers’ content and ad revenue.",
+      "answer_b": "No clear inconsistency is shown in the evidence. TechCrunch reported on October 31 that Google defended tactics like default-search deals with Apple and other partners to maintain dominance, and on December 15 it reported a class action alleging Google used anticompetitive means to siphon off publishers’ content, readers, and ad revenue. The evidence does not show TechCrunch contradicting itself; it shows different reports describing alleged competitive practices from different angles.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No clear inconsistency is shown in the evidence. TechCrunch reported on October 31 that Google defended tactics like default-search deals with Apple and other partners to maintain dominance, and on December 15 it reported a class action alleging Google used anticompetitive means to siphon off publishers’ content, readers, and ad revenue. The evidence does not show TechCrunch contradicting itself; it shows different reports describing alleged competitive practices from different angles.",
+      "answer_b": "Yes. The evidence shows TechCrunch portrayed Google’s practices as potentially anticompetitive in both cases: on October 31 it reported on Google’s financial strategies to maintain search dominance, and on December 15 it reported a class action antitrust suit citing harms from Google’s AI.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1991,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.6187977194786072,
+      "fitness_end": 0.6357204660773277,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 98,
+    "question": "Does the TechCrunch article claim that Google's Gemini has superior architecture and capabilities in comparison to other AI models, while the other TechCrunch article accuses Google of anticompetitive behavior towards news publishers, and does The Verge article also depict Google negatively by portraying it as the antagonist in the Epic v. Google trial?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article praising Gemini's architecture and capabilities over other AI models",
+      "TechCrunch article accusing Google of anticompetitive behavior toward news publishers",
+      "The Verge article portraying Google as antagonist in Epic v. Google trial"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch Gemini article says Google touted Gemini’s “superior architecture and capabilities” and claimed it meets or exceeds models like GPT-4. Another TechCrunch article says Google is harming news publishers through anticompetitive means. The Verge article also portrays Google negatively by discussing the Epic v. Google trial in a way that frames Google as potentially losing and having allegedly used anti-competitive tactics.",
+      "answer_b": "Yes. The TechCrunch Gemini article says Google claimed Gemini has “superior architecture and capabilities” and can meet or exceed models like GPT-4, while the other TechCrunch article says Google is accused of anticompetitive behavior harming news publishers. The Verge Epic v. Google article also presents Google negatively by questioning its position in the trial and describing its dominance as potentially nefarious.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch Gemini article says Google claimed Gemini has “superior architecture and capabilities” and can meet or exceed models like GPT-4, while the other TechCrunch article says Google is accused of anticompetitive behavior harming news publishers. The Verge Epic v. Google article also presents Google negatively by questioning its position in the trial and describing its dominance as potentially nefarious.",
+      "answer_b": "Yes. The TechCrunch Gemini article says Google claimed Gemini has “superior architecture and capabilities” and meets or exceeds models like GPT-4. The other TechCrunch article says publishers accuse Google of harming their bottom line through AI products. The Verge Epic v. Google coverage also presents Google negatively, describing its dominance and alleged anti-competitive conduct in the trial.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1993,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6520358473062515,
+      "fitness_end": 0.6662329629063606,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 99,
+    "question": "Which individual is connected to persuading a former Jane Street trader to join him at Alameda and FTX, making a billion-dollar decision involving customer funds to buy out a competitor, instructing a colleague to use billions from customers to repay debts, and is alleged by the prosecution to have committed fraud for personal gain, with these actions being reported by sources including Fortune, The Verge, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report on Sam Bankman-Fried persuading a former Jane Street trader to join Alameda and FTX",
+      "The Verge or TechCrunch article on using customer funds to buy out a competitor",
+      "prosecution alleges Sam Bankman-Fried committed fraud for personal gain in FTX case"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1968,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1938,
+      "fitness_start": 0.5748144179582596,
+      "fitness_end": 0.5993314921855926,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 100,
+    "question": "Did the 'Fortune' article imply that Sam Bankman-Fried's handling of FTX and customer funds at Alameda Research was entirely transparent and proper, unlike the allegations of fraud for personal gain mentioned in the 'TechCrunch' article?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune article on Sam Bankman-Fried and FTX customer fund handling",
+      "TechCrunch article alleging fraud for personal gain at Alameda Research",
+      "bridge: compare whether Fortune portrayed FTX fund handling as transparent versus TechCrunch fraud allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says the opposite: FTX was alleged to have diverted customers’ funds to Alameda, and Bankman-Fried was accused of stealing customer funds to finance risky bets and personal gain. It does not support the claim that his handling was entirely transparent and proper.",
+      "answer_b": "No. The evidence says Bankman-Fried allegedly used misappropriated FTX customer deposits through Alameda Research, and that Alameda was using FTX customers’ funds. It does not support the claim that his handling was entirely transparent and proper.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says the opposite: FTX was alleged to have diverted customers’ funds to Alameda, and Bankman-Fried was accused of stealing customer funds to finance risky bets and personal gain. It does not support the claim that his handling was entirely transparent and proper.",
+      "answer_b": "No. The evidence says the Fortune article described FTX as “basically a seething mass of scams” and said Alameda Research “purloining its customers’ funds” trapped money on FTX. It does not support the claim that Bankman-Fried’s handling was entirely transparent and proper.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1956,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1968,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1966,
+      "fitness_start": 0.6223066121339798,
+      "fitness_end": 0.6301050692796708,
+      "generations": 41
+    }
+  }
+]

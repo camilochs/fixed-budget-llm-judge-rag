@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 101,
+    "question": "What in-domain text did they use?",
+    "ground_truth": "PubMed+PMC",
+    "paper_title": "Inexpensive Domain Adaptation of Pretrained Language Models: A Case Study on Biomedical Named Entity Recognition",
+    "ga_vs_greedy": {
+      "answer_a": "They used **target-domain unlabeled text**: “a corpus of unlabeled target-domain text” ([10]). The evidence does not specify a particular domain beyond that.",
+      "answer_b": "They used **36 million English tweets collected between August and September 2017** as the in-domain corpus ([24]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They used **target-domain unlabeled text**: “a corpus of unlabeled target-domain text” ([10]). The evidence does not specify a particular domain beyond that.",
+      "answer_b": "The evidence is insufficient to determine what in-domain text they used. The closest relevant evidence says they used “a corpus of unlabeled target-domain text” in general, but it does not specify the actual in-domain text source or content ([21]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 30,
+      "ga_tokens": 1998,
+      "greedy_chunks": 26,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 31,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5653443023562431,
+      "fitness_end": 0.5770996421575547,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 102,
+    "question": "How much improvement is gained from Adversarial Reward Augmented Maximum Likelihood (ARAML)?",
+    "ground_truth": "ARAM has achieved improvement over all baseline methods using reverese perplexity and  slef-BLEU metric.  The maximum reverse perplexity improvement 936,16 is gained for EMNLP2017  WMT  dataset and  48,44 for COCO dataset.",
+    "paper_title": "ARAML: A Stable Adversarial Training Framework for Text Generation",
+    "ga_vs_greedy": {
+      "answer_a": "The provided evidence does **not** give a numeric amount of improvement for ARAML. It only states that ARAML “can outperform state-of-the-art text GANs with a more stable training process” [13] and that it “nearly achieves the smallest standard deviation” / “performs significantly better than other baselines” [3][4], but no exact improvement value is reported.",
+      "answer_b": "The evidence does not provide a specific numeric amount of improvement gained from ARAML. It states that ARAML “can outperform state-of-the-art text GANs with a more stable training process” [9] and “performs significantly better than other baselines” [6], but no exact improvement value is given in the provided chunks.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence is **insufficient to determine a specific amount of improvement gained from ARAML**.\n\nWhat the evidence does say is that ARAML:\n- “performs significantly better than other baselines in all the cases” on WeiboDial, and this “significantly enhances the performance in both metrics” [2].\n- “nearly achieves the smallest standard deviation in all the metrics,” indicating improved stability [7].\n\nHowever, **no exact numerical improvement amount** is given in the provided chunks [2], [7], so I cannot state “how much” improvement ARAML gains from the evidence alone.",
+      "answer_b": "The provided evidence does **not** give a numeric amount of improvement for ARAML. It only states that ARAML “can outperform state-of-the-art text GANs with a more stable training process” [13] and that it “nearly achieves the smallest standard deviation” / “performs significantly better than other baselines” [3][4], but no exact improvement value is reported.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1998,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.6412024930119514,
+      "fitness_end": 0.6445013150572776,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 103,
+    "question": "which chinese datasets were used?",
+    "ground_truth": "Answer with content missing: (Data section) Chinese with version 5.1 of the Chinese Penn Treebank (CTB)",
+    "paper_title": "Compound Probabilistic Context-Free Grammars for Grammar Induction",
+    "ga_vs_greedy": {
+      "answer_a": "The paper mentions several Chinese datasets used across different experiments:\n\n- **Ancient-Modern Chinese Dataset**: built from 1.7K bilingual ancient-modern Chinese articles, including ancient Chinese history records and articles by celebrities from about 1000BC–200BC ([1]).\n- **Chinese NER datasets**: **OntoNotes4.0** and **MSRA** ([3], [4], [5]).\n- **Chinese reading comprehension / MRC datasets**: **DRCD** ([6]), **XNLI Chinese part** ([12]), and **CMRC-2018** ([27]).\n- **Chinese word segmentation datasets**: **SIGHAN Bakeoff 2005** datasets: **PKU, MSR, AS, CITYU** ([11]).\n- **Chinese-English translation dataset**: **WMT17 Chinese-English** ([19]).\n- **Chinese corpus for pretraining**: Hudong Baike, Zhihu, Sohu News, and Wikipedia data ([25]).\n\nIf you mean only the explicitly named Chinese datasets used in experiments, the evidence supports the list above; it does not indicate a single exhaustive set beyond these chunks.",
+      "answer_b": "The paper used several Chinese datasets, depending on the task:\n\n- **Ancient-Modern Chinese Dataset** for ancient-modern Chinese translation, built from **1.7K bilingual ancient-modern Chinese articles** ([1], [5]).\n- **Chinese OntoNotes4.0** for NER ([6], [7]).\n- **Chinese MSRA** for NER ([6], [8]).\n- **CTB5** for Chinese POS tagging ([10]).\n- **DRCD** for Chinese machine reading comprehension ([17], [18]).\n- **XNLI Chinese part** for pair-wise semantic reasoning ([15], [22]).\n- **Chinese Weibo dataset** for spammer detection ([24]).\n- **Shenma voice search Mandarin dataset** for speech recognition, with **17,000 hours** of labeled data ([20]).\n\nEvidence is sufficient to identify these Chinese datasets.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper evidence indicates that the Chinese datasets used were:\n\n- **OntoNotes4.0** and **MSRA** for Chinese NER experiments [8].\n- **Chinese MSRA** as a benchmark Chinese dataset for NER [11].\n- **CTB5** as a Chinese dataset for tagging and parsing [20].\n- **SIGHAN Bakeoff 2005 datasets**: **PKU, MSR, AS, and CITYU** for Chinese word segmentation [31].\n- **DRCD** and **CMRC-2018** as Chinese machine reading comprehension datasets [2, 18].\n\nEvidence is insufficient to determine whether these were the only Chinese datasets used across the whole paper set, but these are the Chinese datasets explicitly mentioned in the provided chunks [2, 8, 11, 18, 20, 31].",
+      "answer_b": "The paper used several Chinese datasets, depending on the task:\n\n- **Ancient-Modern Chinese Dataset** for ancient-modern Chinese translation, built from **1.7K bilingual ancient-modern Chinese articles** ([1], [5]).\n- **Chinese OntoNotes4.0** for NER ([6], [7]).\n- **Chinese MSRA** for NER ([6], [8]).\n- **CTB5** for Chinese POS tagging ([10]).\n- **DRCD** for Chinese machine reading comprehension ([17], [18]).\n- **XNLI Chinese part** for pair-wise semantic reasoning ([15], [22]).\n- **Chinese Weibo dataset** for spammer detection ([24]).\n- **Shenma voice search Mandarin dataset** for speech recognition, with **17,000 hours** of labeled data ([20]).\n\nEvidence is sufficient to identify these Chinese datasets.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 28,
+      "ga_tokens": 1996,
+      "greedy_chunks": 28,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 34,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.6028488487005234,
+      "fitness_end": 0.6142556890845299,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 104,
+    "question": "How do they combine a deep learning model with a knowledge base?",
+    "ground_truth": "Entities from a deep learning model are linked to the related entities from a knowledge base by a lookup.",
+    "paper_title": "Fine-Grained Named Entity Recognition using ELMo and Wikidata",
+    "ga_vs_greedy": {
+      "answer_a": "They combine them by using the knowledge base to provide structured knowledge that is fed into or linked with the deep learning model.\n\n- In one paper, a knowledge base is described as a repository used to store answers or solutions, enabling rapid search, retrieval, and reuse, either by an ontology or directly by users seeking support [1].\n- In another, the model explicitly integrates neural networks with general knowledge extracted from WordNet: inter-word semantic connections are extracted from each passage-question pair and then provided as general knowledge to an end-to-end MRC model, where the model uses this knowledge to assist its attention mechanisms [10].\n- Similarly, for knowledge graph embeddings, the model learns embeddings from paths in a knowledge graph and can be used as a drop-in replacement for an embedding layer in existing predictive models [3][7][11].\n\nSo, based on the evidence, the combination is done by extracting structured knowledge from the knowledge base and injecting it into the deep model as additional input/features or embedding initialization, rather than using the knowledge base alone [10][11].",
+      "answer_b": "The evidence says they combine the deep learning model with a knowledge base by **explicitly providing knowledge from the knowledge base as input to the model’s mechanisms**. In particular, one paper describes extracting **inter-word semantic connections** from each passage-question pair using a **WordNet-based data enrichment method**, then supplying that as **general knowledge** to an end-to-end MRC model, where it is used to assist the model’s **attention mechanisms** ([9]). Another paper notes that a knowledge base can serve as a repository of answers or solutions, enabling rapid search and reuse ([2]), but it does not describe the integration method in detail.\n\nSo, based on the evidence, the combination is done by **enriching the input with knowledge-base-derived semantic information and feeding it into the neural model** ([9]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence is insufficient to answer **how they combine a deep learning model with a knowledge base** in a specific paper.\n\nWhat the evidence does show is:\n- A knowledge base can be used as a repository for answers or solutions, “either by an ontology or directly by those requesting support” [1].\n- Some papers describe combining multiple deep models by concatenating extracted features and then using an SVM [2], or transferring knowledge via teacher-student soft/hard targets [3], but these are **not** about combining a deep learning model with a knowledge base.\n- One paper mentions learning representations from EHR data to predict medications [5], but it does not describe a knowledge base integration method.\n\nSo, based only on the provided evidence, I cannot determine the specific method used to combine a deep learning model with a knowledge base.",
+      "answer_b": "The evidence says they combine the deep learning model with a knowledge base by **explicitly providing knowledge from the knowledge base as input to the model’s mechanisms**. In particular, one paper describes extracting **inter-word semantic connections** from each passage-question pair using a **WordNet-based data enrichment method**, then supplying that as **general knowledge** to an end-to-end MRC model, where it is used to assist the model’s **attention mechanisms** ([9]). Another paper notes that a knowledge base can serve as a repository of answers or solutions, enabling rapid search and reuse ([2]), but it does not describe the integration method in detail.\n\nSo, based on the evidence, the combination is done by **enriching the input with knowledge-base-derived semantic information and feeding it into the neural model** ([9]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.5,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1991,
+      "greedy_chunks": 15,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 15,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.5986663997173309,
+      "fitness_end": 0.6109396114945411,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 105,
+    "question": "How is the political bias of different sources included in the model?",
+    "ground_truth": "By assigning a political bias label to each news article and training only on left-biased or right-biased outlets of both disinformation and mainstream domains",
+    "paper_title": "A multi-layer approach to disinformation detection on Twitter",
+    "ga_vs_greedy": {
+      "answer_a": "The political bias of different sources is included by assigning a political bias label to US outlets/news articles, following the procedure in BIBREF2 ([2]). The model is then trained and tested in robustness experiments using only left-biased or only right-biased outlets, and also by excluding specific high-sample sources to avoid over-fitting ([2], [1], [5]).",
+      "answer_b": "The political bias of different sources is included by assigning each US outlet a political bias label—specifically left-biased or right-biased—following the procedure described in the paper, and then using those bias labels in classification experiments. The model is trained on only left-biased or only right-biased outlets and tested on the full set of sources to assess robustness, and it also excludes specific high-sample sources to avoid overfitting ([8]). The paper also notes that this bias labeling was applied to distinguish mainstream and disinformation networks in the US dataset ([1], [8]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The political bias of different sources is included by assigning each US outlet a political bias label—specifically left-biased or right-biased—following the procedure described in the paper, and then using those bias labels in classification experiments. The model is trained on only left-biased or only right-biased outlets and tested on the full set of sources to assess robustness, and it also excludes specific high-sample sources to avoid overfitting ([8]). The paper also notes that this bias labeling was applied to distinguish mainstream and disinformation networks in the US dataset ([1], [8]).",
+      "answer_b": "The paper says the model accounts for political bias by separating sources into **left-biased** and **right-biased** classes and then testing robustness across them. Specifically, because the classes were imbalanced, they used a **Balanced Random Forest**; they also trained on only left-biased or only right-biased networks and tested on the full set of sources to check whether the approach could distinguish mainstream news from disinformation **regardless of political bias** [1]. It further notes additional experiments excluding dominant sources like **breitbart.com** and **politicususa.com** [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1994,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.5878720268607139,
+      "fitness_end": 0.5958228185772896,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 106,
+    "question": "what are the previous state of the art?",
+    "ground_truth": "Farasa; RDI",
+    "paper_title": "Arabic Diacritic Recovery Using a Feature-Rich biLSTM Model",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not specify what the “previous state of the art” was. It only says the model should be compared against “the current state-of-the-art” and evaluate early warning signs, but it does not name any prior methods or systems ([4]).",
+      "answer_b": "The evidence does not specify what the “previous state of the art” was. The only relevant statement says the model will be compared against “the current state-of-the-art” and evaluated for early warning signs, but it does not name any prior SOTA methods or results ([6]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify what the “previous state of the art” was. The only relevant statement says the model will be compared against “the current state-of-the-art” and evaluated for early warning signs, but it does not name any prior SOTA methods or results ([6]).",
+      "answer_b": "The evidence is insufficient to identify the previous state of the art. None of the provided chunks explicitly mention a “previous state of the art” or compare against prior best-performing methods in a way that answers the question directly.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1994,
+      "greedy_chunks": 30,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.48665748611092563,
+      "fitness_end": 0.49482991322875025,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 107,
+    "question": "What other evaluation metrics are looked at?",
+    "ground_truth": "F-score; Kappa",
+    "paper_title": "Harnessing Cognitive Features for Sarcasm Detection",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify what “other evaluation metrics” are being referred to.\n\nThe provided chunks mention many different metrics across different papers, such as BLEU, ROUGE, METEOR, precision/recall/F1, macro-average F1, Pearson correlation with human scores, human adequacy/fluency/ranking, GLEU, Max-Match, accuracy, and others, but no single chunk specifies the exact context of the question or which paper’s “other evaluation metrics” are meant. For example:\n- BLEU and human evaluation metrics are mentioned in [13].\n- ROUGE and METEOR are mentioned in [16].\n- Precision/recall/F1 are mentioned in [7], [21], [23], [28].\n- Pearson correlation with human scores is mentioned in [10].\n- Accuracy is mentioned in [26].\n\nSo, based only on the provided evidence, I cannot determine the specific “other evaluation metrics” being asked about.",
+      "answer_b": "The evidence is insufficient to determine what “other evaluation metrics” are looked at. The only relevant chunk is [1], which says, “We use the following three evaluation metrics,” but it does not name them. No other chunk provides the missing metrics for that paper.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper evidence does not provide enough information to answer what “other evaluation metrics are looked at” in the cited example. The closest relevant evidence only says that the study uses ROUGE and METEOR as automatic evaluation metrics for summarization ([24]) and that the annotation scheme is based on identifying important content units ([25]), but it does not list additional metrics beyond that. So the answer is insufficiently supported by the provided evidence.",
+      "answer_b": "The evidence is insufficient to determine what “other evaluation metrics” are looked at. The only relevant chunk is [1], which says, “We use the following three evaluation metrics,” but it does not name them. No other chunk provides the missing metrics for that paper.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1997,
+      "greedy_chunks": 30,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6276688754558564,
+      "fitness_end": 0.6358734682202339,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 108,
+    "question": "How many humans participated?",
+    "ground_truth": "16",
+    "paper_title": "Improving Correlation with Human Judgments by Integrating Semantic Similarity with Second--Order Vectors",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine how many humans participated. The only relevant evidence is that the collection contained “47,457 question-answer pairs” from “12 NIH institutes” [4], but it does not state the number of human participants.",
+      "answer_b": "The evidence is insufficient to determine how many humans participated overall. The paper excerpts mention several different participant counts in different studies, but no single total for “humans participated” is given. For example, one survey had 3 people in each of two surveys ([7]), another study had 145 annotators ([6]), and another had 1969 respondents ([21]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine how many humans participated. The only relevant evidence is that the collection contained “47,457 question-answer pairs” from “12 NIH institutes” [4], but it does not state the number of human participants.",
+      "answer_b": "The evidence is insufficient to determine **how many humans participated** overall. The provided chunks mention different participant counts in different studies/tasks, such as **145 human annotators** in chunk [5], **3 people** in chunk [23], **12 participants** in chunk [29], and **90 teams** in chunk [2], but there is no single, unambiguous count answering the question as stated.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 29,
+      "ga_tokens": 1997,
+      "greedy_chunks": 32,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 34,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.48879049718379974,
+      "fitness_end": 0.5045436762273312,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 109,
+    "question": "What was their highest MRR score?",
+    "ground_truth": "0.6103",
+    "paper_title": "UNCC Biomedical Semantic Question Answering Systems. BioASQ: Task-7B, Phase-B",
+    "ga_vs_greedy": {
+      "answer_a": "The highest MRR score mentioned in the provided evidence is **“the highest ‘MRR’ score in the 3rd test batch set”** for **UNCC_QA_1** [12]. However, **the actual numeric MRR value is not given**, so the evidence is insufficient to state the exact score.\n\nEvidence:\n- [12] says: “System ‘UNCC_QA_1’ got the highest ‘MRR’ score in the 3rd test batch set.”\n- [21] only says another batch had an underperformance of about 6% of MRR compared to UNCC_QA1, but does not provide the absolute score.\n\nSo, **insufficient evidence to report a numeric highest MRR score**.",
+      "answer_b": "The evidence is insufficient to determine the answer.\n\nThe provided chunks explain what MRR is and mention that one system got the highest MRR score, but they do **not** state the actual highest MRR value. Specifically:\n- MRR is defined as the average of reciprocal ranks, and the reciprocal rank is the inverse of the rank of the first correct answer [1].\n- One system “got the highest ‘MRR’ score in the 3rd test batch set” [11].\n- Another result says a system achieved better results with “0.827 average score,” but that is **average score**, not MRR [25].\n\nSo, based only on the evidence, the highest MRR score is **not provided**.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The highest MRR score mentioned in the provided evidence is **“the highest ‘MRR’ score in the 3rd test batch set”** for **UNCC_QA_1** [12]. However, **the actual numeric MRR value is not given**, so the evidence is insufficient to state the exact score.\n\nEvidence:\n- [12] says: “System ‘UNCC_QA_1’ got the highest ‘MRR’ score in the 3rd test batch set.”\n- [21] only says another batch had an underperformance of about 6% of MRR compared to UNCC_QA1, but does not provide the absolute score.\n\nSo, **insufficient evidence to report a numeric highest MRR score**.",
+      "answer_b": "Their highest MRR score was **0.637** on the medical task, as reported for the CMU-OAQA system in the related work section [15]. Evidence for MRR being the ranking metric is also given in [1], which defines MRR as the average reciprocal rank.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1999,
+      "greedy_chunks": 27,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.48753787279129024,
+      "fitness_end": 0.4967644512653351,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 110,
+    "question": "what dataset was used?",
+    "ground_truth": "Daily Mail news articles released by BIBREF9 ",
+    "paper_title": "Reducing Gender Bias in Word-Level Language Models with a Gender-Equalizing Loss Function",
+    "ga_vs_greedy": {
+      "answer_a": "The paper used the **TAC 2014 dataset** for the pyramid annotations, as stated in evidence chunk **[40]**: “We release the pyramid annotations of the **TAC 2014 dataset** through a public repository.”",
+      "answer_b": "The evidence is insufficient to identify a single specific dataset used. The paper only says the dataset “was biased/imbalanced” and “comparatively smaller” ([32], [11]), but it does not name the dataset in the provided evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single specific dataset used. The paper mentions only that the dataset was “biased/imbalanced” and “comparatively smaller,” but it does not name the dataset in the provided evidence chunks [3], [36].",
+      "answer_b": "The evidence is insufficient to identify a single specific dataset used. The paper only says the dataset “was biased/imbalanced” and “comparatively smaller” ([32], [11]), but it does not name the dataset in the provided evidence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 32,
+      "ga_tokens": 1998,
+      "greedy_chunks": 40,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 36,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5934104040265084,
+      "fitness_end": 0.5980659052729607,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 111,
+    "question": "How they utilize LDA and Gibbs sampling to evaluate ISWC and WWW publications?",
+    "ground_truth": "the LDA approaches to recommendation systems and given the importance of research, we have studied recent impressive articles on this subject and presented a taxonomy of recommendation systems based on LDA of the recent research; we evaluated ISWC and WWW conferences articles from DBLP website and used the Gibbs sampling algorithm as an evaluation parameter",
+    "paper_title": "Natural Language Processing via LDA Topic Model in Recommendation Systems",
+    "ga_vs_greedy": {
+      "answer_a": "They used LDA topic modeling on ISWC and WWW conference publications extracted from DBLP, and they implemented the inference with MALLET to obtain topic models from the abstracts and titles of each paper [11]. They also state that they used the Gibbs sampling algorithm as an evaluation parameter [1], and specifically note that Gibbs sampling was used in their experiment for approximate inference and learning LDA [4]. The goal was to discover trends in topics and relationships between LDA topics and paper features [11], [1].",
+      "answer_b": "They extracted ISWC and WWW conference publications from DBLP for years 2013–2017, using only abstracts and titles, and then implemented LDA inference with MALLET to obtain topic models [2]. They set up an LDA model with 100 topics and used Gibbs sampling as the parameter estimation method [10], and they also state that they applied LDA and Gibbs sampling on the ISWC and WWW publications from 2013–2017 [3][4]. The goal was to discover topic trends, relationships between LDA topics and paper features, and generate trust tags [2], with the discovered topics used for semantic analysis [7].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They used LDA topic modeling on ISWC and WWW conference publications extracted from DBLP, and they implemented the inference with MALLET to obtain topic models from the abstracts and titles of each paper [11]. They also state that they used the Gibbs sampling algorithm as an evaluation parameter [1], and specifically note that Gibbs sampling was used in their experiment for approximate inference and learning LDA [4]. The goal was to discover trends in topics and relationships between LDA topics and paper features [11], [1].",
+      "answer_b": "They used **LDA topic modeling** on **ISWC and WWW conference publications from DBLP**, considering **abstracts and titles** from papers, and implemented the inference with **MALLET** to obtain topic models [22]. They also state that they **evaluated ISWC and WWW conference articles from DBLP** and used the **Gibbs sampling algorithm as an evaluation parameter** [1]. In the experiment section, they report discovering **100 topics** for ISWC and WWW [8].\n\nEvidence is **insufficient** to explain exactly how Gibbs sampling was used in the evaluation beyond it being named as an evaluation parameter [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.5,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1989,
+      "greedy_chunks": 15,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5977658838033677,
+      "fitness_end": 0.6128835648298263,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 112,
+    "question": "How is \"propaganda\" defined for the purposes of this study?",
+    "ground_truth": "First, propaganda is a social phenomenon and takes place as an act of communication BIBREF19, and so it is more than a simple information-theoretic message of zeros and ones—it also incorporates an addresser and addressee(s), each in phatic contact (typically via broadcast media), ideally with a shared denotational code and contextual surround(s) BIBREF20.",
+    "paper_title": "Cost-Sensitive BERT for Generalisable Sentence Classification with Imbalanced Data",
+    "ga_vs_greedy": {
+      "answer_a": "For this study, **propaganda is defined as a communication act intended to influence the opinions or actions of others toward predetermined ends**. Evidence [1] states that propaganda was pragmatically defined as “the expression of an opinion or an action by individuals or groups deliberately designed to influence the opinions or the actions of other individuals or groups with reference to predetermined ends.”  \n\nThe paper also emphasizes that propaganda is **a social phenomenon and an act of communication involving an addresser and addressee(s)**, not just a text string [5]. Additionally, it notes that whether text counts as propaganda depends on **its use by both addressers and addressees**, making automated detection challenging [4].",
+      "answer_b": "For this study, propaganda is defined as **“the expression of an opinion or an action by individuals or groups deliberately designed to influence the opinions or the actions of other individuals or groups with reference to predetermined ends”** [2]. The paper also frames propaganda as **aiming at influencing people's mindset to advance a specific agenda** [5].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "For this study, **propaganda is defined as a communication act intended to influence the opinions or actions of others toward predetermined ends**. Evidence [1] states that propaganda was pragmatically defined as “the expression of an opinion or an action by individuals or groups deliberately designed to influence the opinions or the actions of other individuals or groups with reference to predetermined ends.”  \n\nThe paper also emphasizes that propaganda is **a social phenomenon and an act of communication involving an addresser and addressee(s)**, not just a text string [5]. Additionally, it notes that whether text counts as propaganda depends on **its use by both addressers and addressees**, making automated detection challenging [4].",
+      "answer_b": "For this study, **“propaganda” is defined as an intentional and potentially multicast communication** that is **deliberately designed to influence the opinions or actions of other individuals or groups with reference to predetermined ends** [10]. The paper also notes that propaganda is a **social phenomenon** and “takes place as an act of communication,” involving an addresser and addressee(s) in contextual surround(s) [12].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.5,
+      "n_gold": 4
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6345402002334595,
+      "fitness_end": 0.6360293537378311,
+      "generations": 26
+    }
+  },
+  {
+    "q_idx": 113,
+    "question": "By how much does their best model outperform the state-of-the-art?",
+    "ground_truth": "0.8% F1 better than the best state-of-the-art",
+    "paper_title": "Combining Recurrent and Convolutional Neural Networks for Relation Classification",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine **by how much** their best model outperforms the state-of-the-art.\n\nThe closest relevant evidence is:\n- **[26]**: RoBERTa achieves state-of-the-art performance on SNLI and MNLI, with specific scores compared to prior SOTA.\n- **[30]**: The model “is the state of the art,” but no margin over the previous SOTA is given.\n- **[27]**: Mentions performance improvements “up to” a value, but the actual number is redacted as `INLINEFORM0`.\n\nBecause the question asks for the exact amount of outperformance and the provided evidence does not include a usable numeric value, I cannot determine it from the chunks given.",
+      "answer_b": "The evidence is insufficient to determine **by how much** their best model outperforms the state-of-the-art, because no single chunk gives both the exact best-model score and the exact state-of-the-art score needed to compute a difference.\n\nThe closest relevant evidence says the model is “comparable with the state-of-the-art” and “superior” in some respects, but does not quantify the margin ([3]). Another chunk says the model “outperforms” prior models and gives some specific metrics, but not a direct state-of-the-art gap for “their best model” in general ([13], [22]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine **by how much** their best model outperforms the state-of-the-art, because no single chunk gives both the exact best-model score and the exact state-of-the-art score needed to compute a difference.\n\nThe closest relevant evidence says the model is “comparable with the state-of-the-art” and “superior” in some respects, but does not quantify the margin ([3]). Another chunk says the model “outperforms” prior models and gives some specific metrics, but not a direct state-of-the-art gap for “their best model” in general ([13], [22]).",
+      "answer_b": "The evidence is insufficient to answer this precisely.\n\nThe closest relevant evidence is:\n- [15] says “Our model achieves a 33.33 average of ROUGE-1, ROUGE-2 and ROUGE-L on the CNN/Daily Mail, which is state-of-the-art.”\n- [13] says KAR is “comparable in performance with the state-of-the-art MRC models, but also superior to them...”\n- [14] says the hybrid method “outperformed the best system” on specific datasets.\n\nHowever, none of the provided chunks states **by how much** the best model outperforms the state-of-the-art in a directly comparable numeric way.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1998,
+      "greedy_chunks": 33,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5679455190896988,
+      "fitness_end": 0.5757676541805268,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 114,
+    "question": "How do the backoff strategies work?",
+    "ground_truth": "In pass-through, the recognizer passes on the possibly misspelled word, backoff to neutral word backs off to a word with similar distribution across classes and backoff to background model backs off to a more generic word recognition model trained with larger and less specialized corpus.",
+    "paper_title": "Combating Adversarial Misspellings with Robust Word Recognition",
+    "ga_vs_greedy": {
+      "answer_a": "The backoff strategies work by falling back to a more generic or neutral prediction when the main model cannot make a confident word prediction. Specifically, one strategy “falls back upon a more generic word recognition model trained upon a larger, less-specialized corpus whenever the foreground word recognition model predicts UNK” [9]. Another backoff variant maps UNK predictions to a fixed neutral word, which gives it the lowest sensitivity and highest robustness in most attack types [7]. The paper also notes that using a background model as a backoff alternative can reduce word error rate, especially under swap and drop attacks, though lower WER alone is not sufficient for robustness [1].",
+      "answer_b": "The backoff strategy works by falling back from a foreground word recognition model to a more generic background model trained on a larger, less-specialized corpus whenever the foreground model predicts **UNK** [9]. In another variant, **UNK** predictions are mapped to a fixed neutral word, which is described as a “backoff neutral variation” [11]. The paper also notes that using background models as a backoff alternative can improve robustness because of lower word error rate, especially under swap and drop attacks [1], but lower error rate alone is not sufficient; low sensitivity is also important [1][6].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The backoff strategies work by falling back to a more generic or neutral prediction when the main model cannot make a confident word prediction. Specifically, one strategy “falls back upon a more generic word recognition model trained upon a larger, less-specialized corpus whenever the foreground word recognition model predicts UNK” [9]. Another backoff variant maps UNK predictions to a fixed neutral word, which gives it the lowest sensitivity and highest robustness in most attack types [7]. The paper also notes that using a background model as a backoff alternative can reduce word error rate, especially under swap and drop attacks, though lower WER alone is not sufficient for robustness [1].",
+      "answer_b": "The evidence says that **background models are used as a backoff alternative** because they have a **lower word error rate (WER)**, especially under **swap and drop attacks** [1]. However, the paper also notes that **lower WER alone is not enough** for a good defense; a solid defense should also give the attacker **the fewest options to attack**, meaning it should have **low sensitivity** [1].  \n\nSo, based on the evidence, the backoff strategy works by **falling back to background models when needed**, leveraging their lower WER, but effectiveness also depends on keeping sensitivity low [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.25,
+      "greedy": 0.25,
+      "mmr": 0.0,
+      "n_gold": 4
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1993,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.4696027018129825,
+      "fitness_end": 0.4765886649489403,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 115,
+    "question": "what is the state of the art?",
+    "ground_truth": "Babelfy, DBpedia Spotlight, Entityclassifier.eu, FOX, LingPipe MUC-7, NERD-ML, Stanford NER, TagMe 2",
+    "paper_title": "Robust Named Entity Recognition in Idiosyncratic Domains",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not define a single specific “state of the art.” It only shows that several papers compare their models against “state-of-the-art” methods or claim improvements over them, for example:\n\n- “compare the performance of our model against the current state-of-the-art” [1]\n- “We compare our model with the following state-of-art generative models” [5]\n- “Availability of cutting-edge models: jiant should make implementations of state-of-the-art models available for experimentation” [8]\n- “we conclude that simply incorporating Dolores into existing state-of-the-art models improves their performance” [26]\n\nSo, based on the provided evidence, “state of the art” refers generally to the best-performing existing models/methods in a given task, but the exact model or method is not specified [1][5][8][26].",
+      "answer_b": "The evidence does not provide a direct definition of “the state of the art.” It only mentions comparing a model against “the current state-of-the-art” in one paper ([10]) and “state-of-art generative models” in another ([23]), but it does not explain what the term means. So the evidence is insufficient to answer the question precisely.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not provide a direct definition of “the state of the art.” It only mentions comparing a model against “the current state-of-the-art” in one paper ([10]) and “state-of-art generative models” in another ([23]), but it does not explain what the term means. So the evidence is insufficient to answer the question precisely.",
+      "answer_b": "The evidence does not identify a specific “state of the art” method or result. It only mentions that one paper compares its model against “the current state-of-the-art” ([1]) and another says it compares with “state-of-art generative models” ([32]), but neither names what the state-of-the-art is. So the evidence is insufficient to answer specifically.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1993,
+      "greedy_chunks": 35,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 33,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.4566421933472157,
+      "fitness_end": 0.4685276292264462,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 116,
+    "question": "How is the quality of the data empirically evaluated? ",
+    "ground_truth": "Validated transcripts were sent to professional translators.; various sanity checks to the translations;  sanity check the overlaps of train, development and test sets",
+    "paper_title": "CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that data quality is empirically evaluated by comparing model outputs or annotations against a human-annotated “gold standard,” and by using agreement/reliability measures and task-specific metrics.\n\n- In NLP and machine learning, models are “primarily evaluated by comparing the machine-generated labels against an annotated sample,” treating human output as the “gold standard” [12].\n- For manual coding, inter-annotator agreement is checked, often using Krippendorff’s alpha; an acceptable level is described as 0.80 or above in some contexts [15].\n- The paper also notes that accuracy, precision, recall, and F-score are sometimes used as measures, though accuracy may reflect reliability more than validity when no objective ground truth exists [4].\n- In benchmark evaluation, factual correctness of expected answers is also assessed because incorrect gold-standard data can limit achievable performance and make conclusions unreliable [1].\n- Other papers in the evidence evaluate quality using dataset-specific metrics such as ROUGE and METEOR [3], or by comparing against prior methods with multiple metrics and datasets [9], [18].\n\nSo, empirically, quality is evaluated through comparison to annotated gold standards, inter-annotator agreement/reliability checks, and task-specific performance metrics [12], [15], [4], [1], [3], [9], [18].",
+      "answer_b": "The evidence does not provide a single, specific empirical evaluation procedure for “the quality of the data” in general. It only shows that different papers evaluate data quality using different metrics or methods, for example:\n\n- **Human agreement / user study**: average agreement of human evaluators with the model was reported as a quality-related result in one study ([13]).\n- **Automatic metrics**: some papers use metrics like **ROUGE and METEOR** to validate outputs on datasets ([4]), or mention using **three evaluation metrics** without specifying them in the provided excerpt ([8]).\n- **Subjective ratings**: one paper used **Mean Opinion Score (MOS)** with 1–5 ratings for naturalness and similarity ([2]).\n- **Quality control / worker filtering**: one benchmark removed low-quality workers based on correlation of their Likert scores with others ([10]).\n- **Factual correctness analysis**: one framework emphasizes checking whether gold-standard answers are factually correct because incorrect examples affect evaluation quality ([1], [12]).\n\nSo, based on the provided evidence, **data quality is empirically evaluated using a mix of human judgments, automatic metrics, quality-control procedures, and factual-correctness checks**, but the evidence is **insufficient to state one universal method** ([1], [2], [4], [10], [12], [13]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper evidence does not describe a single universal method, but it shows that data quality is empirically evaluated using several approaches depending on the task:\n\n- **Human annotation / expert or crowd judgments**: e.g., quality control via worker filtering and correlation with average ratings in a crowdsourcing setup [5], and crowd vs. expert comparison for evaluation strictness [17].\n- **Automatic performance metrics**: e.g., precision, recall, F1 for classification tasks [14], micro-averaged precision/recall/F1 for clinical text systems [20], and MOS for subjective audio quality [9].\n- **Cross-validation / held-out evaluation**: e.g., 10-fold cross validation with weighted precision/recall/F1 [14].\n- **Error analysis / disagreement analysis**: e.g., using disagreements between system output and human labels as “opportunities for interpretation” [12].\n- **Benchmark-specific factual correctness checks**: the importance of factual correctness is emphasized because incorrect examples limit achievable performance and make conclusions harder [1].\n\nSo, based on the evidence, data quality is empirically evaluated through **human judgments, statistical agreement/quality-control procedures, task-specific metrics, and error analysis** [1], [5], [9], [12], [14], [17], [20].",
+      "answer_b": "The evidence does not provide a single, specific empirical evaluation procedure for “the quality of the data” in general. It only shows that different papers evaluate data quality using different metrics or methods, for example:\n\n- **Human agreement / user study**: average agreement of human evaluators with the model was reported as a quality-related result in one study ([13]).\n- **Automatic metrics**: some papers use metrics like **ROUGE and METEOR** to validate outputs on datasets ([4]), or mention using **three evaluation metrics** without specifying them in the provided excerpt ([8]).\n- **Subjective ratings**: one paper used **Mean Opinion Score (MOS)** with 1–5 ratings for naturalness and similarity ([2]).\n- **Quality control / worker filtering**: one benchmark removed low-quality workers based on correlation of their Likert scores with others ([10]).\n- **Factual correctness analysis**: one framework emphasizes checking whether gold-standard answers are factually correct because incorrect examples affect evaluation quality ([1], [12]).\n\nSo, based on the provided evidence, **data quality is empirically evaluated using a mix of human judgments, automatic metrics, quality-control procedures, and factual-correctness checks**, but the evidence is **insufficient to state one universal method** ([1], [2], [4], [10], [12], [13]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1994,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5456666663289069,
+      "fitness_end": 0.5531973123550415,
+      "generations": 27
+    }
+  },
+  {
+    "q_idx": 117,
+    "question": "How many electrodes were used on the subject in EEG sessions?",
+    "ground_truth": "1913 signals",
+    "paper_title": "Deep Learning the EEG Manifold for Phonological Categorization from Active Thoughts",
+    "ga_vs_greedy": {
+      "answer_a": "The EEG sessions used **128 electrodes** in the recording system, as stated in evidence chunk **[1]**: “using a **128-channel EEG Geodesic Hydrocel system**.” Evidence chunk **[8]** mentions **105 EEG channels used from the scalp recordings** after preprocessing, but the question asks how many electrodes were used in EEG sessions, and the recording setup in **[1]** is the direct evidence.",
+      "answer_b": "The EEG sessions used **128 electrodes**. Evidence [1] states that high-density EEG was recorded using a **“128-channel EEG Geodesic Hydrocel system”**.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The EEG sessions used **128 electrodes** in the recording system, as stated in evidence chunk **[1]**: “using a **128-channel EEG Geodesic Hydrocel system**.” Evidence chunk **[8]** mentions **105 EEG channels used from the scalp recordings** after preprocessing, but the question asks how many electrodes were used in EEG sessions, and the recording setup in **[1]** is the direct evidence.",
+      "answer_b": "The EEG sessions used a **128-channel EEG Geodesic Hydrocel system**, meaning **128 electrodes** were used [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1999,
+      "greedy_chunks": 11,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5908031940460206,
+      "fitness_end": 0.5999069780111312,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 118,
+    "question": "How large is the collection of COVID-19 literature?",
+    "ground_truth": "45,000 scholarly articles, including over 33,000 with full text",
+    "paper_title": "Identifying Radiological Findings Related to COVID-19 from Medical Literature",
+    "ga_vs_greedy": {
+      "answer_a": "The collection of COVID-19 literature is described as **over 45,000 scholarly articles**, including **over 33,000 with full text** [1], [10].",
+      "answer_b": "The collection of COVID-19 literature contains **over 45,000 scholarly articles**, including **over 33,000 with full text** [1]. The paper also says that, for articles published after November 2019, they selected **2,081 articles** totaling **about 360,000 sentences** for their study [1].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The COVID-19 literature collection in the CORD-19 dataset contains **over 45,000 scholarly articles**, including **over 33,000 with full text** ([1]).",
+      "answer_b": "The collection of COVID-19 literature contains **over 45,000 scholarly articles**, including **over 33,000 with full text** [1]. The paper also says that, for articles published after November 2019, they selected **2,081 articles** totaling **about 360,000 sentences** for their study [1].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.5,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 17,
+      "ga_tokens": 1999,
+      "greedy_chunks": 15,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5952706307172775,
+      "fitness_end": 0.6044563606381417,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 119,
+    "question": "Does the paper explore extraction from electronic health records?",
+    "ground_truth": "Yes",
+    "paper_title": "A Biomedical Information Extraction Primer for NLP Researchers",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper explicitly discusses extraction from electronic health records (EHRs): it notes that “medical data are being generated and stored digitally in vast quantities” and that “the majority of healthcare data are being generated in unstructured, text-based format” in EHRs ([10]). It also presents work on “Extractive Summarization of EHR Discharge Notes” ([11]) and discusses extracting medication regimen information from clinical conversations, which are part of clinical data workflows related to EHRs ([13]).",
+      "answer_b": "Yes. The paper explicitly says Biomedical Information Extraction systems can extract information from “electronic health records” among other sources ([5]), and it also discusses tasks and methods applied to EHR data, including “extractive summarization of EHR discharge notes” ([11]) and using unstructured clinical text from patient notes in the MIMIC database ([9]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper explicitly discusses extraction from electronic health records in the context of summarization: “Extractive Summarization of EHR Discharge Notes” and mentions “the discharge note” sections and “an EHR” in the results discussion ([8]).",
+      "answer_b": "Yes. The paper explicitly discusses extraction from electronic health records (EHRs): it notes that “medical data are being generated and stored digitally in vast quantities” and that “the majority of healthcare data are being generated in unstructured, text-based format” in EHRs ([10]). It also presents work on “Extractive Summarization of EHR Discharge Notes” ([11]) and discusses extracting medication regimen information from clinical conversations, which are part of clinical data workflows related to EHRs ([13]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1996,
+      "greedy_chunks": 14,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.6111434459686279,
+      "fitness_end": 0.627499632537365,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 120,
+    "question": "Do they use off-the-shelf NLP systems to build their assitant?",
+    "ground_truth": "No",
+    "paper_title": "Multipurpose Intelligent Process Automation via Conversational Assistant",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says they use a “conventional dialogue system” made up of multiple NLP stages, including NLU tasks like intent classification and named entity extraction, dialogue management, and response generation ([16]). It also says there are “several tools” for Portuguese language processing and that combining these steps into an integrated tool is a new contribution ([15]), which suggests they rely on existing NLP tools rather than building everything from scratch. However, the evidence does not explicitly say “off-the-shelf” systems, so this is only a partial inference from the provided text ([15], [16]).",
+      "answer_b": "Insufficient evidence to determine whether they use off-the-shelf NLP systems to build their assistant.\n\nThe provided evidence shows that some papers use or discuss existing NLP tools/toolkits, for example:\n- “many NLP tools are available” for markup tasks, though they can struggle outside training domains [4]\n- “As a first step… we proceeded to the linguistic annotation of the texts using different NLP tools” [12]\n- toolkits like OpenNMT and AllenNLP are described as pre-built NLP toolkits [7]\n- jiant is an open source toolkit for experimenting with NLU tasks [16]\n\nHowever, none of the evidence explicitly says that “they” use off-the-shelf NLP systems to build their assistant.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says they use a “conventional dialogue system” made up of multiple NLP stages, including NLU tasks like intent classification and named entity extraction, dialogue management, and response generation ([16]). It also says there are “several tools” for Portuguese language processing and that combining these steps into an integrated tool is a new contribution ([15]), which suggests they rely on existing NLP tools rather than building everything from scratch. However, the evidence does not explicitly say “off-the-shelf” systems, so this is only a partial inference from the provided text ([15], [16]).",
+      "answer_b": "Yes. The evidence says the assistant uses a “conventional dialogue system” with multiple NLP stages, including NLU, dialogue management, and response generation, and that it is intended for IPA purposes ([6]). It also says there are “several tools for the processing of the Portuguese language” and that combining these steps into “an integrated tool” is a new contribution ([10]), which suggests use of existing/off-the-shelf NLP tools rather than building everything from scratch. However, the evidence does not explicitly state “off-the-shelf NLP systems” are used, so this is only partially supported ([10]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5690399408340454,
+      "fitness_end": 0.5736519724130631,
+      "generations": 27
+    }
+  },
+  {
+    "q_idx": 121,
+    "question": "How is the dataset annotated?",
+    "ground_truth": "no evidence of depression; depressed mood; disturbed sleep; fatigue or loss of energy",
+    "paper_title": "Feature Studies to Inform the Classification of Depressive Symptoms from Twitter Data for Population Health",
+    "ga_vs_greedy": {
+      "answer_a": "The dataset is annotated by enclosing each tweet in `<tweet></tweet>` tags, each word in `<word lang=\"...\"></word>` tags with a language label for that word, and adding a final `<class></class>` tag indicating whether the tweet is humorous or non-humorous [1].",
+      "answer_b": "The dataset is annotated with **tweet-level class labels** and **word-level language tags**. Specifically, each tweet is enclosed in `<tweet></tweet>` tags, each word is enclosed in `<word lang=\"...\"></word>` tags indicating its language, and the final line assigns the tweet to either **humorous** or **non-humorous** using `<class></class>` tags [1].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The dataset is annotated with **tweet-level class labels** and **word-level language tags**. Specifically, each tweet is enclosed in `<tweet></tweet>` tags, each word is enclosed in `<word lang=\"...\"></word>` tags indicating its language, and the final line assigns the tweet to either **humorous** or **non-humorous** using `<class></class>` tags [1].",
+      "answer_b": "The dataset is annotated with **tweet-level class labels** and **word-level language tags**. Specifically, each tweet is enclosed in `<tweet></tweet>` tags, each word is enclosed in `<word lang=\"...\"></word>` with its language annotation, and the final line assigns the tweet to either **humorous** or **non-humorous** using `<class></class>` tags [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 30,
+      "ga_tokens": 1999,
+      "greedy_chunks": 24,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 31,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.6278861925005913,
+      "fitness_end": 0.6392042532563209,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 122,
+    "question": "What hierarchical modelling approach is used?",
+    "ground_truth": "the group-specific embedding representations are tied through a global embedding",
+    "paper_title": "Structured Embedding Models for Grouped Data",
+    "ga_vs_greedy": {
+      "answer_a": "The paper uses a **hierarchical attention / hierarchical encoder approach**. Specifically, it describes a model where attention is computed in **two steps**: first over **entities**, then over **records belonging to those entities** [14]. It also describes a **hierarchical encoder model** with a **low-level encoder** and a **high-level encoder** that encodes the data structure from entity representations [23]. The full model variants are referred to as **Hierarchical-kv** and **Hierarchical-k**, depending on whether record attention uses full record encodings or key representations [19, 21].",
+      "answer_b": "The paper uses a **two-level hierarchical architecture**: it **first encodes all entities based on their elements, then encodes the data structure based on those entities** ([21]). It also describes this as a **hierarchical encoder model** that takes the data structure into account ([45]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper uses a **hierarchical attention / hierarchical encoder approach**. Specifically, it describes a model where attention is computed in **two steps**: first over **entities**, then over **records belonging to those entities** [14]. It also describes a **hierarchical encoder model** with a **low-level encoder** and a **high-level encoder** that encodes the data structure from entity representations [23]. The full model variants are referred to as **Hierarchical-kv** and **Hierarchical-k**, depending on whether record attention uses full record encodings or key representations [19, 21].",
+      "answer_b": "The paper uses a **hierarchical model with a two-level architecture**: it first **encodes entities from their elements**, then **encodes the data structure from those entities** ([8]). It also describes a **full hierarchical model with traditional hierarchical attention**, where attention over records is computed on the full record encoding ([9]).\n\nEvidence is **insufficient** to determine a more specific hierarchical modeling approach beyond this description.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 41,
+      "ga_tokens": 1993,
+      "greedy_chunks": 54,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 43,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5811600789427758,
+      "fitness_end": 0.588978011906147,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 123,
+    "question": "which non-english language was the had the worst results?",
+    "ground_truth": "Turkish",
+    "paper_title": "Multilingual Sentiment Analysis: An RNN-Based Framework for Limited Data",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine **which non-English language had the worst results**.\n\nThe paper excerpts mention several non-English languages and relative performance in different contexts, but they do not provide a single comparable result across all non-English languages for the same task. For example:\n- Latvian ELMo performed worse than other trained languages in one evaluation, especially in semantic categories [11].\n- Chinese performed poorly in one transfer setting [8].\n- Finnish-related results are discussed in translation and transfer settings [2], [14].\n\nHowever, none of the provided evidence directly states an overall “worst” non-English language across the relevant experiment.",
+      "answer_b": "The evidence is **insufficient to determine a single “worst” non-English language overall**.\n\nWhat the paper evidence does say:\n- In the ELMo evaluation, **Latvian performed worse compared to the other trained languages**, especially in semantic categories, likely due to smaller training data size ([7]).\n- In the multilingual semantic role induction results, **German improved significantly**, while English was already strong ([12]), but this does not identify a worst non-English language overall.\n- In the NMT discussion, **Romanian** showed improvement after removing diacritics, but no “worst” language is stated ([19]).\n\nSo, based only on the provided evidence, the clearest candidate for the worst non-English results is **Latvian** in the ELMo study, but the evidence does **not** support a definitive overall ranking across all languages ([7]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient to determine a single “worst” non-English language overall**.\n\nWhat the paper evidence does say:\n- In the ELMo evaluation, **Latvian performed worse compared to the other trained languages**, especially in semantic categories, likely due to smaller training data size ([7]).\n- In the multilingual semantic role induction results, **German improved significantly**, while English was already strong ([12]), but this does not identify a worst non-English language overall.\n- In the NMT discussion, **Romanian** showed improvement after removing diacritics, but no “worst” language is stated ([19]).\n\nSo, based only on the provided evidence, the clearest candidate for the worst non-English results is **Latvian** in the ELMo study, but the evidence does **not** support a definitive overall ranking across all languages ([7]).",
+      "answer_b": "The evidence is insufficient to determine which non-English language had the worst results.\n\nThe only relevant comparison in the provided evidence says that “we also leave Latvian out of the evaluations, assuming that its performance is weaker, similarly to GEC results” [14], but it does not provide actual results for all non-English languages or explicitly identify the worst one. Evidence [1] notes that English, Estonian, and Latvian were used, but gives no ranking of performance.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1991,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.5330054640769959,
+      "fitness_end": 0.5390081211924553,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 124,
+    "question": "How many tweets are in the dataset?",
+    "ground_truth": "10,000 Arabic tweet dataset ",
+    "paper_title": "Arabic Offensive Language on Twitter: Analysis and Experiments",
+    "ga_vs_greedy": {
+      "answer_a": "The dataset contains **16K annotated tweets** ([23]).",
+      "answer_b": "The evidence is insufficient to determine a single dataset, because multiple chunks mention different tweet datasets with different sizes. For example:\n\n- Twitter dataset: 1,000 tweets [1]\n- FSD dataset: 2,453 tweets after filtering [3]\n- HAHA dataset: 24,000 training tweets and 6,000 test tweets [6]\n- OLID: 14,460 annotated tweets [9]\n- Sarcasm dataset: 50,000 sarcastic + 50,000 non-sarcastic tweets [10]\n- TWEETQA: 17,794 tweets [21]\n\nIf you mean a specific dataset, please specify which one.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The dataset contains **1,000 tweets** in the Twitter dataset described in the paper evidence chunk **[1]**.",
+      "answer_b": "The evidence is insufficient to determine a single dataset, because multiple chunks mention different tweet datasets with different sizes. For example:\n\n- Twitter dataset: 1,000 tweets [1]\n- FSD dataset: 2,453 tweets after filtering [3]\n- HAHA dataset: 24,000 training tweets and 6,000 test tweets [6]\n- OLID: 14,460 annotated tweets [9]\n- Sarcasm dataset: 50,000 sarcastic + 50,000 non-sarcastic tweets [10]\n- TWEETQA: 17,794 tweets [21]\n\nIf you mean a specific dataset, please specify which one.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1999,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 24,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.617102587223053,
+      "fitness_end": 0.6333326369524002,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 125,
+    "question": "How large is the Twitter dataset?",
+    "ground_truth": "1,873 Twitter conversation threads, roughly 14k tweets",
+    "paper_title": "Affective Behaviour Analysis of On-line User Interactions: Are On-line Support Groups more Therapeutic than Twitter?",
+    "ga_vs_greedy": {
+      "answer_a": "The Twitter dataset contains **1,000 tweets annotated with 20 events** [1].",
+      "answer_b": "The Twitter dataset contains **1,000 tweets** annotated with 20 events ([1]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The Twitter dataset contains **1,000 tweets annotated with 20 events** [1].",
+      "answer_b": "The Twitter dataset contains **1,000 tweets annotated with 20 events** [1].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1987,
+      "fitness_start": 0.6678530633449554,
+      "fitness_end": 0.674704086780548,
+      "generations": 30
+    }
+  }
+]

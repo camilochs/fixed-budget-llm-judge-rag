@@ -1,0 +1,66 @@
+{
+  "no_clusters_vs_greedy": {
+    "ga_wins": 46,
+    "baseline_wins": 44,
+    "ties": 160,
+    "win_rate": 0.5111,
+    "p_value": 0.458064,
+    "total": 250
+  },
+  "no_clusters_vs_mmr": {
+    "ga_wins": 58,
+    "baseline_wins": 41,
+    "ties": 151,
+    "win_rate": 0.5859,
+    "p_value": 0.053676,
+    "total": 250
+  },
+  "no_redundancy_vs_greedy": {
+    "ga_wins": 56,
+    "baseline_wins": 41,
+    "ties": 153,
+    "win_rate": 0.5773,
+    "p_value": 0.077408,
+    "total": 250
+  },
+  "no_redundancy_vs_mmr": {
+    "ga_wins": 62,
+    "baseline_wins": 33,
+    "ties": 155,
+    "win_rate": 0.6526,
+    "p_value": 0.001916,
+    "total": 250
+  },
+  "no_decoder_diversity_vs_greedy": {
+    "ga_wins": 56,
+    "baseline_wins": 41,
+    "ties": 153,
+    "win_rate": 0.5773,
+    "p_value": 0.077408,
+    "total": 250
+  },
+  "no_decoder_diversity_vs_mmr": {
+    "ga_wins": 62,
+    "baseline_wins": 34,
+    "ties": 154,
+    "win_rate": 0.6458,
+    "p_value": 0.002786,
+    "total": 250
+  },
+  "random_search_vs_greedy": {
+    "ga_wins": 32,
+    "baseline_wins": 74,
+    "ties": 144,
+    "win_rate": 0.3019,
+    "p_value": 0.999989,
+    "total": 250
+  },
+  "random_search_vs_mmr": {
+    "ga_wins": 29,
+    "baseline_wins": 64,
+    "ties": 157,
+    "win_rate": 0.3118,
+    "p_value": 0.999921,
+    "total": 250
+  }
+}

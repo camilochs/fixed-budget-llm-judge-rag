@@ -1,0 +1,362 @@
+{
+  "csml_ga_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.5736040609137056,
+      "ci_low": 0.5,
+      "ci_high": 0.6482412060301508,
+      "p_one_sided": 0.0251,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.5736040609137056,
+      "ci_low": 0.4138497985528577,
+      "ci_high": 0.585790167083679,
+      "p_one_sided": 0.0515,
+      "n_clusters": 10,
+      "n_decisive": 197,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 197
+  },
+  "csml_ga_vs_mmr": {
+    "vanilla": {
+      "wr_point": 0.601010101010101,
+      "ci_low": 0.545,
+      "ci_high": 0.6649746192893401,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.601010101010101,
+      "ci_low": 0.4156837141727111,
+      "ci_high": 0.5841017197897583,
+      "p_one_sided": 0.0043,
+      "n_clusters": 10,
+      "n_decisive": 198,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 198
+  },
+  "csml_ga_vs_bm25": {
+    "vanilla": {
+      "wr_point": 0.4020100502512563,
+      "ci_low": 0.32160804020100503,
+      "ci_high": 0.47738693467336685,
+      "p_one_sided": 0.0035,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.4020100502512563,
+      "ci_low": 0.4058023693540244,
+      "ci_high": 0.5955815995773952,
+      "p_one_sided": 0.0188,
+      "n_clusters": 10,
+      "n_decisive": 199,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 199
+  },
+  "csml_ablation_random_fitness_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.4292929292929293,
+      "ci_low": 0.36683417085427134,
+      "ci_high": 0.49230769230769234,
+      "p_one_sided": 0.0135,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.4292929292929293,
+      "ci_low": 0.42452814509324804,
+      "ci_high": 0.5759184111005923,
+      "p_one_sided": 0.035,
+      "n_clusters": 10,
+      "n_decisive": 198,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 198
+  },
+  "csml_ablation_no_subaspect_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.5736040609137056,
+      "ci_low": 0.51010101010101,
+      "ci_high": 0.635,
+      "p_one_sided": 0.014,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.5736040609137056,
+      "ci_low": 0.42506701651219136,
+      "ci_high": 0.5756900177206384,
+      "p_one_sided": 0.0295,
+      "n_clusters": 10,
+      "n_decisive": 197,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 197
+  },
+  "csml_ablation_random_fitness_noconstraints_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.3979591836734694,
+      "ci_low": 0.34673366834170855,
+      "ci_high": 0.45918367346938777,
+      "p_one_sided": 0.0012,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.3979591836734694,
+      "ci_low": 0.4163111896502648,
+      "ci_high": 0.5834584925081968,
+      "p_one_sided": 0.0063,
+      "n_clusters": 10,
+      "n_decisive": 196,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 196
+  },
+  "csml_hybrid_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.6934673366834171,
+      "ci_low": 0.6142131979695431,
+      "ci_high": 0.7839195979899497,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.6934673366834171,
+      "ci_low": 0.355804246329648,
+      "ci_high": 0.6433279637223349,
+      "p_one_sided": 0.0016,
+      "n_clusters": 10,
+      "n_decisive": 199,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 199
+  },
+  "csml_hybrid_vs_bm25": {
+    "vanilla": {
+      "wr_point": 0.57,
+      "ci_low": 0.55,
+      "ci_high": 0.59,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.57,
+      "ci_low": 0.4520384693578689,
+      "ci_high": 0.547609069339705,
+      "p_one_sided": 0.0007,
+      "n_clusters": 10,
+      "n_decisive": 200,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 200
+  },
+  "csml_hybrid_vs_ga": {
+    "vanilla": {
+      "wr_point": 0.635,
+      "ci_low": 0.57,
+      "ci_high": 0.705,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.635,
+      "ci_low": 0.3963509468814458,
+      "ci_high": 0.6052324184866804,
+      "p_one_sided": 0.0012,
+      "n_clusters": 10,
+      "n_decisive": 200,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 200
+  },
+  "matsci_ga_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.5888324873096447,
+      "ci_low": 0.505,
+      "ci_high": 0.6683673469387755,
+      "p_one_sided": 0.0205,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.5888324873096447,
+      "ci_low": 0.40194573869384853,
+      "ci_high": 0.5983147489215839,
+      "p_one_sided": 0.0394,
+      "n_clusters": 10,
+      "n_decisive": 197,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 197
+  },
+  "matsci_ga_vs_mmr": {
+    "vanilla": {
+      "wr_point": 0.6173469387755102,
+      "ci_low": 0.5333333333333333,
+      "ci_high": 0.711340206185567,
+      "p_one_sided": 0.0025,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.6173469387755102,
+      "ci_low": 0.3873978199300406,
+      "ci_high": 0.6129756461139508,
+      "p_one_sided": 0.0201,
+      "n_clusters": 10,
+      "n_decisive": 196,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 196
+  },
+  "matsci_ga_vs_bm25": {
+    "vanilla": {
+      "wr_point": 0.39195979899497485,
+      "ci_low": 0.35353535353535354,
+      "ci_high": 0.43,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.39195979899497485,
+      "ci_low": 0.42403661494031875,
+      "ci_high": 0.5762722949457996,
+      "p_one_sided": 0.0007,
+      "n_clusters": 10,
+      "n_decisive": 199,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 199
+  },
+  "matsci_ablation_random_fitness_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.37185929648241206,
+      "ci_low": 0.2964824120603015,
+      "ci_high": 0.4321608040201005,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.37185929648241206,
+      "ci_low": 0.39993871558794025,
+      "ci_high": 0.5987609019564873,
+      "p_one_sided": 0.0016,
+      "n_clusters": 10,
+      "n_decisive": 199,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 199
+  },
+  "matsci_ablation_no_subaspect_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.5583756345177665,
+      "ci_low": 0.49246231155778897,
+      "ci_high": 0.6275510204081632,
+      "p_one_sided": 0.0452,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.5583756345177665,
+      "ci_low": 0.42575246455675336,
+      "ci_high": 0.5749915294030266,
+      "p_one_sided": 0.0698,
+      "n_clusters": 10,
+      "n_decisive": 197,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 197
+  },
+  "matsci_ablation_random_fitness_noconstraints_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.36683417085427134,
+      "ci_low": 0.29949238578680204,
+      "ci_high": 0.43,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.36683417085427134,
+      "ci_low": 0.3966483876017998,
+      "ci_high": 0.6008834761842641,
+      "p_one_sided": 0.0022,
+      "n_clusters": 10,
+      "n_decisive": 199,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 199
+  },
+  "matsci_hybrid_vs_greedy": {
+    "vanilla": {
+      "wr_point": 0.6565656565656566,
+      "ci_low": 0.5867346938775511,
+      "ci_high": 0.72,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.6565656565656566,
+      "ci_low": 0.3826743797566511,
+      "ci_high": 0.6148902752310594,
+      "p_one_sided": 0.0021,
+      "n_clusters": 10,
+      "n_decisive": 198,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 198
+  },
+  "matsci_hybrid_vs_bm25": {
+    "vanilla": {
+      "wr_point": 0.4371859296482412,
+      "ci_low": 0.385,
+      "ci_high": 0.494949494949495,
+      "p_one_sided": 0.0181,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.4371859296482412,
+      "ci_low": 0.43321770238492624,
+      "ci_high": 0.5662690967134493,
+      "p_one_sided": 0.0335,
+      "n_clusters": 10,
+      "n_decisive": 199,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 199
+  },
+  "matsci_hybrid_vs_ga": {
+    "vanilla": {
+      "wr_point": 0.635,
+      "ci_low": 0.585,
+      "ci_high": 0.685,
+      "p_one_sided": 0.0,
+      "method": "vanilla cluster bootstrap by combo_id"
+    },
+    "wild": {
+      "wr_point": 0.635,
+      "ci_low": 0.40365962131117417,
+      "ci_high": 0.5971062037445026,
+      "p_one_sided": 0.0015,
+      "n_clusters": 10,
+      "n_decisive": 200,
+      "method": "wild-cluster bootstrap with Webb 6-point weights (CGM 2008)"
+    },
+    "n_clusters": 10,
+    "n_decisive": 200
+  }
+}

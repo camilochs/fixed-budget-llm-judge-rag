@@ -1,0 +1,70 @@
+{
+  "ga_vs_greedy": {
+    "ga_wins": 80,
+    "greedy_wins": 69,
+    "ties": 151,
+    "total": 300,
+    "decisive_cases": 149,
+    "ga_win_rate_excluding_ties": 0.5369,
+    "tie_rate": 0.5033,
+    "binomial_p_value": 0.41274255882414196,
+    "ci_95": [
+      0.4535,
+      0.6189
+    ]
+  },
+  "ga_vs_mmr": {
+    "ga_wins": 76,
+    "mmr_wins": 84,
+    "ties": 140,
+    "total": 300,
+    "decisive_cases": 160,
+    "ga_win_rate_excluding_ties": 0.475,
+    "tie_rate": 0.4667,
+    "binomial_p_value": 0.5801292063047087,
+    "ci_95": [
+      0.3956,
+      0.5553
+    ]
+  },
+  "by_query_type": {
+    "ga_vs_greedy": {
+      "temporal_query": {
+        "ga": 38,
+        "greedy": 20,
+        "tie": 20
+      },
+      "inference_query": {
+        "ga": 3,
+        "greedy": 7,
+        "tie": 99
+      },
+      "comparison_query": {
+        "ga": 39,
+        "greedy": 42,
+        "tie": 32
+      }
+    },
+    "ga_vs_mmr": {
+      "temporal_query": {
+        "ga": 32,
+        "mmr": 26,
+        "tie": 20
+      },
+      "inference_query": {
+        "ga": 3,
+        "mmr": 8,
+        "tie": 98
+      },
+      "comparison_query": {
+        "ga": 41,
+        "mmr": 50,
+        "tie": 22
+      }
+    }
+  },
+  "bonferroni_alpha": 0.025,
+  "judge": "opus-4.6-agent-in-conversation",
+  "prompt": "GADMEC_JUDGE_PROMPT (holistic)",
+  "n_judgments": 300
+}

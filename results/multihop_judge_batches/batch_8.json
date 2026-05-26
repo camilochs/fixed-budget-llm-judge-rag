@@ -1,0 +1,1081 @@
+[
+  {
+    "q_idx": 176,
+    "question": "Does the article from The Verge suggest that a GameStop gift card is a universally useless gift for gamers regardless of console preference, while the Polygon article recommends specific Nintendo Switch games, indicating a more targeted gift approach for owners of that console?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Verge article's claim about GameStop gift cards being useless for gamers",
+      "Polygon article recommending specific Nintendo Switch games as gift ideas",
+      "BRIDGE: comparing generic gift cards versus console-specific game recommendations for gamers"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says a GameStop gift card is useful if you don’t know which console the giftee prefers or want them to choose accessories and games, so it is not described as universally useless. The Polygon article does recommend specific Nintendo Switch games for new Switch owners, which is a more targeted approach.",
+      "answer_b": "No. The evidence says a GameStop gift card is useful if you don’t know which console the giftee prefers or want them to buy accessories and games, so it is not described as universally useless. The Polygon article does recommend specific Nintendo Switch games for new Switch owners, which is a more targeted approach.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence says a GameStop gift card is useful if you don’t know which console the giftee prefers or want them to choose accessories and games, so it is not described as universally useless. The Polygon article does recommend specific Nintendo Switch games for new Switch owners, which is a more targeted approach.",
+      "answer_b": "No. The provided evidence only shows that one article mentions an Xbox gift card as a good gift for a gamer who’s hard to shop for, and that another Polygon article is about the best couch co-op games for Nintendo Switch. It does not mention a GameStop gift card being universally useless, nor does it explicitly compare gift approaches by console preference.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1977,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1977,
+      "fitness_start": 0.5927728891372681,
+      "fitness_end": 0.6002193227410316,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 177,
+    "question": "Do the articles from CBSSports.com and both articles from Sporting News agree on the amount of the welcome bonus offered by Caesars Sportsbook to new sign-ups, with all mentioning up to $2000, or do they report different amounts?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "CBSSports.com article Caesars Sportsbook welcome bonus amount for new sign-ups",
+      "Sporting News article Caesars Sportsbook welcome bonus amount for new sign-ups",
+      "compare CBSSports.com and Sporting News Caesars Sportsbook welcome bonus amounts"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "They report different amounts. The evidence shows Caesars Sportsbook’s welcome offer as **up to $1,000** in the CBSSports.com/Sporting News-related articles, not up to $2,000.",
+      "answer_b": "They report different amounts. The evidence shows Caesars Sportsbook’s welcome bonus is **up to $1,000** in the CBSSports.com and Sporting News articles, not up to $2,000.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They report different amounts. The evidence shows Caesars Sportsbook’s welcome offer as **$1,000 First Bet** with promo code **NEWS1000** in one CBSSports.com article, while another source mentions **$1,000** as well; there is **no evidence here of all three mentioning up to $2,000**.",
+      "answer_b": "They report different amounts. The evidence shows Caesars Sportsbook’s welcome offer as **up to $1,000** in the CBSSports.com/Sporting News-related articles, not up to $2,000.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1995,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6346153020858765,
+      "fitness_end": 0.6497145473957062,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 178,
+    "question": "Do both articles from Sporting News agree that Sportsbooks adjust the NBA Rookie of the Year betting lines and other sports betting lines in response to gathered information and legitimate events like injuries or roster changes?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on NBA Rookie of the Year betting line adjustments",
+      "Sporting News article on sportsbooks changing odds after injuries or roster changes",
+      "bridge: sportsbooks adjust betting lines using gathered information and legitimate events"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News articles say sportsbooks adjust NBA Rookie of the Year lines as they gather more information during the season, and they also adjust betting lines for legitimate events like injuries or roster moves.",
+      "answer_b": "Yes. The Sporting News evidence says sportsbooks tighten NBA Rookie of the Year lines as they gather season data, and that odds/lines move based on additional information such as team news, injuries, public betting, and other events.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says sportsbooks tighten NBA Rookie of the Year lines as they gather more information [1], and that sportsbooks adjust odds/lines in response to new information such as injuries, roster changes, and other event developments [6][11][13][16][17].",
+      "answer_b": "Yes. The Sporting News articles say sportsbooks adjust NBA Rookie of the Year lines as they gather more information during the season, and they also adjust betting lines for legitimate events like injuries or roster moves.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1992,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1976,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1987,
+      "fitness_start": 0.6319900736212729,
+      "fitness_end": 0.640554629266262,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 179,
+    "question": "Did the report by Fortune on October 4, 2023, regarding Sam Bankman-Fried's alleged use of Caroline Ellison as a front at Alameda Research, and the subsequent report by TechCrunch involving Sam Bankman-Fried's alleged motives for committing fraud, portray Sam Bankman-Fried's actions inconsistently?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune October 4 2023 report on Caroline Ellison as Alameda front",
+      "TechCrunch report on Sam Bankman-Fried motives for committing fraud",
+      "compare whether both reports portray Sam Bankman-Fried's actions inconsistently"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided evidence does not include the Fortune report or the TechCrunch report, so it’s not possible to determine whether they portrayed Sam Bankman-Fried’s actions inconsistently.",
+      "answer_b": "Insufficient evidence. The provided sources do not include the Fortune or TechCrunch reports themselves, so I can’t determine whether they portrayed his actions inconsistently.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided Fortune and TechCrunch evidence does not include enough detail to compare those specific reports or determine whether they portrayed Bankman-Fried’s actions inconsistently.",
+      "answer_b": "Insufficient evidence. The provided evidence does not include the Fortune report or the TechCrunch report, so it’s not possible to determine whether they portrayed Sam Bankman-Fried’s actions inconsistently.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1998,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1982,
+      "fitness_start": 0.6192630648612976,
+      "fitness_end": 0.628540714085102,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 180,
+    "question": "Which platform is at the center of discussions in articles from Music Business Worldwide, Polygon, and FOX News - Health, concerning the policing of AI-driven voice replication, the debate over \"reaction\" content, and being the most used app overnight by young people?",
+    "question_type": "inference_query",
+    "ground_truth": "YouTube",
+    "sub_aspects": [
+      "Music Business Worldwide article about policing AI-driven voice replication on a platform",
+      "Polygon article debating \"reaction\" content on the same platform",
+      "FOX News Health article naming the most used app overnight by young people"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The platform is **YouTube**.",
+      "answer_b": "The platform is **TikTok**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The platform is **TikTok**.",
+      "answer_b": "The platform is **TikTok**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1978,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1976,
+      "fitness_start": 0.5896705210208892,
+      "fitness_end": 0.5942712292075156,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 181,
+    "question": "Which individual, subject to a criminal trial covered by TechCrunch and associated with allegations of fraud and conspiracy for their actions at a crypto exchange, is also accused by Fortune of using a colleague at Alameda Research to secretly access customer funds and whose purported success was claimed to be based on falsehoods?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article on criminal trial for fraud and conspiracy at crypto exchange",
+      "Fortune report alleging colleague at Alameda Research secretly accessed customer funds",
+      "bridge: identify the crypto executive linked to both trial coverage and Alameda allegations",
+      "Fortune claim that the person's success was based on falsehoods"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1965,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1947,
+      "fitness_start": 0.5831405311822891,
+      "fitness_end": 0.5990646228194236,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 182,
+    "question": "Between the Sporting News report on the Michigan sign-stealing scandal involving Jim Harbaugh published on November 6, 2023, and the Sporting News report on Michigan's game against Penn State with Jim Harbaugh on November 11, 2023, was the reporting on Jim Harbaugh's absence from the team consistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News November 6 2023 Michigan sign-stealing scandal Jim Harbaugh absence report",
+      "Sporting News November 11 2023 Michigan Penn State game Jim Harbaugh presence report",
+      "compare whether both Sporting News articles describe Harbaugh as absent or present"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The November 11 Sporting News report says Harbaugh “will not coach vs. Penn State,” and the November 6 report is about the possible suspension from the NCAA investigation, which is consistent with his eventual absence.",
+      "answer_b": "Yes. The reporting was consistent: both Sporting News reports say Jim Harbaugh was not on the sidelines for Michigan’s game against Penn State. Evidence [2] says Michigan would be “without their coach on the sidelines in Happy Valley,” and evidence [12] says “Jim Harbaugh will not coach vs. Penn State.”",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The November 11 Sporting News report says Harbaugh “will not coach vs. Penn State,” and the November 6 report is about the possible suspension from the NCAA investigation, which is consistent with his eventual absence.",
+      "answer_b": "Yes. The November 6 Sporting News report says Harbaugh was facing a possible suspension from the NCAA cheating investigation, and later updates say he was suspended and would miss the Penn State game. The November 11 Sporting News report also says Michigan would be without Harbaugh on the sidelines against Penn State.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1987,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 20,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6238986819982528,
+      "fitness_end": 0.632291179895401,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 183,
+    "question": "Does the CBSSports.com article claim that Caesars Sportsbook offers a different new customer bonus bet amount than the Sporting News article claims Caesars Sportsbook is expected to offer to new sign-ups in Vermont?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "CBSSports.com article Caesars Sportsbook new customer bonus bet amount",
+      "Sporting News article Caesars Sportsbook expected new sign-up bonus Vermont",
+      "bridge: compare Caesars Sportsbook bonus bet offers across CBSSports and Sporting News"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says Caesars is expected to offer new sign-ups in Vermont “up to a $1,000 Bonus Bet” if their first bet loses, while the CBSSports.com article says Caesars Sportsbook offers “up to $1000 in bonus bets” for new customers.",
+      "answer_b": "Yes. The CBSSports.com evidence says Caesars offers “up to $1,000” in bonus bets/First Bet if the first bet loses, while the Sporting News Vermont article says Caesars is expected to offer “up to a $1,000 Bonus Bet” to new sign-ups in Vermont. The amounts match, so there is no different bonus bet amount claimed.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The CBSSports.com evidence says Caesars offers “up to $1,000” in bonus bets/First Bet if the first bet loses, while the Sporting News Vermont article says Caesars is expected to offer “up to a $1,000 Bonus Bet” to new sign-ups in Vermont. The amounts match, so there is no different bonus bet amount claimed.",
+      "answer_b": "Yes. The Sporting News article says Caesars is expected to offer new sign-ups “up to a $1,000 Bonus Bet” in Vermont, while the CBSSports.com article says Caesars’ new customer offer is “up to $1,000” on a first bet, credited as bonus bets if it loses.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1982,
+      "greedy_chunks": 19,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.6671724617481232,
+      "fitness_end": 0.6737928628921509,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 184,
+    "question": "Between the report by The Verge on Apple's defense of its Google Search deal published on September 26, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there no change in the portrayal of Google's business practices from a perspective of exclusivity to anticompetitive concerns?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Verge September 26 2023 Apple defense of Google Search deal exclusivity framing",
+      "TechCrunch December 15 2023 class action antitrust suit against Google anticompetitive concerns",
+      "how Apple-Google search deal exclusivity connects to Google antitrust allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Verge report describes Apple defending its Google Search deal by saying “There wasn’t a valid alternative,” which frames the deal as a choice based on lack of alternatives. The later TechCrunch report explicitly portrays Google’s practices as “anticompetitive,” saying the scheme causes “profound harm to competition.”",
+      "answer_b": "No. The September 26, 2023 Verge report centers on Apple defending its Google Search deal by saying “There wasn’t a valid alternative,” which frames the issue around exclusivity/choice. The December 15, 2023 TechCrunch report explicitly portrays Google’s practices as “anticompetitive,” citing harms to publishers’ bottom line and alleging violations of antitrust law.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The September 26, 2023 Verge report centers on Apple defending its Google Search deal by saying “There wasn’t a valid alternative,” which frames the issue around exclusivity/choice. The December 15, 2023 TechCrunch report explicitly portrays Google’s practices as “anticompetitive,” citing harms to publishers’ bottom line and alleging violations of antitrust law.",
+      "answer_b": "No. The evidence shows a shift from Apple defending the Google Search deal as having “no valid alternative” to a later TechCrunch report framing Google’s practices as antitrust-related and harmful to publishers’ bottom line.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1998,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6744701385498046,
+      "fitness_end": 0.6822805851697922,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 185,
+    "question": "Does the article from Fortune suggest that the Federal Reserve's interest rate hikes are a response to past conditions, such as booming home prices, while The Sydney Morning Herald article indicates that the Federal Reserve's future interest rate decisions will be based on incoming economic data?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune article on Fed rate hikes responding to booming home prices",
+      "Sydney Morning Herald article on Fed future rate decisions based on incoming data",
+      "bridge: Federal Reserve interest rate policy linking past housing conditions to future economic data"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Fortune evidence says the Fed hiked rates aggressively after years of booming home prices and to fight inflation. The Sydney Morning Herald evidence says the Fed will make upcoming rate decisions based on incoming data about the economy.",
+      "answer_b": "Yes. The Fortune evidence says Fed officials were “ultimately forced to hike interest rates aggressively” after home prices had “boomed for years,” while The Sydney Morning Herald evidence says the Fed “will make upcoming decisions on interest rates based on what incoming data say about the economy.”",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune evidence says Fed officials were “ultimately forced to hike interest rates aggressively” after home prices had “boomed for years,” while The Sydney Morning Herald evidence says the Fed “will make upcoming decisions on interest rates based on what incoming data say about the economy.”",
+      "answer_b": "Yes. The Fortune article says the Fed’s aggressive tightening followed a “cost-of-living crisis” and discusses how past conditions contributed to the current situation. The Sydney Morning Herald article says the Fed’s next moves depend on incoming data, noting that investors will watch Fed minutes for hints and that recent economic data could affect whether the Fed follows through on the last projected hike.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1986,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1964,
+      "fitness_start": 0.5888823479413986,
+      "fitness_end": 0.5926806598901749,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 186,
+    "question": "In which game, covered by Polygon, can you experience a complex task of smashing stuff with a Barbarian build while also anticipating quality-of-life updates in its Season of Blood and is recognized for its combination of tone, action, and role-playing elements?",
+    "question_type": "inference_query",
+    "ground_truth": "Diablo 4",
+    "sub_aspects": [
+      "Polygon article describing smashing stuff with a Barbarian build in Diablo 4",
+      "Diablo 4 Season of Blood quality-of-life updates and patch details",
+      "Diablo 4 recognized for combining tone, action, and role-playing elements"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Diablo 4",
+      "answer_b": "Diablo 4.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Diablo 4",
+      "answer_b": "Diablo 4.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1991,
+      "greedy_chunks": 24,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.6252574741840362,
+      "fitness_end": 0.6291306376457214,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 187,
+    "question": "Does 'The Roar | Sports Writers Blog' suggest that 'The All Blacks' motivation for playing is different from the Springboks' as per the first article, while also indicating that 'The All Blacks' handling was compromised by external factors in the second article, and does it confirm 'The All Blacks' losses to Argentina as stated in the third article?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Roar Sports Writers Blog article comparing All Blacks and Springboks motivation",
+      "The Roar Sports Writers Blog article saying All Blacks handling was affected by external factors",
+      "The Roar Sports Writers Blog article confirming All Blacks losses to Argentina"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says the Springboks “play for their country,” while the All Blacks are “playing for themselves” ([4], [8]). It also says the All Blacks’ “safe handling” and timing “evaded them” against the Springboks’ defense ([15]). However, the evidence does **not** confirm losses to Argentina; it only says the All Blacks had learned to “respect Argentina” and were preparing to play them ([18], [20]).",
+      "answer_b": "Yes. The evidence says the Springboks play for their country while the All Blacks are “playing for themselves” ([2], [3], [9]). It also says the All Blacks’ “safe handling” and timing “evaded them” in the final, with the wet conditions and Springboks’ blitz defence affecting them ([5]). And it confirms the All Blacks suffered defeats to Argentina ([14], [15]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says the Springboks “play for their country,” while the All Blacks are “playing for themselves” ([4], [8]). It also says the All Blacks’ “safe handling” and timing “evaded them” against the Springboks’ defense ([15]). However, the evidence does **not** confirm losses to Argentina; it only says the All Blacks had learned to “respect Argentina” and were preparing to play them ([18], [20]).",
+      "answer_b": "Yes. The first article says the Springboks are playing for South Africa while the All Blacks are playing for themselves. The second says the All Blacks’ handling was compromised by external factors. The third confirms the All Blacks suffered historic defeats to Argentina.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1997,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1981,
+      "fitness_start": 0.5603321462869644,
+      "fitness_end": 0.5789655461907387,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 188,
+    "question": "Does the article from Essentially Sports discussing NFL controversies mention a broader range of issues compared to the Essentially Sports article on Denny Hamlin, which focuses on the controversies and criticism surrounding a single NASCAR driver?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Essentially Sports NFL controversies article topics and issue breadth",
+      "Essentially Sports Denny Hamlin article controversies and criticism focus",
+      "compare article scope across NFL and NASCAR controversies coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The NFL article mentions multiple controversies and broader issues, while the Denny Hamlin article focuses on one driver’s controversies and criticism.",
+      "answer_b": "Insufficient evidence. The provided evidence does not include the Essentially Sports NFL controversies article’s content, so I can’t compare its range of issues to the Denny Hamlin article.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The NFL-related Essentially Sports article mentions broader issues, while the Denny Hamlin article focuses on controversies and criticism surrounding a single NASCAR driver.",
+      "answer_b": "Insufficient evidence. The provided evidence does not include the Essentially Sports NFL controversies article’s content, so I can’t compare its range of issues to the Denny Hamlin article.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1982,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1970,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1962,
+      "fitness_start": 0.5625933602452278,
+      "fitness_end": 0.5795664951205254,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 189,
+    "question": "Between the TechCrunch report on Sam Bankman-Fried published on October 6, 2023, and the TechCrunch report on Sam Bankman-Fried published on October 7, 2023, was there consistency in the portrayal of Sam Bankman-Fried's actions related to the FTX collapse?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch October 6 2023 Sam Bankman-Fried report portrayal of FTX collapse actions",
+      "TechCrunch October 7 2023 Sam Bankman-Fried report portrayal of FTX collapse actions",
+      "compare October 6 and October 7 TechCrunch descriptions of Sam Bankman-Fried's role"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both TechCrunch reports portray Sam Bankman-Fried as responsible for wrongdoing tied to the FTX collapse: the October 6 report says the prosecution accused him of defrauding customers and investors, while the October 7 report says evidence tied him to taking FTX customer funds and fake balance sheets.",
+      "answer_b": "Yes. The evidence shows a consistent portrayal: both reports describe Sam Bankman-Fried as having acted improperly in connection with the FTX collapse, including misappropriating customer funds and causing a multi-billion-dollar deficiency.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch reports portray Bankman-Fried consistently as involved in the FTX collapse, with evidence of wrongdoing and control over actions tied to the missing funds and company decisions.",
+      "answer_b": "Yes. Both TechCrunch reports portray Sam Bankman-Fried as responsible for wrongdoing tied to the FTX collapse: the October 6 report says the prosecution accused him of defrauding customers and investors, while the October 7 report says evidence tied him to taking FTX customer funds and fake balance sheets.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1994,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5952027946710587,
+      "fitness_end": 0.6067631110548973,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 190,
+    "question": "Which country, discussed in articles from both Hacker News and Zee Business, banned Falun Gong following protests in its capital city in 1999 and is also experiencing growing economic headwinds in contrast to other emerging markets?",
+    "question_type": "inference_query",
+    "ground_truth": "China",
+    "sub_aspects": [
+      "Hacker News article discussing a country banning Falun Gong after 1999 capital protests",
+      "Zee Business article on emerging market economic headwinds versus other countries",
+      "bridge: identify the country appearing in both the Falun Gong ban and economic slowdown articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "China.",
+      "answer_b": "China.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "China.",
+      "answer_b": "China.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1989,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1977,
+      "fitness_start": 0.5568649247288704,
+      "fitness_end": 0.5826245717704296,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 191,
+    "question": "Was there inconsistency in the portrayal of Sam Bankman-Fried's actions related to the FTX collapse between the TechCrunch report published on October 6, 2023, and the TechCrunch report on Sam Bankman-Fried published on October 7, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch October 6 2023 report describing Sam Bankman-Fried's FTX collapse actions",
+      "TechCrunch October 7 2023 report specifically about Sam Bankman-Fried's portrayal",
+      "compare wording about Bankman-Fried's responsibility and actions across both TechCrunch reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The October 6 report says Bankman-Fried was “calling the shots” and that “ultimately it was Sam’s decision to make,” while the October 7 report portrays him as claiming he did not know what was happening and did not learn about the $8 billion liability until October 2022.",
+      "answer_b": "Yes. The October 6, 2023 report says Bankman-Fried “acknowledged” a conversation about funds being purloined, while the October 7, 2023 report portrays him as having “definitely did not know” about key wrongdoing and as being distant in a personal relationship.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The October 6 report says FTX “spiraled into bankruptcy” and focuses on testimony about the collapse, while the October 7 report portrays Bankman-Fried as having “blown up the lives” of people close to him and describes the collapse as tied to his actions.",
+      "answer_b": "Yes. The October 6 report says Bankman-Fried was “calling the shots” and that “ultimately it was Sam’s decision to make,” while the October 7 report portrays him as claiming he did not know what was happening and did not learn about the $8 billion liability until October 2022.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1997,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1980,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6004790306091308,
+      "fitness_end": 0.6129670605063438,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 192,
+    "question": "After The Age reported on October 22, 2023, that Google manipulates Search to maximize ad revenue, and The Verge noted changes in the internet's appearance due to Google's efforts to make it easier to navigate, did TechCrunch's December 15, 2023, article on a class action antitrust suit against Google suggest a consistent or inconsistent portrayal of Google's influence on the internet and its stakeholders?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "The Age October 22 2023 Google Search manipulates results to maximize ad revenue",
+      "The Verge article on Google's efforts changing the internet's appearance for easier navigation",
+      "TechCrunch December 15 2023 class action antitrust suit against Google allegations",
+      "bridge: compare whether these articles portray Google as beneficial or harmful to internet stakeholders"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Consistent. TechCrunch’s December 15 article also portrays Google as using its power in ways that harm stakeholders, saying it “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means and that its AI-based search keeps users in Google’s “walled garden.”",
+      "answer_b": "Consistent. The evidence shows Google being portrayed as exerting broad, harmful influence over the internet and stakeholders: The Age says Google manipulates Search to maximize ad revenue, The Verge says Google profoundly changed how the internet looks, and TechCrunch says Google’s practices siphon publishers’ content, readers, and ad revenue and harm competition.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Consistent. The TechCrunch article portrays Google’s influence as harmful to stakeholders, saying its AI-based search advances were aimed at discouraging users from visiting news sites and keeping them in Google’s “walled garden,” which aligns with the earlier reports of Google manipulating Search and changing the internet’s navigation in ways that affect others.",
+      "answer_b": "Consistent. The evidence shows Google being portrayed as exerting broad, harmful influence over the internet and stakeholders: The Age says Google manipulates Search to maximize ad revenue, The Verge says Google profoundly changed how the internet looks, and TechCrunch says Google’s practices siphon publishers’ content, readers, and ad revenue and harm competition.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1959,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.6368711411952972,
+      "fitness_end": 0.6455768376588822,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 193,
+    "question": "Who is the individual that, prior to the downfall of a major crypto exchange, was portrayed as a reliable figure in the cryptocurrency sector, but is now accused by prosecutors of achieving prominence and financial success through deceptive practices, as reported by Fortune, The Verge, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune profile portraying a trusted cryptocurrency figure before exchange collapse",
+      "The Verge and TechCrunch reports accusing that same figure of deceptive practices",
+      "bridge: identify the crypto executive linked by both pre-collapse trust and later fraud accusations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1999,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1979,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1974,
+      "fitness_start": 0.5620708405971526,
+      "fitness_end": 0.5786414310336113,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 194,
+    "question": "Does the article from Fortune suggest that the Federal Reserve's interest rate hikes are unrelated to past conditions, such as booming home prices, while The Sydney Morning Herald article indicates that the Federal Reserve's future interest rate decisions will be based on incoming economic data?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune article says Fed rate hikes are not tied to booming home prices",
+      "Sydney Morning Herald article says Fed future rate decisions depend on incoming economic data",
+      "bridge: compare Fed interest-rate decisions in Fortune and Sydney Morning Herald coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Fortune evidence says booming home prices were part of the conditions that led Fed officials to hike rates aggressively in the past. The Sydney Morning Herald evidence says the Fed will make upcoming interest rate decisions based on incoming economic data.",
+      "answer_b": "Yes. The Fortune evidence links Fed rate hikes to prior booming home prices and inflation, while The Sydney Morning Herald evidence says the Fed will base upcoming rate decisions on incoming economic data.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune article says the Fed’s rate hikes are “not” unrelated to past conditions like booming home prices, while The Sydney Morning Herald article says future Fed rate decisions will depend on incoming economic data.",
+      "answer_b": "Yes. The Fortune evidence links Fed rate hikes to prior booming home prices and inflation, while The Sydney Morning Herald evidence says the Fed will base upcoming rate decisions on incoming economic data.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1988,
+      "greedy_chunks": 20,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1972,
+      "fitness_start": 0.5510707914829254,
+      "fitness_end": 0.5559606820344924,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 195,
+    "question": "Which company, recently highlighted by TechCrunch, is facing scrutiny for its content moderation practices during the Israel-Hamas conflict, alleged violations of children's online privacy, a lack of clarity on user tracking in the EU/EEA, and accusations of bias against Palestinian voices?",
+    "question_type": "inference_query",
+    "ground_truth": "Meta",
+    "sub_aspects": [
+      "TechCrunch recent highlight of company facing moderation scrutiny",
+      "company alleged children's online privacy violations and EU EEA tracking opacity",
+      "bridge: accusations of bias against Palestinian voices during Israel Hamas conflict"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Meta",
+      "answer_b": "Meta",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Meta",
+      "answer_b": "Meta",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1999,
+      "greedy_chunks": 20,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.6078657954931259,
+      "fitness_end": 0.6176900923252105,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 196,
+    "question": "After the report by The Age on October 22, 2023, claiming that Google manipulates Search to maximize ad revenue, and the subsequent report by TechCrunch on October 31, 2023, regarding Google's expenditure to become the default search engine, was the consistency in reporting Google's competitive practices maintained in the TechCrunch article about the class action antitrust suit filed against Google published after December 15, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age October 22 2023 report claiming Google manipulates Search for ad revenue",
+      "TechCrunch October 31 2023 report on Google spending to be default search engine",
+      "TechCrunch class action antitrust suit article after December 15 2023 about Google competitive practices",
+      "whether TechCrunch maintained the same competitive-practices framing across those Google reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch article published after December 15, 2023, continued reporting on Google’s competitive practices by describing the class action antitrust suit against Google and citing Google technologies and schemes that allegedly shift traffic away from publishers and harm competition.",
+      "answer_b": "Yes. The TechCrunch article published after December 15, 2023, continued reporting Google’s competitive practices in antitrust terms, saying the class action suit accused Google of “anticompetitive behavior” and that it “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch article published after December 15, 2023, continued reporting on Google’s competitive practices by describing the class action antitrust suit against Google and citing Google technologies and schemes that allegedly shift traffic away from publishers and harm competition.",
+      "answer_b": "Yes. The TechCrunch article published on December 15, 2023, reported that a news publisher filed a class action antitrust suit against Google, citing AI’s harms to their bottom line, which is consistent with reporting on Google’s competitive practices. However, the evidence does not show whether it specifically repeated the earlier claims about search manipulation or default-search spending.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1996,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1971,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.6150325953960418,
+      "fitness_end": 0.6206633299589157,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 197,
+    "question": "What company, known for its significant presence in the e-reader space through its Kindle lineup as mentioned by The Verge, also offers life-changing selling opportunities according to Cnbc | World Business News Leader, and was the focus of a Cyber Monday sale with deals reported by Mashable?",
+    "question_type": "inference_query",
+    "ground_truth": "Amazon",
+    "sub_aspects": [
+      "The Verge article describing Amazon's Kindle lineup in the e-reader market",
+      "CNBC World Business News Leader article about Amazon offering life-changing selling opportunities",
+      "Mashable Cyber Monday sale deals focused on Amazon products",
+      "bridge: Amazon connects Kindle e-readers, selling opportunities, and Cyber Monday deals"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Amazon",
+      "answer_b": "Amazon",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Amazon",
+      "answer_b": "Amazon",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1978,
+      "greedy_chunks": 21,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.6554730013012886,
+      "fitness_end": 0.6809213802218437,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 198,
+    "question": "Which company, recently in the news for its CEO's response to \"deeply concerning\" reporting and for reducing its workforce by approximately 600 employees due to cost-cutting measures, has also seen its revenue negatively affected by the decrease in transportation fees for goods, according to a report by a world business news leader?",
+    "question_type": "inference_query",
+    "ground_truth": "Flexport",
+    "sub_aspects": [
+      "CEO response to deeply concerning reporting at the company",
+      "company laid off about 600 employees due to cost-cutting measures",
+      "world business news report on revenue hit from lower transportation fees for goods"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Uber.",
+      "answer_b": "Uber.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Uber.",
+      "answer_b": "Uber.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1990,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.5408937364816666,
+      "fitness_end": 0.555530521273613,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 199,
+    "question": "After Sporting News reported on NBA MVP odds with Jokic and Giannis as early favorites on October 4, 2023, did the approach of sportsbooks, as mentioned in a later article from Sporting News on November 1, 2023, regarding the use of new data and analytics by oddsmakers to set betting lines, remain consistent or change?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "Sporting News October 4 2023 NBA MVP odds Jokic Giannis early favorites",
+      "Sporting News November 1 2023 oddsmakers use new data analytics to set betting lines",
+      "bridge: compare whether sportsbooks' odds-setting approach stayed consistent or changed between the two Sporting News articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "It remained consistent. The later Sporting News article says oddsmakers keep gathering new data and analytics and shift lines to make them as accurate as possible, which matches the earlier description of odds changing as more information becomes available.",
+      "answer_b": "It remained consistent. The later Sporting News article says oddsmakers use computer models and algorithms that consider analytics, statistics, injury and roster news, performance, matchup data, and more to set lines, which matches the earlier article’s point that sportsbooks gather new information and apply new data and analytics to make lines more accurate.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "It remained consistent. The later Sporting News article says oddsmakers use computer models and algorithms that consider analytics, statistics, injury and roster news, performance, matchup data, and more to set lines, which matches the earlier article’s point that sportsbooks gather new information and apply new data and analytics to make lines more accurate.",
+      "answer_b": "The evidence is insufficient to determine whether the approach remained consistent or changed. The October 4 article only says Jokic and Giannis were early favorites, and the later Sporting News evidence provided does not include the November 1 article about oddsmakers using new data and analytics.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1979,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.6497434020042419,
+      "fitness_end": 0.6531148359179497,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 200,
+    "question": "Which company, defended in court for being the only viable option for search engine services according to Eddy Cue, also held an annual hardware event showcasing new developments and is accused of harming news publishers' revenue through anticompetitive practices, as reported by The Verge and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Apple",
+    "sub_aspects": [
+      "Eddy Cue court testimony only viable search engine option company",
+      "company annual hardware event showcasing new product developments",
+      "The Verge TechCrunch reports company accused of harming news publishers revenue anticompetitive practices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Apple.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Apple",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1978,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1969,
+      "fitness_start": 0.544544729590416,
+      "fitness_end": 0.5824633374810219,
+      "generations": 50
+    }
+  }
+]

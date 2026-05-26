@@ -1,0 +1,39 @@
+{
+  "computed_at": "2026-05-23T~UTC",
+  "purpose": "Robustness check for Jaccard-quartile slicing (originally post-hoc) — tests 5 alternative specifications of content-distance",
+  "bin_width": 200,
+  "specifications_tested": [
+    "Jaccard quartiles (original, post-hoc)",
+    "Jaccard tertiles",
+    "Jaccard median binary",
+    "Cosine quartiles (semantic distance)",
+    "Cosine tertiles (semantic distance)"
+  ],
+  "csml": {
+    "n_matched_bin": 96,
+    "ans_cosine_range_observed": [0.67, 0.97],
+    "comment": "CSML answers cluster narrowly in embedding space; cosine slicing may have lower discriminating power than lexical Jaccard",
+    "jaccard_quartiles": {"Q1_distinct": 62.5, "Q2": 45.8, "Q3": 66.7, "Q4_similar": 25.0},
+    "jaccard_tertiles":  {"T1_distinct": 59.4, "T2": 56.2, "T3_similar": 34.4},
+    "jaccard_median_binary": {"distinct": 54.2, "similar": 45.8},
+    "cosine_quartiles":  {"Q1_distinct": 45.8, "Q2": 50.0, "Q3": 54.2, "Q4_similar": 50.0},
+    "cosine_tertiles":   {"T1_distinct": 43.8, "T2": 50.0, "T3_similar": 56.2},
+    "verdict": "FRAGILE: Jaccard shows composition signal in distinct bucket (62.5%) but cosine reverses (45.8%). Signal is specification-dependent in CSML."
+  },
+  "matsci": {
+    "n_matched_bin": 107,
+    "ans_cosine_range_observed": [0.53, 1.00],
+    "comment": "MatSci answers have wider variance in embedding space; both Jaccard and cosine slicings discriminate",
+    "jaccard_quartiles": {"Q1_distinct": 65.4, "Q2": 55.6, "Q3": 44.4, "Q4_similar": 59.3},
+    "jaccard_tertiles":  {"T1_distinct": 65.7, "T2": 50.0, "T3_similar": 52.8},
+    "jaccard_median_binary": {"distinct": 60.4, "similar": 51.9},
+    "cosine_quartiles":  {"Q1_distinct": 65.4, "Q2": 51.9, "Q3": 48.1, "Q4_similar": 59.3},
+    "cosine_tertiles":   {"T1_distinct": 65.7, "T2": 44.4, "T3_similar": 58.3},
+    "verdict": "ROBUST: 'most distinct' bucket shows WR 60-66% across 5 specifications. Composition signal survives length-matching AND specification choice."
+  },
+  "interpretation_for_paper": [
+    "MatSci: composition signal is robust across content-distance specifications → claim is defendible.",
+    "CSML: composition signal depends on whether content-distance is measured lexically (Jaccard, shows signal) or semantically (cosine, does not). This is consistent with CSML answers occupying a narrower embedding-space region where cosine is less discriminating.",
+    "Honest paper framing: in MatSci, composition robustly explains GA's matched-bin advantage; in CSML, composition signal is present under lexical content-distance but not under semantic, indicating partial length-mediation."
+  ]
+}

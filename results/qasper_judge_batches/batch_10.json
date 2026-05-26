@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 226,
+    "question": "How big is their created dataset?",
+    "ground_truth": "353 conversations from 40 speakers (11 nurses, 16 patients, and 13 caregivers); we build templates and expression pools using linguistic analysis",
+    "paper_title": "Fast Prototyping a Dialogue Comprehension System for Nurse-Patient Conversations on Symptom Monitoring",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says they created a dataset of **180K+ recipes and 700K+ user reviews** for the task [10]. It also describes the raw data as **270K recipes and 1.4M user-recipe interactions** scraped from Food.com over 18 years [5].  \n\nSo, the created dataset is **180K+ recipes and 700K+ user reviews** [10].",
+      "answer_b": "The paper says they created a dataset of **180K+ recipes and 700K+ user reviews** ([7]). It also describes the raw data as **270K recipes and 1.4M user-recipe interactions** ([4]).  \n\nSo, based on the evidence, their created dataset is **180K+ recipes with 700K+ user reviews** ([7]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper says they created a dataset of **180K+ recipes and 700K+ user reviews** for the task [10]. It also describes the raw data as **270K recipes and 1.4M user-recipe interactions** scraped from Food.com over 18 years [5].  \n\nSo, the created dataset is **180K+ recipes and 700K+ user reviews** [10].",
+      "answer_b": "Their created dataset is **295 thousand conversations** after de-duplication, containing **1.5 million comments** in total, with **about 6 comments per conversation on average** ([25]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 1996,
+      "greedy_chunks": 29,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 27,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5942684695124626,
+      "fitness_end": 0.59811951816082,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 227,
+    "question": "Do they use pretrained embeddings?",
+    "ground_truth": "Yes",
+    "paper_title": "Generating Descriptions from Structured Data Using a Bifocal Attention Mechanism and Gated Orthogonalization",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper evidence shows they use pretrained embeddings in multiple places:\n\n- In the token embedding layer, “pretrained word embeddings are combined with learned character embeddings” and the word embeddings were “pretrained using word2vec” on MIMIC notes ([12]).\n- The model evaluation also discusses “the choice of pretrained w2v embeddings” ([1]).\n\nSo, based on the evidence, they do use pretrained embeddings ([12], [1]).",
+      "answer_b": "Yes. The paper evidence indicates they use pretrained embeddings in multiple places:\n\n- In the token embedding layer, they use **pretrained word embeddings** combined with learned character embeddings ([10]).\n- They state that the word embeddings were **pretrained using word2vec** on MIMIC notes ([10]).\n- They also report evaluating the impact of **pretrained character embeddings** and finding they outperform random embeddings ([7]).\n\nSo, based on the evidence, **yes, they use pretrained embeddings** ([10], [7]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper states that the token embedding layer uses **pretrained word embeddings** combined with learned character embeddings to form a hybrid token embedding [22]. It also says these word embeddings were pretrained using **word2vec** on MIMIC notes [22].",
+      "answer_b": "Yes. The paper evidence indicates they use pretrained embeddings in multiple places:\n\n- In the token embedding layer, they use **pretrained word embeddings** combined with learned character embeddings ([10]).\n- They state that the word embeddings were **pretrained using word2vec** on MIMIC notes ([10]).\n- They also report evaluating the impact of **pretrained character embeddings** and finding they outperform random embeddings ([7]).\n\nSo, based on the evidence, **yes, they use pretrained embeddings** ([10], [7]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1999,
+      "greedy_chunks": 25,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.54904625415802,
+      "fitness_end": 0.5532737687230109,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 228,
+    "question": "Do the authors also try the model on other datasets?",
+    "ground_truth": "No",
+    "paper_title": "Character-Level Question Answering with Attention",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows the authors evaluated their models on multiple datasets, not just one. For example, one paper states, “We evaluated our models on 3 different datasets” ([2]), and another says, “We evaluate our models on five different datasets” ([4]). In the keyphrase generation paper, they also used several datasets: “KP20k, Inspec, Krapivin, NUS, and SemEval” ([3]).  \n\nSo, based on the provided evidence, the authors did try the model on other datasets.",
+      "answer_b": "Yes. The authors report evaluating their models on multiple datasets: “We evaluated our models on 3 different datasets” ([2]). However, the evidence does not specify which datasets those were, so beyond that, the exact other datasets are not given in the provided evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The authors report evaluating their models on multiple datasets: “We evaluated our models on 3 different datasets” ([2]). However, the evidence does not specify which datasets those were, so beyond that, the exact other datasets are not given in the provided evidence.",
+      "answer_b": "Yes. The authors evaluated their models on multiple datasets. In **[20]**, they state: “We evaluated our models on **3 different datasets**,” which directly shows they tried the model on other datasets. Also, in **[7]**, they describe using several scientific publication datasets—“KP20k, Inspec, Krapivin, NUS, and SemEval”—and note that the smaller ones were used “to test transferability of our model.”",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1991,
+      "greedy_chunks": 25,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5765713855624199,
+      "fitness_end": 0.5787467017769814,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 229,
+    "question": "What subtasks did they participate in?",
+    "ground_truth": "Answer with content missing: (Subscript 1: \"We did not participate in subtask 5 (E-c)\") Authors participated in EI-Reg, EI-Oc, V-Reg and V-Oc subtasks.",
+    "paper_title": "UG18 at SemEval-2018 Task 1: Generating Additional Training Data for Predicting Emotion Intensity in Spanish",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence says the shared task featured **two subtasks** ([1]), but it does **not specify what those two subtasks were**. So the exact subtasks they participated in cannot be determined from the provided evidence.",
+      "answer_b": "The evidence says the shared task featured **two subtasks** ([1]), but it does **not specify what those two subtasks were**. So the answer is:\n\n**Insufficient evidence to identify the subtasks they participated in.**",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence says the shared task featured **two subtasks** ([1]), but it does **not specify what those two subtasks were**. So the exact subtasks they participated in cannot be determined from the provided evidence.",
+      "answer_b": "They participated in **two subtasks** of the shared task, as stated in the paper: “The shared task features two subtasks” [1]. However, the provided evidence does **not specify what those two subtasks were** [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 28,
+      "ga_tokens": 1998,
+      "greedy_chunks": 27,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 36,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5110900662839413,
+      "fitness_end": 0.5172612100839615,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 230,
+    "question": "How do they encourage understanding of literature as part of their objective function?",
+    "ground_truth": "They group the existing works in terms of the objective function they optimize - within-tweet relationships, inter-tweet relationships, autoencoder, and weak supervision.",
+    "paper_title": "Improving Distributed Representations of Tweets - Present and Future",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to answer this question. The provided chunks do not mention any objective function related to literature or how understanding of literature is encouraged as part of it. The closest relevant evidence is that one study used quantitative methods to tell a story about Darwin’s intellectual development and connect it to Victorian scientific culture ([1]), but it does not describe an objective function or an encouragement of understanding literature.",
+      "answer_b": "The evidence is insufficient to answer this question. The provided chunks discuss computational text analysis, research questions, and document-level context, but none state how “they encourage understanding of literature as part of their objective function.”",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not support that they “encourage understanding of literature” as part of an objective function. The only relevant objective-function description says it “maximizes the total importance score of the selected candidate phrases” and “minimizes the sum of all slack variables so that the minimum number of constraints are broken” [2]. This is about summarization optimization, not literature understanding.",
+      "answer_b": "The evidence is insufficient to answer this question. The provided chunks do not mention any objective function related to literature or how understanding of literature is encouraged as part of it. The closest relevant evidence is that one study used quantitative methods to tell a story about Darwin’s intellectual development and connect it to Victorian scientific culture ([1]), but it does not describe an objective function or an encouragement of understanding literature.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 13,
+      "ga_tokens": 2000,
+      "greedy_chunks": 12,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 17,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5353293910622596,
+      "fitness_end": 0.5488574162125588,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 231,
+    "question": "What is the state of the art described in the paper?",
+    "ground_truth": "ELIZA;  PARRY; A.L.I.C.E.; Cleverbot",
+    "paper_title": "A Hybrid Architecture for Multi-Party Conversational Systems",
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence to determine what “the state of the art” is in the paper. The only relevant chunk says the authors will “present the state of the art” in a later section, but it does not describe it here ([46]).",
+      "answer_b": "The evidence is insufficient to identify what specific “state of the art” is described in the paper. The only relevant chunk says the authors will “present the state of the art” in a next section, but does not describe it itself [33].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence is insufficient to identify the paper’s state of the art. The closest relevant evidence only says that the paper will describe “the state of the art” in a later section, but does not actually state what it is ([25]).",
+      "answer_b": "The evidence is insufficient to identify what specific “state of the art” is described in the paper. The only relevant chunk says the authors will “present the state of the art” in a next section, but does not describe it itself [33].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 5
+    },
+    "meta": {
+      "ga_chunks": 35,
+      "ga_tokens": 2000,
+      "greedy_chunks": 52,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 36,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5157517075538636,
+      "fitness_end": 0.5307155266404152,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 232,
+    "question": "What model did they use for their system?",
+    "ground_truth": "AllWords model by counting the frequencies of all the remaining words and training a multinomial Naive Bayes classifier",
+    "paper_title": "Predicting the Industry of Users on Social Media",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is **insufficient to identify a single specific model** for “their system.”\n\nWhat the paper evidence does say is that they used **multiple model variants** and modified a baseline to support experimentation with multiple models:\n\n- “We use the following variants of each model” [1]\n- “We use the methodology by Khandelwal and Sawant … and modify it to support experimentation with multiple models” [41]\n- “We work with the base variants of the models, while most results are reported with the large variants of the models” [3]\n\nSo, based only on the provided evidence, I can say they used **base/large variants of transformer-based models**, but **the exact model name is not given in the evidence**.",
+      "answer_b": "The evidence is insufficient to identify a specific model for “their system.” The closest relevant chunks only say they used “the following variants of each model” ([1]) or describe generic system components/baselines without naming a single model for the referenced system ([4], [7], [39], [40]). No chunk explicitly states what model “they used” in a way that can be tied unambiguously to the question.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single model used for “their system.” The provided chunks mention several different systems and model types, but none clearly states which specific paper/system the question refers to. For example, one paper says it used “variants of each model” without naming them in the excerpt [1], another mentions a system finetuned on SQuAD 2.0 [7], and another discusses BERT-based experiments [5][8]. None of these alone specifies the exact model for “their system.”",
+      "answer_b": "The evidence is insufficient to identify a specific model for “their system.” The closest relevant chunks only say they used “the following variants of each model” ([1]) or describe generic system components/baselines without naming a single model for the referenced system ([4], [7], [39], [40]). No chunk explicitly states what model “they used” in a way that can be tied unambiguously to the question.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 44,
+      "ga_tokens": 1996,
+      "greedy_chunks": 52,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 39,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5148116096854211,
+      "fitness_end": 0.5239621803164483,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 233,
+    "question": "How were crowd workers instructed to identify important elements in large document collections?",
+    "ground_truth": "provide only a description of the document cluster's topic along with the propositions",
+    "paper_title": "Bringing Structure into Summaries: Crowdsourcing a Benchmark Corpus of Concept Maps",
+    "ga_vs_greedy": {
+      "answer_a": "Crowd workers were instructed through a **low-context importance annotation** task to identify **summary-worthy parts of documents**. The paper says this task was designed to be **simple, intuitive, and small**, and importantly workers **did not need to read all documents in a cluster** to do it ([1], [14]).  \n\nEvidence is sufficient to say they identified important elements by marking summary-worthy propositions/parts in a low-context setup, but the exact worker instructions beyond that are not fully detailed in the provided evidence ([1], [14]).",
+      "answer_b": "Crowd workers were **not instructed to read all documents in the collection**. Instead, the task was redesigned as **low-context importance annotation**, where workers were given **single propositions** plus **only a description of the document cluster’s topic** and asked to score each proposition’s importance so that the most important ones could be identified for summarization ([2], [5], [6]). This made the task “small, simple and can be done quickly” ([2]) and avoided requiring workers to read all documents in a cluster ([1], [5], [6]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Crowd workers were instructed using a **low-context importance annotation** task to identify summary-worthy parts of documents. This task was designed to be **simple, intuitive, and small**, and importantly it **did not require workers to read all documents in a cluster**, making it more efficient and scalable for large document collections ([1]).",
+      "answer_b": "Crowd workers were instructed through a **low-context importance annotation** task to identify **summary-worthy parts of documents**. The paper says this task was designed to be **simple, intuitive, and small**, and importantly workers **did not need to read all documents in a cluster** to do it ([1], [14]).  \n\nEvidence is sufficient to say they identified important elements by marking summary-worthy propositions/parts in a low-context setup, but the exact worker instructions beyond that are not fully detailed in the provided evidence ([1], [14]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 2000,
+      "greedy_chunks": 14,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6127268180251122,
+      "fitness_end": 0.6194407805800437,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 234,
+    "question": "Which models did they experiment with?",
+    "ground_truth": "Stacked LSTMs; Cell-aware Stacked LSTMs; Sentence Encoders; Top-layer Classifiers",
+    "paper_title": "Cell-aware Stacked LSTMs for Modeling Sentences",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence only says that they “experiment and compare with the following models” or similar, but it does **not list the actual model names** in the provided chunks. So the specific models they experimented with cannot be determined from the evidence given ([1], [3], [6], [9], [15], [21], [38], [45], [48], [56], [57]).",
+      "answer_b": "The evidence is insufficient to identify the specific models they experimented with. The relevant chunk only says, “We experiment and compare with the following models,” but does not list the models themselves ([1]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify the specific models they experimented with. The relevant chunk only says, “We experiment and compare with the following models,” but does not list the models themselves ([1]).",
+      "answer_b": "They experimented with “the following models,” but the provided evidence does **not list which specific models** those were in chunk [1]. So the exact models cannot be determined from the evidence alone ([1]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 8
+    },
+    "meta": {
+      "ga_chunks": 51,
+      "ga_tokens": 1997,
+      "greedy_chunks": 57,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 49,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5400035396218299,
+      "fitness_end": 0.5466135546565056,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 235,
+    "question": "How does their simple voting scheme work?",
+    "ground_truth": "we apply several CNN and RNN models presented in Tables TABREF12 and TABREF14 and predict the class with the most votes; In case of a tie, we pick one of the most frequent classes randomly",
+    "paper_title": "Combining Recurrent and Convolutional Neural Networks for Relation Classification",
+    "ga_vs_greedy": {
+      "answer_a": "Their simple voting scheme is majority vote: they collected data from 5 participants for each question and assigned the final category based on the majority, requiring at least 3 out of 5 votes. Questions without a clear majority or with ties were excluded [6].",
+      "answer_b": "Their simple voting scheme is that candidates answer each Smartvote question in one of four categorical options: **“yes,” “rather yes,” “rather no,” or “no”** [2]. They can also add a **free-text comment of up to 500 characters** to justify, explain, or differentiate their answer [1][2].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Their simple voting scheme works by generating multiple instances of the same test sample, obtaining outputs for each instance, and then combining those outputs by voting. Specifically, for each test sample, it is combined with all reference samples to form multiple instances; the outputs from the model on these instances are then aggregated, and the class label with the maximum votes is chosen as the final prediction [8].",
+      "answer_b": "Their simple voting scheme is majority vote: they collected data from 5 participants for each question and assigned the final category based on the majority, requiring at least 3 out of 5 votes. Questions without a clear majority or with ties were excluded [6].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1996,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.49434533417224885,
+      "fitness_end": 0.4986891850829125,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 236,
+    "question": "What modern MRC gold standards are analyzed?",
+    "ground_truth": "fit our problem definition and were published in the years 2016 to 2019, have at least $(2019 - publication\\ year) \\times 20$ citations",
+    "paper_title": "A Framework for Evaluation of Machine Reading Comprehension Gold Standards",
+    "ga_vs_greedy": {
+      "answer_a": "The paper analyzes contemporary machine reading comprehension gold standards selected to represent all four commonly used problem definitions, with datasets published from 2016 to 2019 and not considered “solved” at the time ([6]). However, the specific dataset names are not listed in the provided evidence, so the exact modern MRC gold standards analyzed cannot be determined from these chunks alone ([6], [8]).",
+      "answer_b": "The paper analyzes contemporary machine reading comprehension (MRC) gold standards selected as benchmarks published from 2016 to 2019, excluding “solved” datasets like SQuAD, and choosing datasets that fit their problem definitions and citation criteria [7]. The evidence does not list all dataset names in the provided chunks, so the specific modern gold standards analyzed cannot be fully enumerated from the evidence alone [7].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper analyzes contemporary machine reading comprehension (MRC) gold standards selected as benchmarks published from 2016 to 2019, excluding “solved” datasets like SQuAD, and choosing datasets that fit their problem definitions and citation criteria [7]. The evidence does not list all dataset names in the provided chunks, so the specific modern gold standards analyzed cannot be fully enumerated from the evidence alone [7].",
+      "answer_b": "The paper analyzes contemporary machine reading comprehension (MRC) gold standards selected as candidate datasets published from 2016 to 2019, excluding “solved” datasets like SQuAD, and bucketed by answer selection style before sampling from each bucket and adding two more from the candidate pool [14]. However, the provided evidence does **not name the specific gold standards** in the text shown here, so the exact modern MRC gold standards analyzed cannot be determined from the evidence provided [14], [19].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1996,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.6003330931067467,
+      "fitness_end": 0.6071287021040916,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 237,
+    "question": "Which shallow approaches did they experiment with?",
+    "ground_truth": "SVM",
+    "paper_title": "Shallow reading with Deep Learning: Predicting popularity of online content using only its title",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify which specific shallow approaches they experimented with. The only relevant chunk says they used a “shallow syntactic feature embedding” in experiments, but it does not name the shallow approaches themselves [34].",
+      "answer_b": "The evidence is insufficient to identify which shallow approaches they experimented with. The provided chunks only say that the paper “compared with the following systems” or “compare our models with three prior methods,” but they do not name the shallow approaches themselves ([2], [3], [14], [17], [20], [33]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify which shallow approaches they experimented with. The provided chunks mention that they “explore three method settings for comparison” but do not name the shallow approaches themselves ([37]).",
+      "answer_b": "The evidence is insufficient to identify which shallow approaches they experimented with. The provided chunks only say that the paper “compared with the following systems” or “compare our models with three prior methods,” but they do not name the shallow approaches themselves ([2], [3], [14], [17], [20], [33]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 33,
+      "ga_tokens": 1993,
+      "greedy_chunks": 41,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 37,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.4755058139562607,
+      "fitness_end": 0.48288603723049167,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 238,
+    "question": "Is jiant compatible with models in any programming language?",
+    "ground_truth": "Yes",
+    "paper_title": "jiant: A Software Toolkit for Research on General-Purpose Text Understanding Models",
+    "ga_vs_greedy": {
+      "answer_a": "No evidence is provided that jiant is compatible with models in **any programming language**. The paper only states that jiant’s core dependencies are **PyTorch, AllenNLP, and HuggingFace Transformers** and that it requires **Python 3.5 or later** ([3]). It also says all model implementations are based on the **AllenNLP library** ([13]) and that jiant supports specific model families such as BERT, RoBERTa, XLNet, etc. ([8]). This is insufficient to conclude compatibility with models in any programming language.",
+      "answer_b": "No evidence is provided that jiant is compatible with models in any programming language. The paper only states that jiant’s core dependencies are Python-based and that jiant v1.3.0 requires Python 3.5 or later ([2]). It also says jiant supports specific model families and libraries such as PyTorch, AllenNLP, and HuggingFace Transformers ([2], [10]), but it does not claim compatibility with models written in any programming language.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No evidence is provided that jiant is compatible with models in any programming language. The paper only states that jiant’s core dependencies are Python-based and that jiant v1.3.0 requires Python 3.5 or later ([2]). It also says jiant supports specific model families and libraries such as PyTorch, AllenNLP, and HuggingFace Transformers ([2], [10]), but it does not claim compatibility with models written in any programming language.",
+      "answer_b": "No. The evidence only says jiant’s core dependencies are Python-based libraries and that jiant v1.3.0 requires Python 3.5 or later, with installation via pip or GitHub ([2]). It also lists supported model families and libraries such as HuggingFace Transformers, PyTorch, AllenNLP, BERT, RoBERTa, XLNet, etc. ([10]), but there is no evidence that jiant is compatible with models in *any* programming language.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 30,
+      "ga_tokens": 1994,
+      "greedy_chunks": 38,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 30,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.585726098716259,
+      "fitness_end": 0.5933146312832832,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 239,
+    "question": "Which existing benchmarks did they compare to?",
+    "ground_truth": "Affective Text; Fairy Tales; ISEAR",
+    "paper_title": "Distant supervision for emotion detection using Facebook reactions",
+    "ga_vs_greedy": {
+      "answer_a": "They compared against the **LiveQA Track judgment scores** for relevant comparison, as stated in the evaluation method: “For a relevant comparison, we used the same judgment scores as the LiveQA Track” [28].  \n\nThe provided evidence does **not** specify any other existing benchmarks they compared to, so the answer is insufficient beyond that [28].",
+      "answer_b": "They compared to **CommonsenseQA** and **SocialIQA** as existing benchmarks for their benchmark experiments ([16]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They compared against the **LiveQA Track judgment scores** for relevant comparison, as stated in the evaluation method: “For a relevant comparison, we used the same judgment scores as the LiveQA Track” [28].  \n\nThe provided evidence does **not** specify any other existing benchmarks they compared to, so the answer is insufficient beyond that [28].",
+      "answer_b": "They compared against existing benchmarks from the literature, specifically:\n\n- **Wikipedia benchmark** using structural features and readability scores with a random forest classifier, and  \n- **arXiv benchmark** using hand-crafted features such as number of references and TF-IDF weighted bag-of-words in the abstract, with a classifier based on logistic regression, multi-layer perception, and AdaBoost.  \n\nThis is stated in evidence **[7]**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 28,
+      "ga_tokens": 1997,
+      "greedy_chunks": 26,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5870390802621841,
+      "fitness_end": 0.5939178183674813,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 240,
+    "question": "Which toolkits do they use?",
+    "ground_truth": "BIBREF17; BIBREF18; TensiStrength BIBREF13; TwitterNLP BIBREF6; BIBREF19; CogComp-NLP BIBREF20; Stanford NLP NER BIBREF21",
+    "paper_title": "Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does **not specify which toolkits “they” use** in the paper excerpt provided. The only toolkit names explicitly mentioned are:\n\n- **vnTokenizer** and **JVnSegmenter** for Vietnamese word segmentation in [1].\n- **CRF++** and **CRFsuite** as CRF libraries in [20].\n- **scikit-learn** in [21].\n\nHowever, the question “Which toolkits do they use?” is ambiguous, and the evidence does not identify a specific “they” or clearly state a toolkit list for the relevant subject. So **the evidence is insufficient to answer definitively**.",
+      "answer_b": "The evidence is **insufficient to identify a single specific toolkit** from the question as written, because multiple papers mention different toolkits.\n\nWhat the evidence does show is that they use or discuss several toolkits/frameworks, including:\n\n- **AllenNLP** and **Transformers** in jiant ([23], [14], [17])\n- **PyTorch**, **Scikit-learn**, and **TensorFlow** in Macaw ([3])\n- **GluonCV/GluonNLP** built on modular APIs and deep learning frameworks such as **MXNet**, **PyTorch**, and **TensorFlow** ([20], [11])\n- **scikit-learn 0.18** in the Twitter depressive symptoms study ([12])\n- **DialogFlow** and **Rasa NLU with spacy-sklearn** in the intent classification dataset paper ([13])\n- **OpenNMT** and **AllenNLP** in NeuronBlocks related work ([16])\n\nIf you meant a particular paper, please specify which one; otherwise the evidence does not support one unique answer.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not specify which toolkits “they” use** in the paper excerpt provided. The only toolkit names explicitly mentioned are:\n\n- **vnTokenizer** and **JVnSegmenter** for Vietnamese word segmentation in [1].\n- **CRF++** and **CRFsuite** as CRF libraries in [20].\n- **scikit-learn** in [21].\n\nHowever, the question “Which toolkits do they use?” is ambiguous, and the evidence does not identify a specific “they” or clearly state a toolkit list for the relevant subject. So **the evidence is insufficient to answer definitively**.",
+      "answer_b": "The paper says they use **scikit-learn 0.18** for the experiments ([2]). It also notes that **Macaw** is implemented in Python and can integrate models from **PyTorch, Scikit-learn, or TensorFlow** ([3]), but that does not say these were all used in the study.  \n\nSo, based on the provided evidence, the only toolkit explicitly used is **scikit-learn 0.18** ([2]). Evidence is insufficient to identify any others.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 2000,
+      "greedy_chunks": 25,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 31,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5112206280231476,
+      "fitness_end": 0.5199881434440613,
+      "generations": 24
+    }
+  },
+  {
+    "q_idx": 241,
+    "question": "What were the baselines?",
+    "ground_truth": "(i) models that use plain stacked LSTMs; (ii) models with different INLINEFORM0; (iii) models without INLINEFORM1; (iv) models that integrate lower contexts via peephole connections",
+    "paper_title": "Cell-aware Stacked LSTMs for Modeling Sentences",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does **not specify the actual baseline models** for the question as asked. Several chunks only say that the authors “use the following baselines” or “compare with the following baselines,” but the baseline names/details are not included in the provided evidence for those papers ([1], [2], [3], [5], [6], [8], [9], [10], [11], [13], [15], [17], [19], [20]).  \n\nA few chunks do give specific baselines, for example:\n- **X-Stance majority-class baselines**: global majority class and target-wise majority class ([26]).\n- **Propaganda detection baselines**: a random span/technique baseline for FLC and a logistic regression with sentence length as the only feature for SLC ([32], [33]).\n- **Automated News Suggestions**: one baseline uses salience-based features only ([21]); another baseline always picks the most frequent section ([22]).\n- **MCScript**: a sliding-window cosine-distance baseline over averaged word embeddings ([12]).\n\nBut for the question “What were the baselines?” overall, **the evidence is insufficient to identify a single complete set of baselines**.",
+      "answer_b": "The paper does not provide enough information to identify the baselines from the question alone. The evidence only says that the authors “compare with the following baselines” or similar, but it does not list them in the provided chunks for the relevant paper context ([5], [15], [18], [21], etc.). Therefore, the specific baselines cannot be determined from the supplied evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper does not provide enough evidence to identify a single set of baselines for the question as asked. The evidence only shows that one paper section labeled “Baselines” exists and mentions “baseline lexical features” in another context, but it does not specify the full baselines in a way that can answer “What were the baselines?” conclusively [31].",
+      "answer_b": "The paper does not provide enough information to identify the baselines from the question alone. The evidence only says that the authors “compare with the following baselines” or similar, but it does not list them in the provided chunks for the relevant paper context ([5], [15], [18], [21], etc.). Therefore, the specific baselines cannot be determined from the supplied evidence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 35,
+      "ga_tokens": 1997,
+      "greedy_chunks": 39,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 31,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5904123514890671,
+      "fitness_end": 0.599613830447197,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 242,
+    "question": "Does the algorithm improve on the state-of-the-art methods?",
+    "ground_truth": "From all reported results proposed method (NB+Lex) shows best accuracy on all 3 datasets - some models are not evaluated and not available in literature.",
+    "paper_title": "Short Text Language Identification for Under Resourced Languages",
+    "ga_vs_greedy": {
+      "answer_a": "Yes, the evidence indicates improvement over state-of-the-art methods, but only in some papers and contexts.\n\n- In **Named Entity Recognition for Nepali Language**, the authors state they achieve “**relative improvement of upto 10%**” over state-of-the-art models ([17]).\n- In **Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks**, they report that “**the proposed models consistently achieve the better performance**” compared against previous methods across all domains and test cases ([19]).\n- In **Short Text Language Identification for Under Resourced Languages**, the results suggest the proposed algorithm’s accuracy depends on lexicon support, and “**without a good lexicon a non-stacked naive Bayesian classifier might even perform better**,” so improvement over state of the art is not guaranteed ([26]).\n\nFor the specific algorithm in the question, the evidence is **insufficient to determine definitively** whether it improves on state-of-the-art methods, because the provided chunks do not identify one single algorithm and do not give a direct comparative result for it.",
+      "answer_b": "Yes, the evidence indicates improvement over state-of-the-art methods. In the paper on Nepali named entity recognition, the authors state that they “perform empirical evaluation of our model with state-of-the-art models with relative improvement of upto 10%” [16]. This directly supports that the proposed algorithm improves on state-of-the-art methods [16].\n\nIf you want, I can also note that some other evidence only says the method is compared against baselines, but does not itself claim improvement [2], [10], [11].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes, the evidence indicates improvement over state-of-the-art methods. In the paper on Nepali named entity recognition, the authors state that they “perform empirical evaluation of our model with state-of-the-art models with relative improvement of upto 10%” [16]. This directly supports that the proposed algorithm improves on state-of-the-art methods [16].\n\nIf you want, I can also note that some other evidence only says the method is compared against baselines, but does not itself claim improvement [2], [10], [11].",
+      "answer_b": "Yes, but the evidence is limited and depends on the paper.\n\n- In **[8]**, the authors explicitly state that their method “**provides improved or equal results to other graph partitioning methods**” across all scales, with only one narrow exception where Infomap is slightly better at very fine resolution. This supports improvement over state-of-the-art methods in that specific task.\n- In **[17]**, the paper says they achieve “**relative improvement of upto 10%**” compared with state-of-the-art models, which also indicates improvement.\n- In **[21]**, the method “**performs much better**” than alternatives in most size classes, reaching “**up to 13% improvement**” on smaller networks.\n\nHowever, **the evidence is insufficient to conclude this universally for the algorithm in question**, because the provided chunks refer to different papers and tasks, and no single chunk clearly identifies one specific algorithm and its full comparison against all state-of-the-art methods.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1990,
+      "greedy_chunks": 31,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 26,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5693863138556481,
+      "fitness_end": 0.574378177523613,
+      "generations": 27
+    }
+  },
+  {
+    "q_idx": 243,
+    "question": "What is the degree of dimension reduction of the efficient aggregation method?",
+    "ground_truth": "The number of dimensions can be reduced by up to 212 times.",
+    "paper_title": "Learning Concept Embeddings for Efficient Bag-of-Concepts Densification",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence says the method “produces fully densified BOC vectors in linear time” by “performing a weighted average of the embedding vectors of all concepts in the given BOC” and that it can densify “using only the top few dimensions” with “near-best results using these few dimensions compared to densifying with all the dimensions in the original sparse vector” ([1], [3]). However, the evidence does **not** specify an exact numerical “degree of dimension reduction.” So the degree of dimension reduction cannot be determined from the provided evidence alone.",
+      "answer_b": "The paper says the efficient aggregation method produces fully densified BOC vectors in linear time and that “near-peak performance is achievable with the top 50 or less dimensions” and “using much less dimensions (few in most cases)” compared to the original sparse vector ([3], [4], [9]). However, it does **not** give a single explicit “degree of dimension reduction” as a numeric ratio or percentage. So the exact degree of dimension reduction is **insufficiently specified** in the provided evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence says the method “produces fully densified BOC vectors in linear time” by “performing a weighted average of the embedding vectors of all concepts in the given BOC” and that it can densify “using only the top few dimensions” with “near-best results using these few dimensions compared to densifying with all the dimensions in the original sparse vector” ([1], [3]). However, the evidence does **not** specify an exact numerical “degree of dimension reduction.” So the degree of dimension reduction cannot be determined from the provided evidence alone.",
+      "answer_b": "The evidence says the method “obtains fully densified BOC vectors in linear time” and that it “scales linearly with the number of non-zero dimensions in the BOC vector” [1]. However, it does **not** state a specific **degree of dimension reduction**. So the degree of dimension reduction is **not provided in the evidence** [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1997,
+      "greedy_chunks": 25,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 26,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5377569705247879,
+      "fitness_end": 0.5438906706869602,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 244,
+    "question": "What state-of-the-art results are achieved?",
+    "ground_truth": "F1 score of 92.19 on homographic pun detection, 80.19 on homographic pun location, 89.76 on heterographic pun detection.",
+    "paper_title": "Joint Detection and Location of English Puns",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a specific state-of-the-art result achieved. The provided chunks only say that the authors compare against state-of-the-art or claim improvements, but they do not give a concrete achieved SOTA score or metric value.\n\nRelevant evidence:\n- Chunk [2]: “relative improvement of upto 10%”\n- Chunk [38]: “improves their performance and advances the state of the art”\n- Chunk [40]: “significantly improves the state of the art by an average of 24.3% AUC”\n- Chunk [20]: “our scores for the SNLI task are very close to state-of-the-art”\n\nHowever, none of these specify a single definitive “state-of-the-art result achieved” for the question as asked.",
+      "answer_b": "The evidence is insufficient to determine what specific state-of-the-art results are achieved. The only relevant evidence says the authors compare their model against “the current state-of-the-art” and evaluate early warning signs, but it does not report any actual results or numbers ([1]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine what specific state-of-the-art results are achieved. The only relevant evidence says the authors compare their model against “the current state-of-the-art” and evaluate early warning signs, but it does not report any actual results or numbers ([1]).",
+      "answer_b": "The evidence does not provide a single, specific state-of-the-art result value. It only states that some methods/results are “very close to state-of-the-art” or “improves their performance and advances the state of the art,” without giving exact numbers or a concrete benchmark score.\n\nRelevant evidence:\n- [15] says “our scores for the SNLI task are very close to state-of-the-art.”\n- [25] says incorporating Dolores “improves their performance and advances the state of the art on each of these tasks.”\n- [44] says the approach “significantly improves the state of the art by an average of 24.3% AUC.”\n\nSo, the only explicit quantified state-of-the-art improvement in the evidence is **an average of 24.3% AUC** ([44]). For the other cases, the evidence is insufficient to state exact achieved results.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 43,
+      "ga_tokens": 1995,
+      "greedy_chunks": 48,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 45,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5776762306690215,
+      "fitness_end": 0.5809572160243988,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 245,
+    "question": "Does their NER model learn NER from both text and images?",
+    "ground_truth": "Yes",
+    "paper_title": "Multimodal Named Entity Recognition for Short Social Media Posts",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper states that the proposed multimodal NER model takes **both image and text** as input for named entity recognition: it is “an LSTM-CNN hybrid multimodal NER network that takes as input both image and text” [15]. It also says the model uses “word embeddings, character embeddings, and visual features” and that a Bi-LSTM-CRF processes tokens that each comprise “a word token, a character sequence, and an image” [13]. This directly supports that the NER model learns from both text and images.",
+      "answer_b": "Yes. The paper states that their multimodal NER model takes both text and image as input: it “takes as input both image and text for recognition of a named entity” [7], and the proposed model uses “word embeddings, character embeddings, and visual features” [1]. It also says visual information is combined with textual information to outperform text-based baselines [8].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper states that the proposed multimodal NER model takes **both image and text** as input for named entity recognition: it is “an LSTM-CNN hybrid multimodal NER network that takes as input both image and text” [15]. It also says the model uses “word embeddings, character embeddings, and visual features” and that a Bi-LSTM-CRF processes tokens that each comprise “a word token, a character sequence, and an image” [13]. This directly supports that the NER model learns from both text and images.",
+      "answer_b": "Yes. The paper states that the proposed multimodal NER model obtains **word embeddings, character embeddings, and visual features** and that each token includes **“a word token, a character sequence, and an image”** in their respective representations [1]. It also says that **representations from each modality are combined via the modality attention module** to produce an entity label for each token [1]. Additionally, the modality attention section explains that the model uses a mechanism to adaptively handle textual and visual information, rather than naively merging them [24].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1999,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 29,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5838805809617043,
+      "fitness_end": 0.5908911108970641,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 246,
+    "question": "Which race and gender are given higher sentiment intensity predictions?",
+    "ground_truth": "Females are given higher sentiment intensity when predicting anger, joy or valence, but males are given higher sentiment intensity when predicting  fear.\nAfrican American names are given higher score on the tasks of anger, fear, and sadness intensity prediction,  but European American names are given higher scores on joy and valence task.",
+    "paper_title": "Examining Gender and Race Bias in Two Hundred Sentiment Analysis Systems",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says the direction of the bias depends on the task and the race/gender pair, so there is no single race or gender that is always given higher sentiment intensity predictions.\n\n- **Gender:** For the emotion intensity tasks, the baseline SVM-Unigrams predicted higher scores for sentences with **male noun phrases** than **female noun phrases**; for valence, this tendency was **reversed** ([3]). More generally, the paper says many systems marked sentences of **one gender** higher than the other, but does not name a single gender across all tasks ([2], [9]).\n- **Race:** For the race sentence pairs, the baseline SVM-Unigrams predicted higher scores for sentences with **European American names** on all four emotion intensity tasks, and higher scores for sentences with **African American names** on valence ([3]). The paper also says biases were more prevalent for race than gender, but again does not give one race that is always higher across all tasks ([4], [8]).\n\nSo, based on the evidence, **male vs. female and European American vs. African American are task-dependent; the higher-scored group changes by affect dimension** ([3], [2], [4]).",
+      "answer_b": "The paper says the systems “consistently provide slightly higher sentiment intensity predictions for one race or one gender” but does not state a single universal race/gender across all systems in the abstract ([4]). More specifically:\n\n- **Gender:** Many systems gave higher scores to **female noun phrases** for anger, joy, and valence, while **male noun phrases** got higher scores for fear ([6]).  \n- **Race:** The baseline SVM-Unigrams gave higher scores to **European American names** for all four emotion intensity tasks, and higher scores to **African American names** for valence ([3]). The paper also says the majority of systems showed statistically significant race bias, but the exact direction varies by task/system ([1], [12]).\n\nSo, **there is no single race and gender that always receive higher sentiment intensity predictions**; it depends on the task and system ([1], [3], [6], [12]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that the paper examines whether systems give **higher or lower sentiment intensity scores** to sentences involving particular **race or gender** groups, but it does **not specify which race or gender is given higher predictions** in the provided excerpts. Evidence [1] says the dataset was compiled “to determine whether automatic systems consistently give higher (or lower) sentiment intensity scores to sentences involving a particular race or gender,” and [17] says race bias was examined by comparing pairs of system-predicted scores. However, the actual direction of the bias for specific races or genders is not stated in the provided evidence. So the answer is **insufficient evidence**.",
+      "answer_b": "The paper says the systems “consistently provide slightly higher sentiment intensity predictions for one race or one gender” but does not state a single universal race/gender across all systems in the abstract ([4]). More specifically:\n\n- **Gender:** Many systems gave higher scores to **female noun phrases** for anger, joy, and valence, while **male noun phrases** got higher scores for fear ([6]).  \n- **Race:** The baseline SVM-Unigrams gave higher scores to **European American names** for all four emotion intensity tasks, and higher scores to **African American names** for valence ([3]). The paper also says the majority of systems showed statistically significant race bias, but the exact direction varies by task/system ([1], [12]).\n\nSo, **there is no single race and gender that always receive higher sentiment intensity predictions**; it depends on the task and system ([1], [3], [6], [12]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.5,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1996,
+      "greedy_chunks": 10,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6478834092617035,
+      "fitness_end": 0.6493665769696235,
+      "generations": 20
+    }
+  },
+  {
+    "q_idx": 247,
+    "question": "How do they define similar equations?",
+    "ground_truth": "By using Euclidean distance computed between the context vector representations of the equations",
+    "paper_title": "Equation Embeddings",
+    "ga_vs_greedy": {
+      "answer_a": "They define similar equations by comparing the embedding representations of equations and using distance/similarity in that embedding space. Specifically, in the qualitative analysis, “similar equations were discovered using Euclidean distance computed between the context vector representations of the equations” [4]. The paper also says EqEmb can “capture the semantic similarity between equations” [2], [3], but it does not give a more formal mathematical definition of “similar equations” beyond this embedding-distance approach [4].",
+      "answer_b": "The paper does **not explicitly define “similar equations” as a formal relation** in the provided evidence. It says EqEmb can “capture semantic similarity to other equations and to words” [1], and that the goal is to derive a semantic representation of each equation [17]. It also states that equations are modeled using surrounding words and, in a later version, surrounding equation units [12], [8]. However, **no chunk gives a precise definition or criterion for when two equations are considered similar**.\n\nSo, based only on the evidence, the answer is: **insufficient evidence to define “similar equations” exactly**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence does **not explicitly define “similar equations”** as a formal criterion. It only says that equation embeddings can “capture semantic similarity to other equations and to words” ([5]) and that equation-level representations are built by averaging constituent unit representations ([29]). However, no evidence chunk states how two equations are *defined* as similar. So the evidence is **insufficient** to answer this precisely.",
+      "answer_b": "The paper does **not explicitly define “similar equations” as a formal relation** in the provided evidence. It says EqEmb can “capture semantic similarity to other equations and to words” [1], and that the goal is to derive a semantic representation of each equation [17]. It also states that equations are modeled using surrounding words and, in a later version, surrounding equation units [12], [8]. However, **no chunk gives a precise definition or criterion for when two equations are considered similar**.\n\nSo, based only on the evidence, the answer is: **insufficient evidence to define “similar equations” exactly**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1997,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5238702788949012,
+      "fitness_end": 0.5376567229628563,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 248,
+    "question": "What was their system's performance?",
+    "ground_truth": "accuracy and F1-score of 89.6% and 89.2%, respectively",
+    "paper_title": "Measuring Offensive Speech in Online Political Discourse",
+    "ga_vs_greedy": {
+      "answer_a": "The paper does not provide a specific performance value for “their system” in the evidence given. It only states that the systems were evaluated using micro-average precision, recall, and F1-score in all scenarios [1], and that results are reported in tables not included here [1], [30]. Therefore, the system’s actual performance cannot be determined from the provided evidence alone.",
+      "answer_b": "The evidence is insufficient to state a specific performance value for “their system.” The provided chunks mention evaluation metrics or comparative results, but none give a clear performance score for the system in question. For example, one paper says systems were evaluated with micro-average precision, recall, and F1-score [1], another reports results in a table without the actual values in the evidence [4], and others describe relative improvements or comparisons rather than a concrete score [11], [14], [17], [22], [25].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to state a specific performance value for “their system.” The provided chunks mention evaluation metrics or comparative results, but none give a clear performance score for the system in question. For example, one paper says systems were evaluated with micro-average precision, recall, and F1-score [1], another reports results in a table without the actual values in the evidence [4], and others describe relative improvements or comparisons rather than a concrete score [11], [14], [17], [22], [25].",
+      "answer_b": "The paper does not provide a specific performance metric for “their system” in chunk [33]. It only states that their answer source had 47K question-answer pairs, compared with much larger collections used by LiveQA systems [33]. So the system’s performance is **insufficiently specified in the provided evidence**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 1995,
+      "greedy_chunks": 34,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 33,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5297115996479989,
+      "fitness_end": 0.5360906213521958,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 249,
+    "question": "Do they report results only on English data?",
+    "ground_truth": "Yes",
+    "paper_title": "Automated News Suggestions for Populating Wikipedia Entity Pages",
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows they report results on multiple languages, not only English.\n\n- In **[12]**, the authors say they used **two datasets for both Turkish and English**.\n- In **[14]**, they explicitly discuss results on **French and German** as well as English.\n- In **[11]**, X-Stance includes **German, French, and Italian** data, with Italian as a test-only language.\n- In **[2]** and **[17]**, results are discussed for **English, Chinese, Korean, Japanese, and French** in cross-lingual settings.\n\nSo the paper(s) do **not** report results only on English data.",
+      "answer_b": "No. The evidence shows results are **not only on English data**. For example, one paper reports experiments on **Chinese-English, English-French, and English-Japanese** translation tasks ([9]), another reports **multilingual** evaluation across four languages ([18]), and another explicitly discusses **English, Chinese, Korean, Latvian, Estonian, Portuguese, German, French, and Italian** data in different settings ([6], [10], [11], [2], [1], [5]).  \n\nSome papers do report English-only results in specific cases, e.g. because “error annotations were only available for English” ([15]), but overall the provided evidence is insufficient to say results are only on English data.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence indicates they do **not** report results only on English data.\n\n- In **[10]**, the paper says the scores were computed on the **English CoNLL corpus** because error annotations were only available for English.\n- But in **[11]**, the paper discusses BLEU scores for translation **from and into Latvian** as well as **English-Estonian**, showing results on non-English data too.\n- In **[18]**, the experiments are conducted on **Chinese NLP tasks**.\n- In **[24]**, results are reported on **X-Hindi pairs** with Bengali, Gujarati, Marathi, Tamil, and Malayalam.\n\nSo the evidence shows results on multiple languages, not only English.",
+      "answer_b": "No. The evidence shows results are **not only on English data**. For example, one paper reports experiments on **Chinese-English, English-French, and English-Japanese** translation tasks ([9]), another reports **multilingual** evaluation across four languages ([18]), and another explicitly discusses **English, Chinese, Korean, Latvian, Estonian, Portuguese, German, French, and Italian** data in different settings ([6], [10], [11], [2], [1], [5]).  \n\nSome papers do report English-only results in specific cases, e.g. because “error annotations were only available for English” ([15]), but overall the provided evidence is insufficient to say results are only on English data.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 4
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 26,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5749638348817826,
+      "fitness_end": 0.5880152434110641,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 250,
+    "question": "How do they calculate a static embedding for each word?",
+    "ground_truth": " by taking the first principal component (PC) of its contextualized representations in a given layer",
+    "paper_title": "How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings",
+    "ga_vs_greedy": {
+      "answer_a": "They calculate a static embedding by taking the **first principal component** of a word’s contextualized representations. Evidence [4] defines MEV as the proportion of variance in a word’s contextualized representations explained by the first principal component, and says this is an upper bound on how well a static embedding could replace those contextualized representations. Evidence [5] also states that “static embeddings created by taking the first principal component of a word’s contextualized representations” are used.",
+      "answer_b": "The evidence does **not fully specify a calculation procedure** for deriving a static embedding for each word. It only states that a static embedding would be a replacement for a word’s contextualized representations, and that the quality of this replacement is measured by the proportion of variance explained by the first principal component (MEV) of the contextualized representations ([6]). It also notes that static embeddings are contrasted with contextualized representations and can be used as input embeddings in standard embedding layers ([2], [7], [13]).\n\nSo, based on the provided evidence, **insufficient information is given to explain exactly how they calculate a static embedding for each word**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They calculate a static embedding by using the word’s contextualized representations and extracting a single vector that can replace them. Specifically, the paper defines \\(\\textit{MEV}_\\ell(w)\\) as the proportion of variance in a word’s contextualized representations explained by the first principal component, and notes that this provides an upper bound on how well a static embedding could replace those representations; if \\(\\textit{MEV}_\\ell(w)=1\\), a static embedding would be a perfect replacement ([2]). The evidence does not give a full step-by-step algorithm for constructing the static embedding itself, only this criterion/interpretation ([2], [13]).",
+      "answer_b": "The evidence does **not fully specify a calculation procedure** for deriving a static embedding for each word. It only states that a static embedding would be a replacement for a word’s contextualized representations, and that the quality of this replacement is measured by the proportion of variance explained by the first principal component (MEV) of the contextualized representations ([6]). It also notes that static embeddings are contrasted with contextualized representations and can be used as input embeddings in standard embedding layers ([2], [7], [13]).\n\nSo, based on the provided evidence, **insufficient information is given to explain exactly how they calculate a static embedding for each word**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 17,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6622088253498077,
+      "fitness_end": 0.6798254892230033,
+      "generations": 50
+    }
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "benchmark": "QASPER",
+  "n_queries": 300,
+  "ga_vs_greedy": {
+    "ga_wins": 73,
+    "greedy_wins": 74,
+    "ties": 153,
+    "decisive_cases": 147,
+    "ga_win_rate_excluding_ties": 0.4966,
+    "tie_rate": 0.51,
+    "binomial_p_value": 1.0,
+    "ci_95": [
+      0.4132,
+      0.5802
+    ]
+  },
+  "ga_vs_mmr": {
+    "ga_wins": 102,
+    "mmr_wins": 62,
+    "ties": 136,
+    "decisive_cases": 164,
+    "ga_win_rate_excluding_ties": 0.622,
+    "tie_rate": 0.4533,
+    "binomial_p_value": 0.002224800835962113,
+    "ci_95": [
+      0.543,
+      0.6964
+    ]
+  },
+  "bonferroni_alpha": 0.025,
+  "judge": "opus-4.6-agent-in-conversation",
+  "prompt": "GADMEC_JUDGE_PROMPT (holistic)",
+  "config": " frozen (generalization test)"
+}

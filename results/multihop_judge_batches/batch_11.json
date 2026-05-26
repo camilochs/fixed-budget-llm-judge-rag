@@ -1,0 +1,1079 @@
+[
+  {
+    "q_idx": 251,
+    "question": "Does 'The Verge' claim that Google has the ability to resolve issues related to Android app distribution and in-app payment systems, while 'TechCrunch' accuses Google of anticompetitive behavior towards news publishers, indicating a difference in Google's impact on different industries?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article saying Google can fix Android app distribution and payments",
+      "TechCrunch article accusing Google of anticompetitive conduct toward news publishers",
+      "bridge between Google platform control in Android apps and news publishing markets"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says Google argues its Android app distribution and in-app payment practices are competitive or addressable through options like competing app stores and User Choice Billing, while TechCrunch reports a class action accusing Google of anticompetitive behavior against news publishers by siphoning off content, readers, and ad revenue.",
+      "answer_b": "Yes. The evidence says The Verge describes Google’s Android app distribution and in-app payment practices as the subject of Epic’s antitrust claims, while TechCrunch says Google’s scheme causes “profound harm” to competition, consumers, labor, and a free press in a news publisher antitrust suit.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says The Verge describes Google’s Android app distribution and in-app payment restrictions as anticompetitive and notes Google’s billing system and app store practices, while TechCrunch reports news publishers accusing Google of anticompetitive conduct that harms their ad revenue and bottom line.",
+      "answer_b": "Yes. The evidence says Google argues its Android app distribution and in-app payment practices are competitive or addressable through options like competing app stores and User Choice Billing, while TechCrunch reports a class action accusing Google of anticompetitive behavior against news publishers by siphoning off content, readers, and ad revenue.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1970,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5889484971761703,
+      "fitness_end": 0.6035833641886711,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 252,
+    "question": "Has Polygon's coverage of Spider-themed characters in 'Spider-Man: Across the Spider-Verse' changed from their earlier report on 'Spider-Man 2 (game)' which featured stories of multiple Spider-Men?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Polygon article on Spider-Man 2 game featuring multiple Spider-Men stories",
+      "Polygon coverage of Spider-Man: Across the Spider-Verse spider-themed characters",
+      "bridge: compare Polygon's treatment of spider-themed characters across both Spider-Man stories"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Polygon’s earlier Spider-Man 2 coverage emphasized that the game featured multiple Spider-Men—Peter and Miles—with their stories threaded together and the ability to switch between them. In the later Spider-Man: Across the Spider-Verse coverage, Polygon focused on multiverse themes, canon events, and characters trying to be “bigger and bolder,” rather than just multiple Spider-Men.",
+      "answer_b": "Yes. The earlier Spider-Man 2 coverage says “Mainstream Spider-Man stories are increasingly Spider-Men stories,” and describes Miles and Peter teaming up and swapping mid-mission. The later *Spider-Man: Across the Spider-Verse* item is just a metadata listing, so the evidence is insufficient to compare how Polygon’s coverage changed.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The earlier Spider-Man 2 coverage says “Mainstream Spider-Man stories are increasingly Spider-Men stories,” and describes Miles and Peter teaming up and swapping mid-mission. The later *Spider-Man: Across the Spider-Verse* item is just a metadata listing, so the evidence is insufficient to compare how Polygon’s coverage changed.",
+      "answer_b": "Yes. The earlier Spider-Man 2 coverage says the game features “the Spider-Mans” and that “the main story sometimes swaps Spider-Mans mid-mission,” while the Spider-Man: Across the Spider-Verse coverage is about the movie’s multiverse and Spider-Gwen, indicating a different focus.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1995,
+      "greedy_chunks": 21,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6047138556838036,
+      "fitness_end": 0.6182629272341729,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 253,
+    "question": "Does the Sporting News article suggest that Liam Paro's ranking was affected by inactivity in a similar way to how The Roar | Sports Writers Blog article indicates Andy Murray's ranking was impacted, with both athletes experiencing a decline in their respective sports?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on Liam Paro ranking affected by inactivity",
+      "The Roar article on Andy Murray ranking impacted by inactivity",
+      "comparison of athlete ranking declines caused by inactivity across sports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says Paro was “ranked number one” but is now “11th in line” for a title shot, “a casualty of his inactivity.” The Roar article says Andy Murray’s ranking was impacted by being sidelined, indicating a decline in both athletes’ standing due to inactivity/injury.",
+      "answer_b": "Yes. The Sporting News article says Paro was “11th in line for a shot at the championship” as “a casualty of his inactivity,” and The Roar article indicates Andy Murray’s standing had declined because “not as many people go to it as before” and “the level of everything around the game was higher.”",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article says Paro was “11th in line for a shot at the championship” as “a casualty of his inactivity,” and The Roar article indicates Andy Murray’s standing had declined because “not as many people go to it as before” and “the level of everything around the game was higher.”",
+      "answer_b": "Yes. The Sporting News article says Paro was “previously being ranked number one” but is now “11th in line” due to “a casualty of his inactivity.” The Roar article indicates Andy Murray’s standing had declined because he was “sidelined” and “not as many people go to it as before,” suggesting a similar drop tied to inactivity/absence.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1997,
+      "greedy_chunks": 22,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.5042179629206658,
+      "fitness_end": 0.5207655593752861,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 254,
+    "question": "Did the reporting style on players achieving first downs in Sporting News articles change between the article featuring Anthony Hankerson on October 7, 2023, and the one highlighting A.J. Dillon on December 3, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News article on Anthony Hankerson October 7 2023 first-down reporting wording",
+      "Sporting News article on A.J. Dillon December 3 2023 first-down reporting wording",
+      "compare first-down reporting style changes between those two Sporting News articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided sources do not include the Anthony Hankerson October 7 article or the A.J. Dillon December 3 article, so I can’t compare the reporting style on first downs.",
+      "answer_b": "Insufficient evidence. The provided excerpts do not include the Anthony Hankerson or A.J. Dillon first-down reporting, so I can’t determine whether the style changed.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided evidence does not include the Sporting News articles about Anthony Hankerson or A.J. Dillon, so I can’t determine whether the reporting style changed.",
+      "answer_b": "Insufficient evidence. The provided excerpts do not include the Anthony Hankerson or A.J. Dillon first-down reporting, so I can’t determine whether the style changed.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1978,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1968,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5353728845715523,
+      "fitness_end": 0.5440239295363426,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 255,
+    "question": "Does the TechCrunch article on GPT-4 suggest a different level of susceptibility to producing toxic text compared to other large language models, while the TechCrunch article on the European Commission's probe into Elon Musk’s X focuses on concerns about illegal content and disinformation in a different context?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch GPT-4 article claims about toxic text compared with other LLMs",
+      "TechCrunch article on European Commission probe into Elon Musk's X illegal content disinformation",
+      "bridge: compare TechCrunch coverage of model toxicity concerns with platform content moderation concerns"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The GPT-4 TechCrunch article says a Microsoft-affiliated paper examined the “trustworthiness” and toxicity of LLMs, including GPT-4, and other evidence notes ChatGPT can be made “consistently toxic.” The X article focuses instead on the EU’s concerns about illegal content and disinformation on the platform after the Hamas attacks.",
+      "answer_b": "Yes. The GPT-4 TechCrunch article says GPT-4 can be more easily prompted than other LLMs to produce toxic, biased text, while the EU/X article focuses on illegal content and disinformation on X in the context of the European Commission’s probe.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The GPT-4 TechCrunch article says a Microsoft-affiliated paper examined the “trustworthiness” and toxicity of LLMs, including GPT-4, and another TechCrunch piece says assigning ChatGPT a persona can increase its toxicity sixfold. Separately, the EU probe into X focuses on alleged illegal content and disinformation in the EU after the Hamas attacks.",
+      "answer_b": "Yes. The GPT-4 TechCrunch article says GPT-4 can be more easily prompted than other LLMs to produce toxic, biased text, while the EU/X article focuses on illegal content and disinformation on X in the context of the European Commission’s probe.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1951,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1966,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5915241181850434,
+      "fitness_end": 0.5996181890368462,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 256,
+    "question": "Between the report from BBC News - Entertainment & Arts published on October 13, 2023, regarding Taylor Swift's experiences with the media, and the report from The Independent - Life and Style published on December 6, 2023, concerning Taylor Swift's openness about her relationship, was there a change in the reporting of Taylor Swift's approach to personal disclosures?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "BBC News Entertainment & Arts October 13 2023 Taylor Swift media experiences disclosure approach",
+      "The Independent Life and Style December 6 2023 Taylor Swift openness about relationship disclosure",
+      "Taylor Swift personal disclosures reporting change between media experiences and relationship openness"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The BBC report on October 13, 2023 says Swift was discussing her experiences with the media and constant attention, while The Independent report on December 6, 2023 says she was openly revealing details about when her relationship with Travis Kelce started.",
+      "answer_b": "Yes. The BBC report (Oct. 13, 2023) is about Taylor Swift’s experiences with the media, while The Independent report (Dec. 6, 2023) says she “revealed” details about when her relationship with Travis Kelce started and spoke “candidly” about it. This indicates a shift from general media coverage to more open personal disclosure.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The BBC report says Swift was revealing “the stories behind her biggest album” and notes she “briefly admits” to being unfaithful, while The Independent report says she “revealed when her relationship with Travis Kelce really started” and spoke “candidly” about the romance. This indicates a shift from discussing past experiences in a more guarded, indirect way to being more open about her personal relationship.",
+      "answer_b": "Yes. The BBC report (Oct. 13, 2023) is about Taylor Swift’s experiences with the media, while The Independent report (Dec. 6, 2023) says she “revealed” details about when her relationship with Travis Kelce started and spoke “candidly” about it. This indicates a shift from general media coverage to more open personal disclosure.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1995,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 21,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6134114176034928,
+      "fitness_end": 0.6277368322014809,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 257,
+    "question": "Does the 'Sporting News' article identify Scott McTominay as Manchester United's top scorer for the season, while the 'TalkSport' article suggests Erling Haaland has the chance to become the overall top scorer in 2023, indicating a difference in the scope of their scoring achievements?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article naming Scott McTominay Manchester United top scorer this season",
+      "TalkSport article saying Erling Haaland can become overall top scorer in 2023",
+      "bridge between club season top scorer and overall yearly top scorer achievements"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season with six goals, while the TalkSport article says Haaland has time to be the overall top scorer in 2023.",
+      "answer_b": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season, while the TalkSport article says Haaland has time to be the overall top scorer in 2023. This reflects different scopes: club-season scoring for McTominay versus overall yearly scoring for Haaland.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season, while the TalkSport article says Haaland could rank among the all-time international goalscorers and is averaging nearly a goal a game for Norway, which is a broader scoring scope.",
+      "answer_b": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season with six goals, while the TalkSport article says Haaland has time to be the overall top scorer in 2023.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.6040661975741386,
+      "fitness_end": 0.6112175837159157,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 258,
+    "question": "Was the narrative regarding Sam Bankman-Fried's management of his business ventures consistent between the TechCrunch report published on October 7, 2023, and The Verge report published on October 28, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch October 7 2023 report on Sam Bankman-Fried managing his ventures",
+      "The Verge October 28 2023 report on Sam Bankman-Fried's business management narrative",
+      "compare whether both reports portray Bankman-Fried as controlling or delegating venture decisions"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided TechCrunch report only says it covered “the ongoing FTX fallout,” and the Verge report title says “Sam Bankman-Fried didn’t ask where the $8 billion went,” but there isn’t enough detail here to compare the narrative about his management of his business ventures.",
+      "answer_b": "Insufficient evidence to determine. The provided evidence does not include the TechCrunch October 7, 2023 report, so a direct comparison is not possible.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided TechCrunch report only says it covered “the ongoing FTX fallout,” and the Verge report title says “Sam Bankman-Fried didn’t ask where the $8 billion went,” but there isn’t enough detail here to compare the narrative about his management of his business ventures.",
+      "answer_b": "Yes. Both reports portray Sam Bankman-Fried’s business management negatively: the TechCrunch report says he had a larger appetite for risk and sought media attention, while The Verge report says simple questions “nailed Bankman-Fried to the wall” and describes testimony that undermined him.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1979,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 23,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5791165739297867,
+      "fitness_end": 0.6079741328954698,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 259,
+    "question": "Are the approaches of European AI startups towards regulation and compliance as discussed in TechCrunch more proactive from the beginning of their operations compared to Amazon's approach with the European Commission, which is focused on addressing concerns at this stage, as reported by TechCrunch?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article on European AI startups proactively building regulation compliance from launch",
+      "TechCrunch report on Amazon addressing European Commission concerns about AI compliance now",
+      "BRIDGE: TechCrunch comparison of startup-first compliance versus Amazon's reactive regulatory approach"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says European AI startups are “thinking about regulation and compliance from day one” [1], while Amazon’s approach is described as addressing concerns “at this stage” [15].",
+      "answer_b": "Yes. The evidence says European AI startups are “thinking about regulation and compliance from day one” [1], while Amazon’s EU situation is described as the company responding to “formal concerns” and potentially offering “remedies” to settle the investigation [11][13].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says European AI startups are “thinking about regulation and compliance from day one” [1], while Amazon’s approach in the EU case is to respond to formal competition concerns now by potentially offering remedies to avoid the deal being blocked [2].",
+      "answer_b": "Yes. The evidence says European AI startups are “thinking about regulation and compliance from day one” [1], while Amazon’s EU situation is described as the company responding to “formal concerns” and potentially offering “remedies” to settle the investigation [11][13].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1971,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.6315127104520798,
+      "fitness_end": 0.636668761074543,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 260,
+    "question": "Was there inconsistency in the portrayal of Google's alleged anticompetitive behavior between the TechCrunch report on the Google antitrust case published on October 31, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch October 31 2023 Google antitrust case alleged anticompetitive behavior details",
+      "TechCrunch December 15 2023 class action antitrust suit against Google allegations",
+      "compare Google anticompetitive behavior portrayal across the two TechCrunch antitrust reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The October 31 TechCrunch report describes Google’s alleged anticompetitive behavior in the search market, focusing on its dominance, default-search deals, and the DOJ’s claim that Google has a “monopolistic grip” on digital advertising/search. The December 15 report describes a different alleged scheme: that Google “siphons off” news publishers’ content, readers, and ad revenue, and also uses publishers’ data for AI products.",
+      "answer_b": "Yes. The October 31 TechCrunch report describes Google’s alleged anticompetitive behavior as dominance in the online search market and default-search deals with Apple and others, while the December 15 report describes alleged anticompetitive behavior in digital ad technologies, siphoning publishers’ content, readers, and ad revenue, and harming competition and a free press.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The October 31 TechCrunch report describes Google’s alleged anticompetitive behavior as dominance in the online search market and default-search deals with Apple and others, while the December 15 report describes alleged anticompetitive behavior in digital ad technologies, siphoning publishers’ content, readers, and ad revenue, and harming competition and a free press.",
+      "answer_b": "Insufficient evidence to determine inconsistency. The December 15 TechCrunch report says the publisher’s suit cites AI harms to its bottom line and notes it arrives alongside other DOJ antitrust actions against Google, but the provided evidence does not include the October 31, 2023 TechCrunch report’s specific portrayal of Google’s alleged anticompetitive behavior.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1988,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6551897197961807,
+      "fitness_end": 0.6631902754306793,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 261,
+    "question": "Does the Sporting News article attribute the Minnesota Vikings' poor performance after a 1-4 start to Danielle Hunter's high-level performance, while the CBSSports.com article credits the Vikings' defense, specifically their ability to limit downfield shots against tight ends, for the team's success?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News article on Vikings 1-4 start and Danielle Hunter performance",
+      "CBSSports.com article on Vikings defense limiting downfield shots against tight ends",
+      "bridge: compare whether each article explains Vikings success or struggles through defense-related performance"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says the Vikings’ new success came with “more help from the running game” and “the defense overall,” while the CBSSports.com article says teams have had little success on downfield shots against the Vikings’ defense, noting “zero completions of 20-plus yards from tight ends.”",
+      "answer_b": "Insufficient evidence. The provided excerpts do not show a Sporting News article attributing the Vikings’ poor performance after a 1-4 start to Danielle Hunter’s performance, and the CBSSports.com excerpt only says teams have struggled to succeed on downfield shots against the Vikings’ defense, not specifically that this explains the team’s success.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article attributes Minnesota’s poor performance after the 1-4 start to Danielle Hunter’s high-level performance, while the CBSSports.com article credits the Vikings’ defense for limiting downfield shots against tight ends as part of the team’s success.",
+      "answer_b": "Yes. The Sporting News article says the Vikings’ new success came with “more help from the running game” and “the defense overall,” while the CBSSports.com article says teams have had little success on downfield shots against the Vikings’ defense, noting “zero completions of 20-plus yards from tight ends.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 17,
+      "ga_tokens": 1989,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.551909789443016,
+      "fitness_end": 0.5646456450223922,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 262,
+    "question": "Does the article from The Verge claim that the Google Nest Thermostat's compatibility with smart home platforms is due to a specific standard, whereas the Engadget article does not attribute the EP-133 K.O. II 64MB Sampler Composer's compatibility with Android phones to any particular standard?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article on Google Nest Thermostat compatibility mentions Matter standard",
+      "Engadget article on EP-133 K.O. II 64MB Sampler Composer Android phone compatibility",
+      "bridge: compare whether each article attributes device compatibility to a specific standard"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Verge article says the Google Nest Thermostat is “the only thermostat that works with the new smart home standard, Matter,” making it compatible with every major smart home platform. The provided evidence does not mention any Engadget article or any standard for the EP-133 K.O. II 64MB Sampler Composer’s Android compatibility, so that part cannot be confirmed from the evidence.",
+      "answer_b": "Yes. The Verge article says the Google Nest Thermostat is compatible with every major smart home platform because it works with the Matter standard. The Engadget article evidence provided does not mention the EP-133 K.O. II 64MB Sampler Composer or any Android compatibility standard, so it does not attribute compatibility to a specific standard.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Verge article says the Google Nest Thermostat is “the only thermostat that works with the new smart home standard, Matter,” making it compatible with every major smart home platform. The provided evidence does not mention any Engadget article or any standard for the EP-133 K.O. II 64MB Sampler Composer’s Android compatibility, so that part cannot be confirmed from the evidence.",
+      "answer_b": "Yes. The Verge article says the Google Nest Thermostat is compatible with every major smart home platform because it works with the Matter standard. The Engadget article does not mention any specific standard for the EP-133 K.O. II 64MB Sampler Composer’s compatibility with Android phones.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1961,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.49250055402517323,
+      "fitness_end": 0.5077245250344277,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 263,
+    "question": "After Sporting News reported on Liam Paro's ranking slip to 11th due to inactivity on November 30, 2023, did The Roar | Sports Writers Blog indicate a similar decline in ranking for Andy Murray in their December 19, 2023, article, consistent or inconsistent with Paro's situation as reported by Sporting News?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "Sporting News November 30 2023 Liam Paro ranking slip to 11th inactivity",
+      "The Roar Sports Writers Blog December 19 2023 Andy Murray ranking decline article",
+      "compare inactivity-related ranking drops for Liam Paro and Andy Murray"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided Roar evidence mentions Andy Murray adding another event to his schedule, but it does not indicate any ranking decline.",
+      "answer_b": "Insufficient evidence. The provided evidence does not mention Andy Murray’s ranking declining in The Roar | Sports Writers Blog article, so I can’t determine whether it was consistent or inconsistent with Paro’s situation.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided Roar evidence mentions Andy Murray adding another event to his schedule, but it does not indicate any ranking decline.",
+      "answer_b": "Insufficient evidence. The provided evidence about Andy Murray only says he added another event to his Australian Open warm-up schedule; it does not mention any ranking decline.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1992,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5302283138036727,
+      "fitness_end": 0.542399114370346,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 264,
+    "question": "Between the report from The Age on Richelle Cranston's club history in the AFLW published on October 20, 2023, and The Age's report on Richelle Cranston's health condition while playing this season published on November 3, 2023, has the information regarding Richelle Cranston's AFLW career remained consistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age October 20 2023 Richelle Cranston AFLW club history report",
+      "The Age November 3 2023 Richelle Cranston health condition while playing this season report",
+      "compare Richelle Cranston AFLW career details across both The Age reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The information is consistent: both reports say Richelle Cranston was an inaugural AFLW player and that the Western Bulldogs were her third club after Melbourne and Geelong. The later report adds that she had stage five chronic kidney disease and would start dialysis in January.",
+      "answer_b": "Yes. The information is consistent: both reports say Richelle Cranston was a Western Bulldogs forward and an inaugural AFLW player, and the later report adds that she had stage five chronic kidney disease and would retire to focus on treatment and health.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence is consistent: Richelle Cranston is described as a Western Bulldogs forward and an inaugural AFLW player in both reports, and the later report adds that she has battled stage five chronic kidney disease and will retire to start dialysis in January.",
+      "answer_b": "Yes. The information is consistent: both reports say Richelle Cranston was an inaugural AFLW player and that the Western Bulldogs were her third club after Melbourne and Geelong. The later report adds that she had stage five chronic kidney disease and would start dialysis in January.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1980,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1967,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5231284528970719,
+      "fitness_end": 0.5358377784490586,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 265,
+    "question": "Who is the individual accused of using Caroline Ellison as a front at Alameda Research, presented as a trustworthy figure in the crypto industry before a major platform's collapse, and is alleged to have persuaded a former Jane Street colleague to join his ventures, with the prosecution claiming this was part of a scheme to fraudulently obtain wealth, power, and influence, according to reports by Fortune, The Verge, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report naming the Alameda Research figure using Caroline Ellison as front",
+      "The Verge or TechCrunch report describing the trusted crypto figure before collapse",
+      "bridge: prosecution alleges former Jane Street colleague was recruited into scheme for wealth power influence"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1971,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1964,
+      "fitness_start": 0.5816284954547881,
+      "fitness_end": 0.5931888818740845,
+      "generations": 42
+    }
+  },
+  {
+    "q_idx": 266,
+    "question": "Does the 'Essentially Sports' article claim that the Houston Astros' actions had no significant impact on the values of Major League Baseball, while 'The New York Times' article focuses solely on the Astros' performance after a specific change to their stadium?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Essentially Sports article on Astros cheating and MLB values impact",
+      "New York Times article on Astros performance after stadium wall change",
+      "bridge between Astros scandal coverage and stadium-change performance analysis"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Essentially Sports article says the Astros’ cheating “undermined everything the league stood for,” so it does not claim there was no significant impact on MLB values. The New York Times article evidence provided focuses on the Astros’ home-field performance and crowd atmosphere, not solely on a specific stadium change.",
+      "answer_b": "No. The provided evidence does not support that claim. The Essentially Sports article discusses the Astros’ cheating and its consequences, while the New York Times pieces shown focus on Astros home-field atmosphere and performance, not solely on a stadium change.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The provided evidence does not support that claim. The Essentially Sports article discusses the Astros’ cheating and its consequences, while the New York Times pieces shown focus on Astros home-field atmosphere and performance, not solely on a stadium change.",
+      "answer_b": "No. The provided evidence only shows that the Essentially Sports article says the Astros “weren’t all above board,” that their “past mistakes” left a “stain,” and that the players used “tactics” in 2017. It does not mention MLB-wide values. The New York Times article evidence shown is about ranking playoff teams’ home fields and mentions Globe Life Field, not the Astros’ performance after a stadium change.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1985,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1982,
+      "fitness_start": 0.5877167090773583,
+      "fitness_end": 0.6029481887817383,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 267,
+    "question": "Which company spent $26.3 billion to ensure its position as the default search engine, while being accused of manipulating search results to maximize ad revenue and siphoning off content and ad revenue from news publishers, as reported by TechCrunch and The Age?",
+    "question_type": "inference_query",
+    "ground_truth": "Google.",
+    "sub_aspects": [
+      "TechCrunch report on company spending $26.3 billion to remain default search engine",
+      "The Age article accusing company of manipulating search results for ad revenue",
+      "news publishers alleging company siphoned content and advertising revenue from their sites"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1992,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6396728813648224,
+      "fitness_end": 0.643768073618412,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 268,
+    "question": "Which company, highlighted by Engadget, is set to enhance gamers' experience by releasing an improved handheld device with an OLED screen on November 16, ensuring developers can concentrate on a singular performance target rather than multiple?",
+    "question_type": "inference_query",
+    "ground_truth": "Valve",
+    "sub_aspects": [
+      "Engadget article about a company releasing an improved handheld OLED device November 16",
+      "company statement that developers can focus on one performance target instead of multiple",
+      "bridge between the handheld OLED release and developer performance-target simplification"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Valve.",
+      "answer_b": "Valve",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Valve.",
+      "answer_b": "Valve.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1976,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.5544993177056312,
+      "fitness_end": 0.5739441379904747,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 269,
+    "question": "Which company, recently discussed in TechCrunch articles for both its financial performance in the third quarter and criticism of its driver background check process, is known for its ride-sharing services?",
+    "question_type": "inference_query",
+    "ground_truth": "Uber",
+    "sub_aspects": [
+      "TechCrunch article on third-quarter financial performance of the ride-sharing company",
+      "TechCrunch criticism of the company's driver background check process",
+      "bridge: identify the ride-sharing company discussed in both TechCrunch articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Uber",
+      "answer_b": "Uber",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Uber",
+      "answer_b": "Uber",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1974,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.5922970950603486,
+      "fitness_end": 0.5947423979640007,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 270,
+    "question": "Has the advice provided by Sporting News to bettors regarding the evaluation of betting opportunities and offers involved reading requirements, going with the favored Eagles, and focusing on hype between the reports published on September 28, 2023, and December 18, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News September 28 2023 betting advice reading requirements and offers",
+      "Sporting News December 18 2023 betting advice favored Eagles and hype",
+      "bridge between Sporting News betting evaluation advice and Eagles hype reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided sources mention betting odds, sportsbook offers, and some Eagles-related content, but they do not show Sporting News advising bettors to read requirements, go with the favored Eagles, or focus on hype between September 28, 2023 and December 18, 2023.",
+      "answer_b": "Yes. The evidence shows Sporting News advised bettors to read on for odds and picks, noted that for the Monday Night Football offer they’d “probably want to go with the favored Eagles,” and discussed evaluating betting opportunities and offers in the reports published between September 28, 2023, and December 18, 2023.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided sources do not show Sporting News advising bettors to read requirements, go with the favored Eagles, or focus on hype between Sept. 28, 2023 and Dec. 18, 2023.",
+      "answer_b": "Insufficient evidence. The provided sources mention betting odds, sportsbook offers, and some Eagles-related content, but they do not show Sporting News advising bettors to read requirements, go with the favored Eagles, or focus on hype between September 28, 2023 and December 18, 2023.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 24,
+      "ga_tokens": 1996,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1974,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1972,
+      "fitness_start": 0.6274599134922028,
+      "fitness_end": 0.6376267775893212,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 271,
+    "question": "Does the article from Cnbc | World Business News Leader report a decrease in Nike's net income, while the article from Fortune indicates an increase in net income for the container shipping industry?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "CNBC article on Nike quarterly results reporting net income decline",
+      "Fortune article on container shipping industry reporting net income increase",
+      "bridge: compare net income trends across Nike and container shipping industry articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The CNBC article says Nike’s net income fell slightly to $1.45 billion from $1.47 billion a year earlier. The shipping article says container shipping free cash flow may drop sharply, but the provided evidence does not mention an increase in net income for the container shipping industry.",
+      "answer_b": "Yes. The CNBC article says Nike’s net income was $1.45 billion, down from $1.47 billion a year earlier. The Fortune article indicates an increase in net income for the container shipping industry.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The CNBC article says Nike’s net income fell slightly to $1.45 billion from $1.47 billion a year earlier. The shipping article says container shipping free cash flow may drop sharply, but the provided evidence does not mention an increase in net income for the container shipping industry.",
+      "answer_b": "Yes. The Nike article says Nike “beats on earnings,” but the provided evidence does not mention a decrease in Nike’s net income. The shipping article says the container shipping industry’s profits are falling and carriers may go from bumper profits to losing money, which indicates a decline rather than an increase in net income.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1990,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5478661954402924,
+      "fitness_end": 0.5639186874032021,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 272,
+    "question": "Which NFL team, recently covered by Sporting News, had to consider settling for a field goal in a 'Monday Night Football' game, faced limited options after using their timeouts, and has seen consistent offensive results with the assistance of their running game and defense, regardless of whether Josh Dobbs or Kirk Cousins is quarterbacking?",
+    "question_type": "inference_query",
+    "ground_truth": "Minnesota Vikings",
+    "sub_aspects": [
+      "Sporting News article about a team settling for a field goal on Monday Night Football after timeouts",
+      "team offense staying consistent with help from running game and defense under Josh Dobbs or Kirk Cousins",
+      "which NFL team links the Monday Night Football field-goal decision to that consistent offense"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The **Minnesota Vikings**. Evidence shows they were considering settling for a field goal in the Bears game, and the team has had consistent offensive results with help from the running game and defense whether **Josh Dobbs or Kirk Cousins** is quarterbacking.",
+      "answer_b": "The **Minnesota Vikings**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The Minnesota Vikings.",
+      "answer_b": "The **Minnesota Vikings**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1998,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6055323109030724,
+      "fitness_end": 0.6154256388545036,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 273,
+    "question": "Who is the individual associated with OpenAI, recognized for both his vision of AI agents and his generosity, and has made headlines in both Fortune and TechCrunch for his controversial departure from the company?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Altman",
+    "sub_aspects": [
+      "OpenAI leader known for advocating AI agents and generous philanthropy",
+      "Fortune article on controversial OpenAI departure involving that individual",
+      "TechCrunch coverage of the same OpenAI departure and its fallout",
+      "bridge between AI agents vision and high-profile OpenAI exit coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Altman",
+      "answer_b": "Sam Altman",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Altman",
+      "answer_b": "Sam Altman",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1997,
+      "greedy_chunks": 21,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.6455246865749359,
+      "fitness_end": 0.6577893495559692,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 274,
+    "question": "Between the portrayal of Sam Bankman-Fried's legal circumstances in the Fortune article published on October 4, 2023, and the allegations against him mentioned in the TechCrunch article published on October 7, 2023, was there consistency in the depiction of his actions related to fraud?",
+    "question_type": "temporal_query",
+    "ground_truth": "No",
+    "sub_aspects": [
+      "Fortune October 4 2023 Sam Bankman-Fried legal circumstances fraud portrayal",
+      "TechCrunch October 7 2023 Sam Bankman-Fried allegations fraud details",
+      "compare Fortune and TechCrunch descriptions of Sam Bankman-Fried fraud allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Fortune article describes him as allegedly stealing customer funds and being accused of fraud, and the TechCrunch article also portrays him as having committed fraud.",
+      "answer_b": "Yes. Both articles depict Bankman-Fried as being accused of fraud: the Fortune article presents the prosecution’s claim that he “lied” and “stole billions of dollars,” while the TechCrunch article says he was “accused of orchestrating” a major financial fraud and had pleaded not guilty to fraud and conspiracy charges.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune article portrays Bankman-Fried as facing allegations of fraud and deceit, and the TechCrunch article also describes allegations that he lied, used customer funds improperly, and engaged in fraud-related conduct.",
+      "answer_b": "Yes. The Fortune article describes him as allegedly stealing customer funds and being accused of fraud, and the TechCrunch article also portrays him as having committed fraud.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1997,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1981,
+      "fitness_start": 0.6208512008190155,
+      "fitness_end": 0.6256170392036438,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 275,
+    "question": "Who is the individual that persuaded Adam Yedidia to join him in financial ventures, admitted to challenges in managing two major financial entities due to significant growth, was informed about a financial discrepancy after a judge's intervention, and is accused by the prosecution of committing fraud for personal gain, as reported by Fortune, The Verge, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "who persuaded Adam Yedidia to join financial ventures",
+      "who admitted difficulty managing two major financial entities after rapid growth",
+      "who was informed of a financial discrepancy after a judge's intervention",
+      "who is accused by prosecutors of fraud for personal gain in Fortune Verge TechCrunch"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1958,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1987,
+      "fitness_start": 0.5503549918532371,
+      "fitness_end": 0.5718865513801575,
+      "generations": 50
+    }
+  }
+]

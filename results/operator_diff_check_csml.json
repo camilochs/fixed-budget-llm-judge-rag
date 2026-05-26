@@ -1,0 +1,363 @@
+{
+  "area": "csml",
+  "n_questions": 10,
+  "pct_full_vs_random": 1.0,
+  "pct_full_vs_nosub": 1.0,
+  "pct_random_vs_nosub": 1.0,
+  "pass_criterion_70pct": true,
+  "per_question": [
+    {
+      "q_idx": 1,
+      "question_preview": "How do a legal-risk minimization strategy and an entity-interaction control stra",
+      "full_v3": [
+        0,
+        2,
+        8,
+        24,
+        25,
+        29,
+        38,
+        39,
+        51,
+        78
+      ],
+      "random_fitness": [
+        3,
+        13,
+        37,
+        47,
+        51,
+        52,
+        59,
+        67,
+        78,
+        85,
+        99
+      ],
+      "no_subaspect": [
+        1,
+        2,
+        5,
+        8,
+        38,
+        39,
+        48
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 2,
+      "question_preview": "What distinguishes a two-stage structural generation pipeline using intermediate",
+      "full_v3": [
+        4,
+        20,
+        23,
+        36,
+        42,
+        79,
+        82
+      ],
+      "random_fitness": [
+        13,
+        27,
+        28,
+        38,
+        67,
+        78,
+        93,
+        99
+      ],
+      "no_subaspect": [
+        0,
+        23,
+        27,
+        28,
+        54,
+        73,
+        86
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 3,
+      "question_preview": "Under what conditions does reward-based optimization with regularization priorit",
+      "full_v3": [
+        27,
+        35,
+        37,
+        38,
+        53,
+        79
+      ],
+      "random_fitness": [
+        13,
+        27,
+        67,
+        78,
+        85,
+        99
+      ],
+      "no_subaspect": [
+        20,
+        27,
+        37,
+        38,
+        48,
+        79
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 4,
+      "question_preview": "How do law-grounded constraint optimization and semantic-action/entity control d",
+      "full_v3": [
+        3,
+        5,
+        10,
+        18,
+        29,
+        88,
+        95,
+        96
+      ],
+      "random_fitness": [
+        3,
+        13,
+        18,
+        27,
+        37,
+        67,
+        78,
+        99
+      ],
+      "no_subaspect": [
+        3,
+        4,
+        48,
+        50,
+        84,
+        96
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 5,
+      "question_preview": "Compare the assumptions behind optimizing a copyright metric during diffusion tr",
+      "full_v3": [
+        0,
+        12,
+        13,
+        20,
+        38,
+        43,
+        52,
+        54,
+        62
+      ],
+      "random_fitness": [
+        13,
+        27,
+        57,
+        62,
+        64,
+        67,
+        78,
+        99
+      ],
+      "no_subaspect": [
+        2,
+        7,
+        12,
+        20,
+        39,
+        54
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 6,
+      "question_preview": "How do concept-revisiting alignment and hierarchical prompt decomposition differ",
+      "full_v3": [
+        0,
+        1,
+        2,
+        10,
+        14,
+        45,
+        90
+      ],
+      "random_fitness": [
+        9,
+        13,
+        27,
+        47,
+        59,
+        67,
+        78,
+        90,
+        99
+      ],
+      "no_subaspect": [
+        0,
+        1,
+        2,
+        3,
+        65,
+        88
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 7,
+      "question_preview": "What distinguishes image-to-text alignment feedback from language-model semantic",
+      "full_v3": [
+        0,
+        2,
+        5,
+        6,
+        21,
+        51,
+        59
+      ],
+      "random_fitness": [
+        13,
+        23,
+        27,
+        52,
+        55,
+        67,
+        78,
+        99
+      ],
+      "no_subaspect": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        25,
+        37,
+        68
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 8,
+      "question_preview": "Under complex descriptions, how do token-level attention repair and multi-stage ",
+      "full_v3": [
+        0,
+        3,
+        16,
+        18,
+        19,
+        28,
+        65
+      ],
+      "random_fitness": [
+        3,
+        13,
+        27,
+        67,
+        78,
+        99
+      ],
+      "no_subaspect": [
+        0,
+        1,
+        14,
+        21,
+        40,
+        47,
+        65
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 9,
+      "question_preview": "Compare the reliance on caption-based concept matching with the reliance on larg",
+      "full_v3": [
+        0,
+        1,
+        12,
+        19,
+        25,
+        34,
+        81
+      ],
+      "random_fitness": [
+        13,
+        27,
+        50,
+        67,
+        78,
+        99
+      ],
+      "no_subaspect": [
+        0,
+        1,
+        7,
+        19,
+        21,
+        25,
+        50,
+        77
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    },
+    {
+      "q_idx": 10,
+      "question_preview": "When optimizing text-to-image generation without human preference data, how do d",
+      "full_v3": [
+        0,
+        1,
+        4,
+        6,
+        9,
+        26,
+        31,
+        44
+      ],
+      "random_fitness": [
+        13,
+        23,
+        27,
+        43,
+        52,
+        55,
+        67,
+        78,
+        99
+      ],
+      "no_subaspect": [
+        0,
+        1,
+        2,
+        14,
+        52,
+        54,
+        92
+      ],
+      "diff_full_vs_random": true,
+      "diff_full_vs_nosub": true,
+      "diff_random_vs_nosub": true
+    }
+  ]
+}

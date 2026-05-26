@@ -1,0 +1,110 @@
+{
+  "csml_ga_vs_greedy": {
+    "wr_point": 0.5736040609137056,
+    "observed_stat": 14.5,
+    "p_one_sided": 0.05859375,
+    "n_clusters": 10,
+    "n_decisive": 197,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "csml_ga_vs_mmr": {
+    "wr_point": 0.601010101010101,
+    "observed_stat": 20.0,
+    "p_one_sided": 0.0078125,
+    "n_clusters": 10,
+    "n_decisive": 198,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "matsci_ga_vs_greedy": {
+    "wr_point": 0.5888324873096447,
+    "observed_stat": 17.5,
+    "p_one_sided": 0.0390625,
+    "n_clusters": 10,
+    "n_decisive": 197,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "matsci_ga_vs_mmr": {
+    "wr_point": 0.6173469387755102,
+    "observed_stat": 23.0,
+    "p_one_sided": 0.0234375,
+    "n_clusters": 10,
+    "n_decisive": 196,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "csml_ga_vs_bm25": {
+    "wr_point": 0.4020100502512563,
+    "observed_stat": -19.5,
+    "p_one_sided": 0.0234375,
+    "n_clusters": 10,
+    "n_decisive": 199,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "matsci_ga_vs_bm25": {
+    "wr_point": 0.39195979899497485,
+    "observed_stat": -21.5,
+    "p_one_sided": 0.001953125,
+    "n_clusters": 10,
+    "n_decisive": 199,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "csml_hybrid_vs_bm25": {
+    "wr_point": 0.57,
+    "observed_stat": 14.0,
+    "p_one_sided": 0.001953125,
+    "n_clusters": 10,
+    "n_decisive": 200,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "matsci_hybrid_vs_bm25": {
+    "wr_point": 0.4371859296482412,
+    "observed_stat": -12.5,
+    "p_one_sided": 0.037109375,
+    "n_clusters": 10,
+    "n_decisive": 199,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "csml_hybrid_vs_greedy": {
+    "wr_point": 0.6934673366834171,
+    "observed_stat": 38.5,
+    "p_one_sided": 0.001953125,
+    "n_clusters": 10,
+    "n_decisive": 199,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "csml_hybrid_vs_ga": {
+    "wr_point": 0.635,
+    "observed_stat": 27.0,
+    "p_one_sided": 0.001953125,
+    "n_clusters": 10,
+    "n_decisive": 200,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "matsci_hybrid_vs_greedy": {
+    "wr_point": 0.6565656565656566,
+    "observed_stat": 31.0,
+    "p_one_sided": 0.0029296875,
+    "n_clusters": 10,
+    "n_decisive": 198,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  },
+  "matsci_hybrid_vs_ga": {
+    "wr_point": 0.635,
+    "observed_stat": 27.0,
+    "p_one_sided": 0.00390625,
+    "n_clusters": 10,
+    "n_decisive": 200,
+    "n_permutations": 1024,
+    "method": "exact cluster sign-flip permutation"
+  }
+}

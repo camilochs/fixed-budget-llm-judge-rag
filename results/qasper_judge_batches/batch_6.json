@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 126,
+    "question": "Which neural architecture do they use as a base for their attention conflict mechanisms?",
+    "ground_truth": "GRU-based encoder, interaction block, and classifier consisting of stacked fully-connected layers.",
+    "paper_title": "Conflict as an Inverse of Attention in Sequence Relationship",
+    "ga_vs_greedy": {
+      "answer_a": "They use a **shared encoder–interaction–classifier architecture** as the base model. Specifically, both models have the same **encoder** and **classifier**, and differ only in the **interaction** part: one uses attention alone, while the other uses attention plus conflict ([18]). The encoder is a **shared two-layer GRU** ([18]).",
+      "answer_b": "The evidence indicates that the attention-conflict mechanism is built on top of an **attention model**, with the combined system described as a **“2-head attention model”** where one head is attention and the other is conflict ([5]). The paper also states that the conflict mechanism works “very similar to how attention works but inversely” ([18]) and is proposed as “the inverse of attention” ([6], [18]).\n\nHowever, the provided evidence does **not specify a particular neural architecture** (e.g., CNN, RNN, Transformer) as the base for the attention-conflict mechanism. So the exact base architecture is **insufficiently specified** in the evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that the attention-conflict mechanism is built on top of an **attention model**, with the combined system described as a **“2-head attention model”** where one head is attention and the other is conflict ([5]). The paper also states that the conflict mechanism works “very similar to how attention works but inversely” ([18]) and is proposed as “the inverse of attention” ([6], [18]).\n\nHowever, the provided evidence does **not specify a particular neural architecture** (e.g., CNN, RNN, Transformer) as the base for the attention-conflict mechanism. So the exact base architecture is **insufficiently specified** in the evidence.",
+      "answer_b": "They use a **multi-head attention model** as the base architecture for combining attention and conflict mechanisms. Evidence [1] says: “Our combined model that contains both attention and conflict can be thought of as a **2-head attention model** but both heads are different.” Evidence [23] also notes that the components \\(A\\) and \\(C\\) come from attention and conflict models respectively.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 28,
+      "ga_tokens": 1990,
+      "greedy_chunks": 26,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.622489120066166,
+      "fitness_end": 0.6283306404948235,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 127,
+    "question": "What hyperparameters are explored?",
+    "ground_truth": "Hyperparameters explored were: dimension size, window size, architecture, algorithm and epochs.",
+    "paper_title": "Word2Vec: Optimal Hyper-Parameters and Their Impact on NLP Downstream Tasks",
+    "ga_vs_greedy": {
+      "answer_a": "The paper explores these hyperparameters:\n\n- **Learning rate**: varied over **0.1, 0.5, 1.0, 2.0** ([15])\n- **LSTM hidden state size**: varied over **50, 100, 200, 400** ([15])\n- **Shortcut connection type**: whether shortcut connections are **between hidden states** or **between max-pooling results** ([15])\n- **Number of training epochs** ([15])\n\nIt also states that hyperparameter tuning was done on development sets ([15]), but the specific explored hyperparameters are the four items above.",
+      "answer_b": "The paper says that the hyperparameter search space was defined, but the specific hyperparameters explored are **not listed in the provided evidence**. Evidence [1] only states: “We defined the following hyperparameter search space,” and evidence [2] says the best combination was found, but neither chunk names the actual hyperparameters. So the evidence is insufficient to answer exactly which hyperparameters were explored.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence says that the paper defined a hyperparameter search space and performed hyperparameter optimization, but it does **not specify which hyperparameters were explored** in the provided chunks. Chunk [24] states that optimization was done with Hyperopt and that three evaluations were run for each combination, but it does not list the actual hyperparameters. Chunk [1] only says a search space was defined, without details. Therefore, the specific hyperparameters explored are **insufficiently specified in the provided evidence**.",
+      "answer_b": "The paper says that the hyperparameter search space was defined, but the specific hyperparameters explored are **not listed in the provided evidence**. Evidence [1] only states: “We defined the following hyperparameter search space,” and evidence [2] says the best combination was found, but neither chunk names the actual hyperparameters. So the evidence is insufficient to answer exactly which hyperparameters were explored.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 30,
+      "ga_tokens": 1994,
+      "greedy_chunks": 29,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 32,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.6260535255074502,
+      "fitness_end": 0.6294969141483306,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 128,
+    "question": "how is diversity measured?",
+    "ground_truth": "average dissimilarity of all pairs of tags in the list of recommended tags",
+    "paper_title": "Evaluating Tag Recommendations for E-Book Annotation Using a Semantic Similarity Metric",
+    "ga_vs_greedy": {
+      "answer_a": "Diversity is measured using different metrics depending on the task, but the evidence explicitly defines it in several places as a form of dissimilarity or disagreement:\n\n- For attention heads, diversity is measured as “the overall disagreement between attention heads,” using a generalization of the Jensen-Shannon divergence [1].\n- For visual question answering, diversity is the “total measured answer diversity,” and the paper aims to capture “a large amount of answer diversity with little human effort” [5]. It also frames the problem as measuring “how much answer diversity arises” and “why do people disagree” [2], [9].\n- For recommendation tags, diversity is defined as “the average dissimilarity of all pairs of tags in the list of recommended tags” [17].\n- More generally, one paper notes that diversity/polarization can be captured by measures of “preference divergence” or the degree to which items within a cluster are similar and across clusters are dissimilar [3].\n\nSo, based on the evidence, diversity is measured as disagreement, divergence, or average pairwise dissimilarity, depending on the application [1], [3], [5], [17].",
+      "answer_b": "Diversity is measured in different ways depending on the paper, but the clearest definition in the evidence is:\n\n- **As disagreement/divergence among items or heads**, using a **generalization of the Jensen-Shannon divergence** for attention heads ([1]).\n- **As the number of all true answers collected per visual question**; larger values mean greater captured diversity ([3]).\n- **As average dissimilarity among all pairs** of recommended tags ([9]).\n- **As a ratio of observed number versus optimal number** for caption diversity ([15]).\n\nIf you mean the visual-question paper specifically, diversity is measured as **the number of all true answers collected per visual question** ([3]), and the paper also defines total diversity in terms of the sets of true answers and unique answers captured under different budget settings ([14]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Diversity is measured using different metrics depending on the task, but the evidence explicitly defines it in several places as a form of dissimilarity or disagreement:\n\n- For attention heads, diversity is measured as “the overall disagreement between attention heads,” using a generalization of the Jensen-Shannon divergence [1].\n- For visual question answering, diversity is the “total measured answer diversity,” and the paper aims to capture “a large amount of answer diversity with little human effort” [5]. It also frames the problem as measuring “how much answer diversity arises” and “why do people disagree” [2], [9].\n- For recommendation tags, diversity is defined as “the average dissimilarity of all pairs of tags in the list of recommended tags” [17].\n- More generally, one paper notes that diversity/polarization can be captured by measures of “preference divergence” or the degree to which items within a cluster are similar and across clusters are dissimilar [3].\n\nSo, based on the evidence, diversity is measured as disagreement, divergence, or average pairwise dissimilarity, depending on the application [1], [3], [5], [17].",
+      "answer_b": "Diversity is measured as the **overall disagreement between attention heads**, using **a generalization of the Jensen-Shannon divergence** ([1]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 2000,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5223801776766777,
+      "fitness_end": 0.5295915871858596,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 129,
+    "question": "Do the methods that work best on academic papers also work best on Wikipedia?",
+    "ground_truth": "Yes",
+    "paper_title": "A Joint Model for Multimodal Document Quality Assessment",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to answer this question directly.\n\nWhat the paper evidence does say is that Wikipedia quality assessment uses different criteria and datasets than other domains, and that Wikipedia articles are labeled by community quality classes such as FA, GA, B, C, Start, and Stub ([10]). It also notes that Wikipedia’s linguistic properties are “qualitatively different” from other user-generated content ([6]). However, none of the provided evidence compares methods on academic papers versus Wikipedia or states whether the best-performing methods on academic papers also perform best on Wikipedia.\n\nSo, based only on the provided evidence, we cannot conclude that the methods that work best on academic papers also work best on Wikipedia.",
+      "answer_b": "The evidence is **insufficient to answer this question directly**.\n\n- The paper on scientific summarization says that methods/evaluation approaches effective for **scientific articles** may not transfer well from **news articles**, noting that scientific articles are “much different than news articles” and that Rouge correlations are weak for scientific summarization ([3], [8]).\n- The Wikipedia-related evidence discusses **Wikipedia article quality assessment**, entity linking, and corpus processing, but it does **not compare** which methods work best on academic papers versus Wikipedia ([5], [10], [11], [12], [13]).\n\nSo, based only on the provided evidence, we **cannot conclude whether the methods that work best on academic papers also work best on Wikipedia**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Evidence is insufficient to answer this definitively.\n\nThe provided chunks mention methods applied to Wikipedia and academic-paper-related tasks, but they do not directly compare which methods “work best” on academic papers versus Wikipedia. For example, chunk [4] says automatic quality assessment is pertinent for both Wikipedia and academic paper assessment, but it does not state that the same method performs best in both settings. Chunk [13] discusses Wikipedia quality assessment results only, and chunk [2] discusses digitized archives broadly, not method performance comparisons.",
+      "answer_b": "The evidence is **insufficient to answer this question directly**.\n\n- The paper on scientific summarization says that methods/evaluation approaches effective for **scientific articles** may not transfer well from **news articles**, noting that scientific articles are “much different than news articles” and that Rouge correlations are weak for scientific summarization ([3], [8]).\n- The Wikipedia-related evidence discusses **Wikipedia article quality assessment**, entity linking, and corpus processing, but it does **not compare** which methods work best on academic papers versus Wikipedia ([5], [10], [11], [12], [13]).\n\nSo, based only on the provided evidence, we **cannot conclude whether the methods that work best on academic papers also work best on Wikipedia**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 13,
+      "ga_tokens": 1991,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5719646468758584,
+      "fitness_end": 0.596656334400177,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 130,
+    "question": "which non-english language had the best performance?",
+    "ground_truth": "Russian",
+    "paper_title": "Multilingual Sentiment Analysis: An RNN-Based Framework for Limited Data",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is **insufficient to determine a single “best-performing” non-English language overall** because the papers report performance on different tasks and metrics, not one shared benchmark.\n\nWhat can be said from the evidence:\n- **French** performed best among the non-English languages in one cross-lingual transfer setting: it achieved **50.3 LAS** without tuning the English encoder ([2]).\n- **Finnish** is mentioned as outperforming Estonian in multilingual lexical semantic similarity comparisons, but no exact “best overall” claim is given ([14]).\n- In multilingual inflection, **five out of seven languages** were best with the multilingual multi-tasking approach, but the evidence does not identify one overall best non-English language across all experiments ([15], [18]).\n\nSo, **there is not enough evidence to name one non-English language as the best overall**. If you mean the specific transfer experiment in [2], then **French** had the best performance among the non-English languages there.",
+      "answer_b": "The evidence is insufficient to determine a single “best-performing” non-English language overall, because the papers report performance on different tasks and metrics for different languages, not a direct cross-paper comparison.\n\nSome high-performing non-English cases mentioned are:\n- **French** in transfer syntax: 50.3 LAS in one setting ([3]).\n- **German** improved significantly with extra monolingual data in semantic role induction ([7]).\n- **Finnish** is discussed as a morphologically rich language, but no performance number is given ([1]).\n- **Latvian** and **Estonian** are described as morphologically complex, but no direct “best” result is stated ([8]).\n\nSo, **based only on the provided evidence, it cannot be concluded which non-English language had the best performance**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine a single “best-performing” non-English language overall, because the papers report performance on different tasks and metrics for different languages, not a direct cross-paper comparison.\n\nSome high-performing non-English cases mentioned are:\n- **French** in transfer syntax: 50.3 LAS in one setting ([3]).\n- **German** improved significantly with extra monolingual data in semantic role induction ([7]).\n- **Finnish** is discussed as a morphologically rich language, but no performance number is given ([1]).\n- **Latvian** and **Estonian** are described as morphologically complex, but no direct “best” result is stated ([8]).\n\nSo, **based only on the provided evidence, it cannot be concluded which non-English language had the best performance**.",
+      "answer_b": "The evidence is insufficient to determine a single “best-performing” non-English language overall.\n\nWhat the evidence does show:\n- French performs very well in one transfer setting: “French enjoys 50.3 LAS” in the English-to-foreign transfer study ([8]).\n- In multilingual speech translation, “Ru+Fr, Tr+Fr, Fa+Fr and Zh+Fr even have better CoefVar_MS than all individual languages,” but this is a stability metric, not a direct overall performance ranking ([19]).\n- In another study, English-German outperforms English-French in one copy setup, but that is about improvement, not absolute best non-English language overall ([16]).\n\nSo, based only on the provided evidence, the best-performing non-English language cannot be conclusively identified.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1993,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1960,
+      "fitness_start": 0.5611855328083037,
+      "fitness_end": 0.5666935458779335,
+      "generations": 22
+    }
+  },
+  {
+    "q_idx": 131,
+    "question": "What Named Entity Recognition dataset is used?",
+    "ground_truth": "Groningen Meaning Bank",
+    "paper_title": "Word2Vec: Optimal Hyper-Parameters and Their Impact on NLP Downstream Tasks",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that the Named Entity Recognition dataset used is a **corpus of 1,890 Sina Weibo messages** for Chinese social media text, split into **1,350 training**, **270 validation**, and **270 test** messages, with annotations for **person, organization, location, and geo-political entity** ([13]).  \n\nIf you meant a different paper’s NER dataset, the evidence is insufficient to identify it uniquely.",
+      "answer_b": "The evidence indicates that the Named Entity Recognition dataset used is the **English portion of the CoNLL 2003 dataset**, which provides named entity annotations on newswire data across four entity types: **PER, LOC, ORG, and MISC** [1].  \n\nAdditional evidence also mentions **CoNLL2003** as a standard NER dataset based on the Reuters RCV-1 news corpus with the same four entity types [10].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that the Named Entity Recognition dataset used is a **corpus of 1,890 Sina Weibo messages** for Chinese social media text, split into **1,350 training**, **270 validation**, and **270 test** messages, with annotations for **person, organization, location, and geo-political entity** ([13]).  \n\nIf you meant a different paper’s NER dataset, the evidence is insufficient to identify it uniquely.",
+      "answer_b": "The Named Entity Recognition dataset used is the **English portion of the CoNLL 2003 dataset**, which provides named entity annotations on newswire data across four entity types: **PER, LOC, ORG, and MISC** [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 2000,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5818645775318145,
+      "fitness_end": 0.5952795416116715,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 132,
+    "question": "Do they study numerical properties of their obtained vectors (such as orthogonality)?",
+    "ground_truth": "No",
+    "paper_title": "Paraphrase-Supervised Models of Compositionality",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper explicitly studies numerical properties of the obtained vectors/subspaces, including orthogonality-related structure.\n\n- In the word subspace method, similarity is measured using **canonical angles** between subspaces, computed via SVD of \\(Y_c^\\top Y_q\\) ([5]).\n- The paper discusses **orthogonal matrices** and singular vectors in the TF-weighted word subspace formulation ([13]).\n- It also analyzes the **eigenvalue distribution** of the subspace representation to assess whether the data is suitable for subspace modeling ([14], [19], [20]).\n- In the gated orthogonalization model, the method explicitly subtracts components to enforce **soft orthogonalization**, and the paper says this orthogonalization is used to model stay-on/never-look-back behavior ([17]).\n\nSo, based on the evidence, they do study numerical properties such as orthogonality and related subspace geometry ([5], [13], [14], [17], [19], [20]).",
+      "answer_b": "Yes, but only to a limited extent. The evidence shows they discuss **orthogonality** in the context of their method: in the gated orthogonalization section, they say the equation “subtracts the component” of one vector along another, that it enables “soft orthogonalization,” and that the model ensures one vector is “soft-orthogonal” to another ([8]). They also mention orthogonal matrices in the word subspace method, where the columns of matrices \\(A\\) and \\(B\\) are left- and right-singular vectors from an SVD ([12]), and that the term-document matrix is decomposed using SVD ([23]).\n\nHowever, the evidence is **insufficient** to conclude they systematically study broader numerical properties of their obtained vectors beyond these mentions.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes, but only for some of the cited works, and the evidence is limited.\n\n- **Orthogonality is explicitly studied in the gated orthogonalization model**: the paper says the method “subtracts the component” of one vector along another and uses a learned parameter to control “the degree of orthogonalization,” resulting in “soft-orthogonal” vectors ([13]).\n- **A related orthogonality-based vector property appears in another text classification method**, where the paper refers to “orthogonal matrices” and singular vectors in its TF-weighted word subspace formulation ([14]).\n\nHowever, **the evidence does not show that all of the papers study numerical properties of their obtained vectors**, and for many of the other chunks the vectors are used for similarity, classification, or embeddings without any explicit discussion of orthogonality or similar numerical properties ([1], [3], [5], [21], [23]).",
+      "answer_b": "Yes, but only to a limited extent. The evidence shows they discuss **orthogonality** in the context of their method: in the gated orthogonalization section, they say the equation “subtracts the component” of one vector along another, that it enables “soft orthogonalization,” and that the model ensures one vector is “soft-orthogonal” to another ([8]). They also mention orthogonal matrices in the word subspace method, where the columns of matrices \\(A\\) and \\(B\\) are left- and right-singular vectors from an SVD ([12]), and that the term-document matrix is decomposed using SVD ([23]).\n\nHowever, the evidence is **insufficient** to conclude they systematically study broader numerical properties of their obtained vectors beyond these mentions.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1992,
+      "greedy_chunks": 24,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.461469529569149,
+      "fitness_end": 0.4717370390892029,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 133,
+    "question": "How does Gaussian-masked directional multi-head attention works?",
+    "ground_truth": "Gaussian-masked directional attention can be described as a function to map queries and key-value pairs to the representation of input; Gaussian-masked directional attention expects to pay attention to the adjacent characters of each positions and cast the localness relationship between characters as a fix Gaussian weight for attention; Gaussian weight only relys on the distance between characters",
+    "paper_title": "Attention Is All You Need for Chinese Word Segmentation",
+    "ga_vs_greedy": {
+      "answer_a": "Gaussian-masked directional multi-head attention works by applying standard multi-head self-attention, but with an added Gaussian mask that biases attention toward nearby characters and encodes direction/localness information.\n\nSpecifically:\n- It uses multi-head attention with learned projection matrices \\(W_i^q, W_i^k, W_i^v\\) to form heads ([1], [19]).\n- Like scaled dot-product attention, it computes attention from queries, keys, and values ([2]).\n- Unlike standard attention, it is designed to focus on adjacent characters and model localness as a fixed Gaussian weight that depends only on the distance between characters ([3]).\n- The Gaussian weight is combined with the self-attention score matrix via a Hadamard product between the Gaussian weight matrix \\(G\\) and \\(QK^T\\) ([11]).\n- This Gaussian-masked attention makes long-distance character relationships weaker than adjacent ones ([20]).\n- The directional encoder variant is used to capture representations from different directions, improving localness and position information; one unidirectional encoder captures one particular direction ([4], [18]).\n\nSo, in short: it is multi-head self-attention modified by a distance-based Gaussian mask to emphasize nearby, direction-sensitive character relationships ([3], [11], [20]).",
+      "answer_b": "Gaussian-masked directional multi-head attention works by modifying standard multi-head self-attention so it emphasizes nearby characters and directional/local context.\n\n- It is based on multi-head attention, where queries, keys, and values are projected into multiple subspaces and combined across heads [1], [7], [8].\n- Unlike standard scaled dot-product attention, it applies a Gaussian mask so attention weights depend on the distance between characters, with adjacent characters receiving larger weights and long-distance character pairs receiving weaker weights [2], [14], [15].\n- The Gaussian weight is described as relying only on the distance between characters [2].\n- To combine this Gaussian weight with self-attention, the model takes the Hadamard product of the Gaussian weight matrix \\(G\\) and the score matrix \\(QK^T\\) [25].\n- The method is directional: separate forward and backward encoders use triangular masks so self-attention focuses on different directional weights, helping capture localness and position information [3], [26].\n- The goal is to improve Chinese word segmentation by better capturing adjacent-character importance and directional information [12], [15].\n\nIf you want, I can also summarize this in one sentence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Gaussian-masked directional multi-head attention works by applying standard multi-head self-attention, but with an added Gaussian mask that biases attention toward nearby characters and encodes direction/localness information.\n\nSpecifically:\n- It uses multi-head attention with learned projection matrices \\(W_i^q, W_i^k, W_i^v\\) to form heads ([1], [19]).\n- Like scaled dot-product attention, it computes attention from queries, keys, and values ([2]).\n- Unlike standard attention, it is designed to focus on adjacent characters and model localness as a fixed Gaussian weight that depends only on the distance between characters ([3]).\n- The Gaussian weight is combined with the self-attention score matrix via a Hadamard product between the Gaussian weight matrix \\(G\\) and \\(QK^T\\) ([11]).\n- This Gaussian-masked attention makes long-distance character relationships weaker than adjacent ones ([20]).\n- The directional encoder variant is used to capture representations from different directions, improving localness and position information; one unidirectional encoder captures one particular direction ([4], [18]).\n\nSo, in short: it is multi-head self-attention modified by a distance-based Gaussian mask to emphasize nearby, direction-sensitive character relationships ([3], [11], [20]).",
+      "answer_b": "Gaussian-masked directional multi-head attention works by combining standard multi-head self-attention with a Gaussian mask that biases attention toward nearby characters and weakens long-distance relationships.\n\nSpecifically:\n- It is described as similar to scaled dot-product attention, where queries, keys, and values are used to map input to representations, and attention weights are computed with a softmax over query-key scores ([7]).\n- A Gaussian weight matrix is applied by taking the Hadamard product of the Gaussian weight matrix \\(G\\) and the score matrix \\(QK^T\\) ([20]).\n- The Gaussian mask is based only on the distance between characters, so adjacent characters receive stronger attention while distant characters receive weaker attention ([13], [10]).\n- The model uses multi-head attention to capture information from different directional positions, and directional encoders can capture information from one particular direction ([15], [3]).\n- For forward and backward encoders, a triangular matrix mask is used so self-attention focuses on different weights in different directions ([25]).\n\nSo, in short: it is multi-head self-attention modified with a distance-based Gaussian mask and directional masking to emphasize local, adjacent-character information and directional context ([13], [20], [25]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1983,
+      "greedy_chunks": 27,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1982,
+      "fitness_start": 0.654242677986622,
+      "fitness_end": 0.6579343006014824,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 134,
+    "question": "what state of the art methods did they compare with?",
+    "ground_truth": "OpenNMT; PBMT-R; Hybrid; SBMT-SARI; Dress",
+    "paper_title": "Improving Neural Text Simplification Model with Simplified Corpora",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify the specific state-of-the-art methods they compared with. The only relevant evidence says they “adopt and re-implement three kinds of baselines” ([2]) and that they used the same judgment scores as the LiveQA Track ([27]), but it does not name the methods.",
+      "answer_b": "The evidence is insufficient to identify **which specific state-of-the-art methods** they compared with. The relevant chunks only say that they “compare” with baselines or state-of-the-art methods, but do not name them in the provided evidence ([2], [8], [11], [30], [24], [26]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify the specific state-of-the-art methods they compared with. The only relevant evidence says they “adopt and re-implement three kinds of baselines” ([2]) and that they used the same judgment scores as the LiveQA Track ([27]), but it does not name the methods.",
+      "answer_b": "The evidence is insufficient to identify the specific state-of-the-art methods they compared with. The relevant chunk only says, “We compare NCEL with the following state-of-the-art EL methods including three local models and three types of global models” but does not name them ([17]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1993,
+      "greedy_chunks": 39,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 42,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.514938685297966,
+      "fitness_end": 0.5387329503893852,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 135,
+    "question": "Do they report results only on English data?",
+    "ground_truth": "Yes",
+    "paper_title": "Creative GANs for generating poems, lyrics, and metaphors",
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows they report results on non-English data as well, not only English data. For example, the paper mentions Chinese-English, English-French, and English-Japanese experiments in one study ([9]), multilingual/cross-lingual datasets and languages such as German, French, Italian ([10]), Portuguese ([2]), Latvian, Estonian, Korean, Chinese, Japanese ([5], [6]), and Chinese NLP tasks ([17]). Some papers do note English-only evaluation for specific metrics or annotations, such as “for English” in [15] and English comments in [8], but overall the provided evidence is insufficient to conclude that results are only on English data.",
+      "answer_b": "No. The evidence shows results were reported on multiple languages, not only English.\n\n- In **X-Stance**, the paper discusses **cross-lingual performance** and says it increases when all questions are given in English, implying evaluation beyond English-only data ([1]).\n- In **Zero-shot Reading Comprehension**, results are explicitly reported for **English, Chinese, Japanese, Korean, and translated variants** such as En-XX and Zh-XX ([2], [17]).\n- In **A Bayesian Model of Multilingual Unsupervised Semantic Role Induction**, results are compared in **English and German** ([8], [10]).\n- In **Generating Descriptions from Structured Data**, results are summarized for **French, German, and English**, with English performing better but not being the only language reported ([14]).\n- In **Short Text Language Identification**, the results are for classifying text by its **specific language label**, again not English-only ([15]).\n\nSo, based on the evidence, they do **not** report results only on English data ([1], [2], [8], [10], [14], [15], [17]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence indicates they do **not** report results only on English data.\n\n- In **[10]**, the paper says the scores were computed on the **English CoNLL corpus** because error annotations were only available for English.\n- But in **[11]**, the paper explicitly discusses **Latvian**, **English-Estonian**, and translation **into English**, showing results on non-English data as well.\n- In **[21]**, the paper states the method supports **multiple languages within the same model**.\n- In **[18]**, the experiments are conducted on **Chinese NLP tasks**.\n\nSo the evidence shows results are reported on **more than just English data**.",
+      "answer_b": "No. The evidence shows they report results on non-English data as well, not only English data. For example, the paper mentions Chinese-English, English-French, and English-Japanese experiments in one study ([9]), multilingual/cross-lingual datasets and languages such as German, French, Italian ([10]), Portuguese ([2]), Latvian, Estonian, Korean, Chinese, Japanese ([5], [6]), and Chinese NLP tasks ([17]). Some papers do note English-only evaluation for specific metrics or annotations, such as “for English” in [15] and English comments in [8], but overall the provided evidence is insufficient to conclude that results are only on English data.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 26,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5749638348817826,
+      "fitness_end": 0.5880152434110641,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 136,
+    "question": "On what datasets are experiments performed?",
+    "ground_truth": "SQuAD",
+    "paper_title": "Improving Question Generation With to the Point Context",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is **insufficient to identify one specific dataset** for the question as written. The paper evidence shows that experiments were performed on **different datasets depending on the paper**:\n\n- **Wikipedia and arXiv** in the multimodal document quality assessment paper ([4]).\n- **Food.com recipes and user-recipe interactions** in the personalized recipes paper ([2]).\n- **BioASQ training data** in the biomedical QA paper ([11]).\n- **SNLI, MultiNLI, Quora, and Clinical-QE** in the question-entailment paper ([19]).\n- **MIMIC-III and PubMed** in the medical abbreviation disambiguation paper ([24]).\n- **Wikipedia medical articles** in the quality evaluation paper ([27], [3]).\n\nIf you meant a particular paper, please specify which one.",
+      "answer_b": "The experiments are performed on **three different datasets** in the paper, but the provided evidence does **not specify their names**. Evidence [43] only says: “We evaluated our models on 3 different datasets,” without listing them. So, **the specific datasets cannot be determined from the provided evidence**.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient to name one specific set of datasets**, because the paper evidence refers to **multiple different experiments across different papers**, each using different datasets.\n\nExamples from the evidence:\n- **Wikipedia medical articles dataset** in one experiment ([2])\n- **Shared-task train/dev data** for multilingual inflection ([8])\n- **Wikipedia and arXiv** for document quality assessment ([19])\n- **MRPC and QQP** for paraphrase identification ([30])\n- **SNLI, MultiNLI, Quora, Clinical-QE** for question-entailment experiments ([29])\n- **Food.com recipes and user-recipe interactions** for recipe generation ([20])\n\nSo, based on the provided evidence, experiments are performed on **various datasets depending on the study**, but there is **no single dataset answer** supported by all chunks.",
+      "answer_b": "The evidence is **insufficient to identify one specific dataset** for the question as written. The paper evidence shows that experiments were performed on **different datasets depending on the paper**:\n\n- **Wikipedia and arXiv** in the multimodal document quality assessment paper ([4]).\n- **Food.com recipes and user-recipe interactions** in the personalized recipes paper ([2]).\n- **BioASQ training data** in the biomedical QA paper ([11]).\n- **SNLI, MultiNLI, Quora, and Clinical-QE** in the question-entailment paper ([19]).\n- **MIMIC-III and PubMed** in the medical abbreviation disambiguation paper ([24]).\n- **Wikipedia medical articles** in the quality evaluation paper ([27], [3]).\n\nIf you meant a particular paper, please specify which one.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 2000,
+      "greedy_chunks": 43,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 37,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.6374578446149826,
+      "fitness_end": 0.6439532205462456,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 137,
+    "question": "How are weights dynamically adjusted?",
+    "ground_truth": "One can think $(1-p_{i1})$ as a weight associated with each example, which changes as training proceeds. The intuition of changing $p_{i1}$ to $(1-p_{i1}) p_{i1}$ is to push down the weight of easy examples. For easy examples whose probability are approaching 0 or 1, $(1-p_{i1}) p_{i1}$ makes the model attach significantly less focus to them. Figure FIGREF23 gives gives an explanation from the perspective in derivative: the derivative of $\\frac{(1-p)p}{1+(1-p)p}$ with respect to $p$ approaches 0 immediately after $p$ approaches 0, which means the model attends less to examples once they are correctly classified.",
+    "paper_title": "Dice Loss for Data-imbalanced NLP Tasks",
+    "ga_vs_greedy": {
+      "answer_a": "Weights are dynamically adjusted by **learning sample/example weights through gradient-based optimization**, so that the model updates the weights to improve validation performance. Specifically, the paper says the gradient is backpropagated to the weight parameters through the model parameters, and for data weighting “the update is to optimize the weights of training samples so that the model performs best on the validation set” [26]. It also states that example weights can be obtained by optimizing the weighted training loss jointly with model parameters [10], and that data weighting aims to “assign an importance weight to each training example” and “automate the process by learning the data weights” [8], [17].",
+      "answer_b": "Weights are dynamically adjusted by **learning them during training and updating them through gradient-based optimization/backpropagation**, rather than fixing them manually. Specifically, the paper says data weighting “assign[s] an importance weight to each training example” and “automate[s] the process by learning the data weights” ([10]); these weights are then used in a weighted update for the model ([12]). The gradient is backpropagated through the model to the weight parameters so that the weights are optimized to improve validation performance ([21]). The paper also notes that this learned weighting can be maintained throughout training instead of being re-estimated from scratch each iteration ([15]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Weights are dynamically adjusted by **learning sample/example weights through gradient-based optimization**, so that the model updates the weights to improve validation performance. Specifically, the paper says the gradient is backpropagated to the weight parameters through the model parameters, and for data weighting “the update is to optimize the weights of training samples so that the model performs best on the validation set” [26]. It also states that example weights can be obtained by optimizing the weighted training loss jointly with model parameters [10], and that data weighting aims to “assign an importance weight to each training example” and “automate the process by learning the data weights” [8], [17].",
+      "answer_b": "Weights are dynamically adjusted by making them depend on the training process or example difficulty rather than keeping them fixed. For example, in Dice Loss, the weight associated with each example changes as training proceeds, and easy examples are pushed down in weight so the model “attends less” to them once they are correctly classified [8]. Similarly, in learning data weights, each example has an associated weight \\(\\phi_i\\), and these weights are plugged into the weighted update for the model [30]. Evidence also shows that some methods compute weights at each time step, such as \\(\\alpha_{tj}\\) in FacTweet [19], or use learnable task-specific weights [25]. \n\nHowever, the provided evidence does not give one single universal rule for dynamic adjustment across all methods; it only shows that weights can be updated based on training progress, example importance, or time-step/state-specific computations [8, 19, 25, 30].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.25,
+      "n_gold": 4
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1993,
+      "greedy_chunks": 30,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 30,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5592061266303062,
+      "fitness_end": 0.5640321671962738,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 138,
+    "question": "What is the improvement in performance for Estonian in the NER task?",
+    "ground_truth": "5 percent points.",
+    "paper_title": "High Quality ELMo Embeddings for Seven Less-Resourced Languages",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine the improvement in performance for **Estonian in the NER task**.\n\n- The only Estonian-specific evidence mentions **Estonian** in a different context: “for Estonian: the Learner Language Corpus” in a grammatical error correction/style transfer paper, not NER ([2]).\n- The NER-related evidence provided reports improvements for other languages or tasks, but **does not give an Estonian NER result or improvement value** ([1], [3], [10], [11], [17]).\n\nSo, based on the provided evidence, the improvement in performance for Estonian in the NER task is **not stated**.",
+      "answer_b": "The evidence does **not** provide an improvement in performance for **Estonian** in the **NER task**. The only Estonian-related NER result shown is for a different paper’s **Grammatical Error Correction and Style Transfer** task, not NER ([14], [17]). The NER evidence provided discusses other languages/datasets such as Nepali, Chinese, English, and German, but not Estonian ([2], [3], [7], [12], [16], [21]). Therefore, the improvement for Estonian in NER is **insufficiently supported by the provided evidence**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not provide an Estonian NER performance improvement**. The only NER improvement mentioned is for **Nepali**, where the paper reports “relative improvement of upto 10%” ([1]). No Estonian NER result or improvement is given in the provided evidence, so the answer is **insufficient evidence**.",
+      "answer_b": "The evidence does **not** provide an improvement in performance for **Estonian** in the **NER task**. The only Estonian-related NER result shown is for a different paper’s **Grammatical Error Correction and Style Transfer** task, not NER ([14], [17]). The NER evidence provided discusses other languages/datasets such as Nepali, Chinese, English, and German, but not Estonian ([2], [3], [7], [12], [16], [21]). Therefore, the improvement for Estonian in NER is **insufficiently supported by the provided evidence**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1997,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5615714311599731,
+      "fitness_end": 0.569940835237503,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 139,
+    "question": "Which datasets are used?",
+    "ground_truth": "Reuters;  BBCSport; Polarity; Subjectivity; MPQA; IMDB; TREC; SST-1; SST-2; Yelp2013",
+    "paper_title": "Message Passing Attention Networks for Document Understanding",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says it evaluated the model on **two publicly available datasets** ([37]). However, the provided evidence does **not name those two datasets** in the excerpt, so the specific datasets used cannot be determined from the evidence alone ([37]).",
+      "answer_b": "The evidence is insufficient to identify a single specific answer. The paper mentions multiple datasets in different contexts, including:\n\n- BookTest / CBT NE and CN data [25]\n- Wikipedia and arXiv [19]\n- Several datasets for text classification [21]\n- Train/dev/test splits in a dialog dataset [16]\n- Other datasets such as NLI-PT [3], DSL 2015/2017 [15], and the Deepmine database [9]\n\nHowever, the question “Which datasets are used?” is too ambiguous, and the provided evidence does not specify which paper or experiment you are referring to.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single specific answer. The paper mentions multiple datasets in different contexts, including:\n\n- BookTest / CBT NE and CN data [25]\n- Wikipedia and arXiv [19]\n- Several datasets for text classification [21]\n- Train/dev/test splits in a dialog dataset [16]\n- Other datasets such as NLI-PT [3], DSL 2015/2017 [15], and the Deepmine database [9]\n\nHowever, the question “Which datasets are used?” is too ambiguous, and the provided evidence does not specify which paper or experiment you are referring to.",
+      "answer_b": "The paper says that **five datasets are used for the MRC task**: **SQuAD v1.1, SQuAD v2.0, BIBREF4, BIBREF6, and Quoref** [13].  \n\nEvidence is **insufficient** to identify what **BIBREF4** and **BIBREF6** specifically refer to from the provided chunks.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 11
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 1992,
+      "greedy_chunks": 37,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 34,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6093109518289566,
+      "fitness_end": 0.6172456547617913,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 140,
+    "question": "Which text embedding methodologies are used?",
+    "ground_truth": "Document to Vector (Doc2Vec)",
+    "paper_title": "From Free Text to Clusters of Content in Health Records: An Unsupervised Graph Partitioning Approach",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that the paper uses **word embeddings / distributed word representations** as the text embedding methodology, but the exact full set is not completely specified in the provided chunks.\n\nSpecific evidence:\n- **Word embeddings** are explicitly mentioned as used for the work in chunk **[1]**.\n- **Textual representations** are done using **n-grams and Word2vec** in chunk **[2]**.\n- A **standard embedding layer** that returns a matrix of word embeddings is described in chunk **[4]**.\n- **FastText** and **BERT-Base** are used as **document embeddings** in chunk **[10]**.\n- **GloVe** is used to locate vector space representations in chunk **[19]**.\n- Chunk **[22]** says the authors included **Word Embeddings** and used **three different embeddings**, but the specific three are not listed in the provided evidence.\n\nSo, based on the evidence, the methodologies used include **Word2Vec, FastText, BERT-based embeddings, GloVe, and general word embeddings/embedding layers**. However, **the evidence is insufficient to identify all three embeddings mentioned in chunk [22]**.",
+      "answer_b": "The evidence indicates that the text embedding methodologies used include:\n\n- **Word2vec** — mentioned as a common word embedding method in the introduction to one paper ([1]) and as a textual representation method in another ([16]).\n- **GloVe** — listed alongside Word2Vec as a commonly known embedding model ([10]) and also referenced as one of the embedding types considered in a study ([6]).\n- **ELMo embeddings** — the title of one paper is explicitly about “High Quality ELMo Embeddings” ([1], [8]).\n- **FastText** — used as a document embedding type in one study ([19]) and also referenced for grapheme-level initialization ([18]).\n- **BERT / BERT-Base, uncased** — used as a document embedding type ([19]) and discussed as part of sentence embedding methods ([13]).\n- **Skip-gram, CBOW, and GloVe word vectors** — explicitly compared as word vector types in one study ([6]).\n- **Word embeddings in general / standard embedding layer** — described as a standard embedding layer returning word embeddings ([21]) and as a general NLP representation method ([2], [10], [12]).\n\nIf you want, I can also separate these into **word embeddings**, **sentence/document embeddings**, and **contextual embeddings** based strictly on the evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that the text embedding methodologies used include:\n\n- **Word2vec** — mentioned as a common word embedding method in the introduction to one paper ([1]) and as a textual representation method in another ([16]).\n- **GloVe** — listed alongside Word2Vec as a commonly known embedding model ([10]) and also referenced as one of the embedding types considered in a study ([6]).\n- **ELMo embeddings** — the title of one paper is explicitly about “High Quality ELMo Embeddings” ([1], [8]).\n- **FastText** — used as a document embedding type in one study ([19]) and also referenced for grapheme-level initialization ([18]).\n- **BERT / BERT-Base, uncased** — used as a document embedding type ([19]) and discussed as part of sentence embedding methods ([13]).\n- **Skip-gram, CBOW, and GloVe word vectors** — explicitly compared as word vector types in one study ([6]).\n- **Word embeddings in general / standard embedding layer** — described as a standard embedding layer returning word embeddings ([21]) and as a general NLP representation method ([2], [10], [12]).\n\nIf you want, I can also separate these into **word embeddings**, **sentence/document embeddings**, and **contextual embeddings** based strictly on the evidence.",
+      "answer_b": "The paper uses several text embedding methodologies, including:\n\n- **Word embeddings** as a general text representation method ([1]).\n- **Word2vec** for textual representations ([4]).\n- **FastText** and **BERT-Base, uncased** as **document embeddings** ([13]).\n- **Doc2vec** as a document embedding baseline ([23]).\n- **ELMo contextual embeddings** ([18]).\n- **Sentence-BERT sentence embeddings** ([14], [17]).\n- **Crosslingual embeddings** for crosslingual clustering ([10]).\n- **Word and character embeddings**, plus extra handcrafted feature embeddings such as POS-tagging embeddings ([22]).\n- **Joint word and entity embeddings** in a knowledge/entity linking setting ([9]).\n- **Structured/group-specific embeddings** for grouped data ([6], [12]).\n\nEvidence is sufficient to list these methodologies, but the provided chunks do not indicate that this is an exhaustive set of all embedding methods used across the paper(s).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1998,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.6048689246177673,
+      "fitness_end": 0.6133408650755883,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 141,
+    "question": "Do they report results only on English dataset?",
+    "ground_truth": "No",
+    "paper_title": "Distilling Translations with Visual Awareness",
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows they report results on non-English datasets as well, not only English.\n\n- In **[15]**, the paper says they have training and testing sets in **English, Chinese, and Korean**, and explicitly describes the Chinese dataset (DRCD) and Korean dataset (KorQuAD), not just English.\n- In **[6]**, the dataset includes **Swiss Standard German, Swiss French, Swiss Italian**, and the questions are also translated into English.\n- In **[17]**, results are discussed for **Latvian**, **English-Estonian**, and translation into English versus Estonian/Latvian.\n\nSo the answer is **no** based on the provided evidence.",
+      "answer_b": "No. The evidence shows they report results on multiple languages/datasets, not only English.\n\n- In **[5]**, the paper says they used **two datasets for both Turkish and English**.\n- In **[6]**, they train on the **EP dataset** and test on the **CoNLL dataset**, with results in **both languages**.\n- In **[9]**, they explicitly evaluate on **English and Chinese**, and mention exceptions on **Korean**.\n- In **[11]**, they create a new test set annotated in **Spanish**, and also create **English** versions of it.\n\nSo the provided evidence is sufficient to say they do **not** report results only on an English dataset.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence shows they report results on non-English datasets as well. For example, one paper explicitly says the experiments were conducted on “Chinese NLP tasks” ([18]), another reports results for “translation from and into Latvian” and “into Estonian/Latvian” ([23]), and another uses datasets for both “Turkish and English” ([16]). Also, X-Stance includes Swiss German, Swiss French, Swiss Italian, and English translations ([13]). So the provided evidence is insufficient to support that they report results only on English datasets.",
+      "answer_b": "No. The evidence shows they report results on non-English datasets as well, not only English.\n\n- In **[15]**, the paper says they have training and testing sets in **English, Chinese, and Korean**, and explicitly describes the Chinese dataset (DRCD) and Korean dataset (KorQuAD), not just English.\n- In **[6]**, the dataset includes **Swiss Standard German, Swiss French, Swiss Italian**, and the questions are also translated into English.\n- In **[17]**, results are discussed for **Latvian**, **English-Estonian**, and translation into English versus Estonian/Latvian.\n\nSo the answer is **no** based on the provided evidence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1999,
+      "greedy_chunks": 16,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.5562803238630295,
+      "fitness_end": 0.5687932059168817,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 142,
+    "question": "What measures are used for evaluation?",
+    "ground_truth": "correct classification rate (CCR)",
+    "paper_title": "Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says it uses **three evaluation metrics** ([1]), but the specific metrics are **not named in the provided evidence**. So the evidence is **insufficient to identify which measures are used for evaluation**.",
+      "answer_b": "The evidence is insufficient to answer this question specifically. Several chunks mention evaluation in general, but none state what measures are used for the target paper. For example, some papers use precision/recall/F1 ([8], [11], [18], [19], [20]), BLEU and human evaluation metrics ([28]), or ROUGE/METEOR ([17]), but there is no evidence identifying the measures used in the paper asked about.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify a single universal set of evaluation measures across the papers. It mentions several different measures used in different studies, including:\n\n- **Precision, recall, and F1 score** ([7], [17], [26], [28])\n- **Micro-averaged precision, recall, and F1** ([7])\n- **Weighted average precision, recall, and F1** ([17])\n- **ROUGE and METEOR** ([25])\n- **Pearson’s r** ([26])\n- **Kappa coefficient** ([10])\n- **Human evaluation / human judgments** ([2], [6], [11], [16])\n\nIf you meant one specific paper, the evidence is insufficient to identify its evaluation measures without more context.",
+      "answer_b": "The paper says it uses **three evaluation metrics** ([1]), but the specific metrics are **not named in the provided evidence**. So the evidence is **insufficient to identify which measures are used for evaluation**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1991,
+      "greedy_chunks": 30,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.620119708776474,
+      "fitness_end": 0.6266061395406723,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 143,
+    "question": "Did they use a crowdsourcing platform?",
+    "ground_truth": "No",
+    "paper_title": "Multi-class Hierarchical Question Classification for Multiple Choice Science Exams",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says they used a crowdsourcing platform for data collection: CrowdFlower in one paper ([2]) and Amazon Mechanical Turk in another ([6], [14], [19]). Specifically, [2] states, “we used the crowdsourcing platform CrowdFlower (CF) for our data collection,” and [6] says, “We use the Amazon Mechanical Turk platform,” while [14] and [19] also mention AMT workers.",
+      "answer_b": "Yes. The paper states that they “used the crowdsourcing platform CrowdFlower (CF) for our data collection” [2].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper states that they “used the crowdsourcing platform CrowdFlower (CF) for our data collection” [2].",
+      "answer_b": "Yes. The paper states that they used a crowdsourcing platform for data collection: “we used the crowdsourcing platform CrowdFlower (CF) for our data collection” [9].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1984,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.4743225991725921,
+      "fitness_end": 0.5372770503163338,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 144,
+    "question": "How do they compare lexicons?",
+    "ground_truth": "Human evaluators were asked to evaluate on a scale from 1 to 5 the validity of the lexicon annotations made by the experts and crowd contributors.",
+    "paper_title": "Crowdsourcing for Beyond Polarity Sentiment Analysis A Pure Emotion Lexicon",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to answer how they compare lexicons.\n\nThe provided chunks mention several ways lexicons are used or evaluated, but none directly explain a comparison method between lexicons in general. The closest relevant evidence is:\n\n- Chunk [11]: lexicons are compared by adding each lexicon individually and keeping only those that improve performance.\n- Chunk [10]: crowd evaluations are compared to expert linguists.\n- Chunk [12]: lexicon matching links words from text to external resources.\n\nHowever, none of these explicitly describe a general lexicon-to-lexicon comparison procedure.",
+      "answer_b": "The evidence does not say that they directly compare lexicons in a specific experimental way. It only states that the paper creates a multilingual lexical semantic similarity dataset and that this dataset is used as the main source for equivalent datasets in other languages [12]. It also notes that semantic typology examines how languages differ in lexicalization patterns, including granularity, boundary location, and grouping/dissection [1], and that cross-linguistic similarity scores can show both stable and language-specific differences [10]. However, there is no explicit description of a method for “comparing lexicons” in the provided evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to answer how they compare lexicons. The provided chunks mention lexicons and related resources, but none explicitly describe a method for comparing lexicons in the context of the question.",
+      "answer_b": "The evidence is insufficient to answer how they compare lexicons.\n\nThe provided chunks mention several ways lexicons are used or evaluated, but none directly explain a comparison method between lexicons in general. The closest relevant evidence is:\n\n- Chunk [11]: lexicons are compared by adding each lexicon individually and keeping only those that improve performance.\n- Chunk [10]: crowd evaluations are compared to expert linguists.\n- Chunk [12]: lexicon matching links words from text to external resources.\n\nHowever, none of these explicitly describe a general lexicon-to-lexicon comparison procedure.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 2000,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 13,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6147295281291008,
+      "fitness_end": 0.6193628177046776,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 145,
+    "question": "How much training data from the non-English language is used by the system?",
+    "ground_truth": "No data. Pretrained model is used.",
+    "paper_title": "From English To Foreign Languages: Transferring Pre-trained Language Models",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine **how much training data from the non-English language** the system uses. The closest relevant evidence says the models were trained on **“all 311 languages in the Wiktionary training corpus”** ([13]) and that one setup used **“10,000 words per language”** with **“maximum number of training words for any language is 9000”** after validation split ([1]), but it does **not specify the amount for the particular non-English language in question**.",
+      "answer_b": "The evidence is insufficient to determine a single amount for “the system” because multiple papers describe different systems and training setups. However, one relevant example states that for training, the system used **“the pseudotext and translations of 50 calls”** and that **“in either case, the oracle has about 38k Spanish tokens to train on”** ([3]). Another paper says the training corpus was limited to **10,000 words per language**, with **9,000 training words maximum per language** after validation split ([1]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine how much training data from the non-English language is used by the system.\n\nThe only relevant training-data detail says the system was “trained on data in all 311 languages in the Wiktionary training corpus” ([22]), and another chunk says they limited training to “10,000 words per language” with “maximum number of training words for any language is 9000” after validation split ([1]). However, the question asks specifically how much training data from the non-English language is used by “the system,” and the evidence does not identify which non-English language or provide a single exact amount for that language beyond the per-language cap.",
+      "answer_b": "The evidence is insufficient to determine a single amount for “the system” because multiple papers describe different systems and training setups. However, one relevant example states that for training, the system used **“the pseudotext and translations of 50 calls”** and that **“in either case, the oracle has about 38k Spanish tokens to train on”** ([3]). Another paper says the training corpus was limited to **10,000 words per language**, with **9,000 training words maximum per language** after validation split ([1]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 17,
+      "ga_tokens": 1996,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5340602681040764,
+      "fitness_end": 0.5418993592262268,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 146,
+    "question": "what levels of document preprocessing are looked at?",
+    "ground_truth": "Level 1, Level 2 and Level 3.",
+    "paper_title": "How Document Pre-processing affects Keyphrase Extraction Performance",
+    "ga_vs_greedy": {
+      "answer_a": "The paper looks at **three increasingly sophisticated levels of document preprocessing** ([2]). It also refers to **four levels of preprocessing used in the study** that were made available to the community ([3]), but the evidence provided does **not name or describe the specific levels**.",
+      "answer_b": "The paper looks at **four levels of document preprocessing**. Evidence [23] says: “we make the **four levels of preprocessing** used in this study available for the community.” Evidence [8] also refers to performance “along with the **level of preprocessing**,” and [15] mentions “this **leveled preprocessing**,” but the specific four levels are **not named in the provided evidence**, so the exact levels cannot be identified from these chunks alone.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper looks at **four levels of document preprocessing**. Evidence [23] says: “we make the **four levels of preprocessing** used in this study available for the community.” Evidence [8] also refers to performance “along with the **level of preprocessing**,” and [15] mentions “this **leveled preprocessing**,” but the specific four levels are **not named in the provided evidence**, so the exact levels cannot be identified from these chunks alone.",
+      "answer_b": "The paper looks at **three increasingly sophisticated levels of document preprocessing** for keyphrase extraction performance, but the provided evidence does **not specify what those three levels are**. Evidence chunk **[6]** states: “we concentrate our effort on re-assessing keyphrase extraction performance on **three increasingly sophisticated levels of document preprocessing** described below.” Evidence chunk **[17]** also emphasizes that preprocessing was important and that some results were not reproducible, but it does not list the levels. So, **insufficient evidence to name the specific levels**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.5,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 1998,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 31,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5506756886839868,
+      "fitness_end": 0.5635232418775558,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 147,
+    "question": "What baseline is used?",
+    "ground_truth": " Wang et al. BIBREF21; paper by BIBREF33 in which they used maximum entropy classifier with bag of words model to classify various emotional datasets",
+    "paper_title": "Emotion Detection in Text: Focusing on Latent Representation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single baseline. The paper excerpt only says that “we evaluate two types of baselines” ([29]) and, in other places, mentions various different baseline models across different papers/tasks, but it does not specify which one is being asked about.",
+      "answer_b": "The evidence is insufficient to identify a single baseline used. The provided chunks only say that the authors “compare with the following baselines” or similar, but they do not specify which baseline in the question’s context. For example, several papers mention baselines generally ([1], [2], [3], [8], [10], [12], [13], [15], [30]), but no specific baseline is named in the question itself.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single specific baseline from the provided chunks. The paper excerpts only say “We use the following baselines” for Dice Loss experiments, but do not list them in the provided evidence ([1], [37]).",
+      "answer_b": "The evidence is insufficient to identify a single baseline. The paper excerpt only says that “we evaluate two types of baselines” ([29]) and, in other places, mentions various different baseline models across different papers/tasks, but it does not specify which one is being asked about.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 29,
+      "ga_tokens": 1999,
+      "greedy_chunks": 40,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 37,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.58551886677742,
+      "fitness_end": 0.6015428870916366,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 148,
+    "question": "what datasets were used?",
+    "ground_truth": "MIMIC-III",
+    "paper_title": "Extractive Summarization of EHR Discharge Notes",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a specific set of datasets used in the paper. The only direct mention is that “two WSD datasets” were used for evaluation, but the dataset names are not provided in the evidence chunk [28].",
+      "answer_b": "The evidence is insufficient to identify the datasets used. The paper excerpt only says, “We evaluated our models on 3 different datasets” but does not name them in the provided evidence chunk [35].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a specific set of datasets used in the paper. The only direct mention is that “two WSD datasets” were used for evaluation, but the dataset names are not provided in the evidence chunk [28].",
+      "answer_b": "The paper used **two datasets** for evaluation: **one for Turkish and one for English**. The evidence does not name the datasets specifically, only that “we utilised two datasets for both Turkish and English” [37].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 29,
+      "ga_tokens": 2000,
+      "greedy_chunks": 35,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 37,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5814752608537673,
+      "fitness_end": 0.594264543056488,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 149,
+    "question": "How did they analyze which topics, dialects and gender are most associated with tweets?",
+    "ground_truth": "ascertain the distribution of: types of offensive language, genres where it is used, the dialects used, and the gender of users using such language",
+    "paper_title": "Arabic Offensive Language on Twitter: Analysis and Experiments",
+    "ga_vs_greedy": {
+      "answer_a": "They analyzed the annotated tweets by examining the distribution of offensive language across **topics, dialects, and user gender**. Specifically, they reported that **sports and politics** were the most dominant topics for offensive language, including vulgar and hate speech; they compared offensive tweets across **MSA and four dialects** (Egyptian, Levantine, Maghrebi, Gulf); and they examined the **gender of authors**, finding that the vast majority of offensive tweets were written by males [3]. They also stated that their goal was to ascertain the distribution of “types of offensive language, genres where it is used, the dialects used, and the gender of users using such language” [1].",
+      "answer_b": "They analyzed the annotated tweets by examining the distribution of:\n- **topics/genres** associated with offensive tweets,\n- **dialects** used,\n- and **gender** of the authors.  \n\nSpecifically, the paper says they wanted to ascertain the distribution of “types of offensive language, genres where it is used, the dialects used, and the gender of users using such language” [1]. It then reports that **sports and politics** were the most dominant topics for offensive language, **EGY and GLF** were the most common dialects, and **males** authored the vast majority of offensive tweets [9].\n\nEvidence is sufficient for this answer.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They analyzed the annotated tweets by examining the distribution of **types of offensive language, genres where it is used, the dialects used, and the gender of users using such language** ([1]). However, the provided evidence does **not** specify the exact method used to determine which topics, dialects, and gender were most associated with the tweets beyond this distributional analysis ([1]).",
+      "answer_b": "They analyzed the annotated tweets by examining the distribution of:\n- **topics/genres** associated with offensive tweets,\n- **dialects** used,\n- and **gender** of the authors.  \n\nSpecifically, the paper says they wanted to ascertain the distribution of “types of offensive language, genres where it is used, the dialects used, and the gender of users using such language” [1]. It then reports that **sports and politics** were the most dominant topics for offensive language, **EGY and GLF** were the most common dialects, and **males** authored the vast majority of offensive tweets [9].\n\nEvidence is sufficient for this answer.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.5,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1995,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6268661320209503,
+      "fitness_end": 0.6391784444451332,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 150,
+    "question": "In what 8 languages is PolyResponse engine used for restourant search and booking system?",
+    "ground_truth": "English, German, Spanish, Mandarin, Polish, Russian, Korean and Serbian",
+    "paper_title": "PolyResponse: A Rank-based Approach to Task-Oriented Dialogue with Application in Restaurant Search and Booking",
+    "ga_vs_greedy": {
+      "answer_a": "PolyResponse is used for restaurant search and booking in 8 languages: English, German, Spanish, Mandarin, Polish, Russian, Korean, and Serbian [1], [3].",
+      "answer_b": "PolyResponse is used for restaurant search and booking in 8 languages: **English, German, Spanish, Mandarin, Polish, Russian, Korean, and Serbian** ([1], [2], [4]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "PolyResponse is used for restaurant search and booking in 8 languages: **English, German, Spanish, Mandarin, Polish, Russian, Korean, and Serbian** ([1], [2], [4]).",
+      "answer_b": "PolyResponse is used for restaurant search and booking in these 8 languages: **English, German, Spanish, Mandarin, Polish, Russian, Korean, and Serbian** [1, 18].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 12,
+      "ga_tokens": 1994,
+      "greedy_chunks": 13,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.5880245104432106,
+      "fitness_end": 0.588024528324604,
+      "generations": 21
+    }
+  }
+]

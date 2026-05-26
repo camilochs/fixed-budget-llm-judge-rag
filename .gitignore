@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+
+# PDFs are not redistributed; rebuild with scripts/fetch_pdfs.py
+data/pdfs/
+data/pdfs_v3/

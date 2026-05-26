@@ -1,0 +1,2 @@
+data/embeddings_*.npz filter=lfs diff=lfs merge=lfs -text
+data/corpus_*_chunks.jsonl filter=lfs diff=lfs merge=lfs -text

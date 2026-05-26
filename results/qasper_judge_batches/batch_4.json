@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 76,
+    "question": "What type of neural model was used?",
+    "ground_truth": "CNN; BERT",
+    "paper_title": "Question Answering for Privacy Policies: Combining Computational and Legal Perspectives",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single specific neural model type. The provided chunks mention several different neural models across different papers, including RNN/LSTM, CNN, transformer-based architectures, pointer-generator networks, and hierarchical LSTM models, but no single “used” model is specified in the question context.\n\nRelevant evidence:\n- RNN/LSTM: [18], [22]\n- Transformer-based variants: [3]\n- Pointer-generator network: [8]\n- CNN/RNN combination: [20]\n\nSo, based only on the provided evidence, I cannot determine one exact neural model type.",
+      "answer_b": "The evidence indicates that **an LSTM-based recurrent neural network** was used. In particular, the paper says the model “uses a long short-term memory (LSTM) network, a variant of a recurrent neural network” to encode patterns [14], and another related model also “feed[s] each pattern … into an LSTM” [24]. Evidence is insufficient to identify any other specific neural model beyond this LSTM/RNN description.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single specific neural model type. The provided chunks mention several different neural models across different papers, including RNN/LSTM, CNN, transformer-based architectures, pointer-generator networks, and hierarchical LSTM models, but no single “used” model is specified in the question context.\n\nRelevant evidence:\n- RNN/LSTM: [18], [22]\n- Transformer-based variants: [3]\n- Pointer-generator network: [8]\n- CNN/RNN combination: [20]\n\nSo, based only on the provided evidence, I cannot determine one exact neural model type.",
+      "answer_b": "The evidence is insufficient to determine a single specific neural model type. The provided chunks mention several different neural models used across different papers, including an LSTM-based encoder for image sequences [3], RNN-based NMT [8], Transformer/Transformer-XL variants [9], and other architectures such as CNNs and feed-forward networks [26], [23]. No single chunk identifies one unique “neural model” in the question context.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1994,
+      "greedy_chunks": 27,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.49971399903297425,
+      "fitness_end": 0.5215091988444328,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 77,
+    "question": "What metric is used for evaluation?",
+    "ground_truth": "Precision, recall, F1, accuracy",
+    "paper_title": "Multilingual Clustering of Streaming News",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single metric used for evaluation. Several different papers in the evidence use different metrics, including BLEU, ROUGE, METEOR, precision/recall/F1, accuracy, and human evaluation measures ([7], [12], [14], [17], [26], [28]). The closest direct match to a generic “metric used for evaluation” is not specified in chunk [32], which only says “we evaluate performance of models with:” but does not list the metric.",
+      "answer_b": "The evidence is insufficient to identify a single metric used for evaluation across the paper set. The provided chunks mention many different evaluation metrics depending on the task, including ROUGE/METEOR ([17]), BLEU and human adequacy/fluency/ranking ([15]), precision/recall/F1 ([6], [12], [23]), EMD ([16]), WER ([7]), and others. No one metric is stated as the universal evaluation metric in the evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single metric used for evaluation across the paper set. The provided chunks mention many different evaluation metrics depending on the task, including ROUGE/METEOR ([17]), BLEU and human adequacy/fluency/ranking ([15]), precision/recall/F1 ([6], [12], [23]), EMD ([16]), WER ([7]), and others. No one metric is stated as the universal evaluation metric in the evidence.",
+      "answer_b": "The evidence is insufficient to identify a single metric used for evaluation. The only direct statement about evaluation metrics is in chunk [1], which says: “We use the following three evaluation metrics,” but it does not name them in the provided evidence. Other chunks mention various metrics in different papers (e.g., precision/recall/F1 in [4], [8], [12], BLEU in [13], EMD in [20]), but none are clearly tied to the question’s target paper.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1995,
+      "greedy_chunks": 32,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6328899189829826,
+      "fitness_end": 0.6435047924518585,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 78,
+    "question": "What is the baseline?",
+    "ground_truth": "QA PGNet; Multi-decoder QA PGNet with lookup table embedding",
+    "paper_title": "Medication Regimen Extraction From Clinical Conversations",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single specific baseline. Several chunks only say that the authors “use the following baselines” or “compare with the following baselines” without naming them ([1], [2], [3], [4], [8], [10], [12], [13], [14], [21], [28]). One chunk does define a baseline in a specific task: a “sliding window approach” that represents text and answers with averaged word embeddings and selects the answer with the lowest cosine distance to a text window ([9]). Another chunk defines a “global majority class baseline” and a “target-wise majority class baseline” for stance detection ([16]). \n\nSo, based on the provided evidence, there is no single baseline answer; the baseline depends on the paper/task, and the evidence does not specify which one is being asked about.",
+      "answer_b": "The evidence is insufficient to identify a single baseline, because the provided paper excerpts mention many different baseline models across different tasks and papers. For example:\n\n- A “simple logistic regression classifier with default parameters” using sentence length as the only feature is the baseline for the SLC task in one paper ([10]).\n- A “word matching baseline” is used in MCScript ([12]).\n- A “sliding window approach” is another baseline in MCScript ([17]).\n- In another paper, the baseline is “Segmenter$_{\\mu}$,” which relies solely on a list of discursive markers ([27]).\n\nSo, without knowing which paper/task you mean, the baseline cannot be uniquely determined from the evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not identify a single, specific baseline for the question as asked. It only shows that multiple papers define different baselines in different ways, for example:\n\n- a **majority class baseline** in X-Stance, where the most frequent class is predicted ([4], [7])\n- a **sentence-length logistic regression baseline** in propaganda detection ([16])\n- a **random baseline** in propaganda detection ([26])\n- a **lexical-features baseline** in argumentation mining ([39])\n\nSo, **evidence is insufficient to determine one unique “baseline”**.",
+      "answer_b": "The evidence is insufficient to identify a single baseline, because the provided paper excerpts mention many different baseline models across different tasks and papers. For example:\n\n- A “simple logistic regression classifier with default parameters” using sentence length as the only feature is the baseline for the SLC task in one paper ([10]).\n- A “word matching baseline” is used in MCScript ([12]).\n- A “sliding window approach” is another baseline in MCScript ([17]).\n- In another paper, the baseline is “Segmenter$_{\\mu}$,” which relies solely on a list of discursive markers ([27]).\n\nSo, without knowing which paper/task you mean, the baseline cannot be uniquely determined from the evidence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 27,
+      "ga_tokens": 1997,
+      "greedy_chunks": 44,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 39,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5956548184156418,
+      "fitness_end": 0.6168114945292473,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 79,
+    "question": "what are the state-of-the-art models?",
+    "ground_truth": "SVM with lexical features in accordance with previous works BIBREF16 , BIBREF17 , BIBREF1 , BIBREF15 , BIBREF4; attention-based method BIBREF3 and other methods we deem important; some off-the-shelf RC models, including r-net BIBREF5 and AoA BIBREF6 , which are the leading models on SQuAD leaderboard",
+    "paper_title": "Automatic Judgment Prediction via Legal Reading Comprehension",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify a specific list of “state-of-the-art models” in general. It only says that some papers compare against or use state-of-the-art models, but the actual model names are not provided in the evidence chunks.\n\nRelevant evidence:\n- [1] says jiant should make “implementations of state-of-the-art models” available, but does not name them.\n- [6] says the paper compares with “state-of-art generative models,” but does not specify which ones.\n- [14] says NCEL is compared with “state-of-the-art EL methods,” but again no model names are given.\n- [19] says the model is evaluated with “state-of-the-art models,” but no names are listed.\n\nSo, based only on the provided evidence, the state-of-the-art models cannot be determined.",
+      "answer_b": "The evidence does not specify **which** models are the state-of-the-art models in general. It only mentions that some papers compare against or provide access to “state-of-the-art models” or “best performing models,” without naming them explicitly.\n\nRelevant evidence:\n- [1] says jiant should make implementations of “state-of-the-art models” available.\n- [9] mentions “ensembles of state-of-the-art models.”\n- [16] says the model is evaluated against “state-of-the-art models.”\n- [18] says NCEL is compared with “state-of-the-art EL methods.”\n- [21] compares against “all baselines.”\n- [34] mentions comparisons between “state-of-the-art models.”\n\nSo, **insufficient evidence** to list the actual state-of-the-art models.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify **which** models are the state-of-the-art models in general. It only mentions that some papers compare against or provide access to “state-of-the-art models” or “best performing models,” without naming them explicitly.\n\nRelevant evidence:\n- [1] says jiant should make implementations of “state-of-the-art models” available.\n- [9] mentions “ensembles of state-of-the-art models.”\n- [16] says the model is evaluated against “state-of-the-art models.”\n- [18] says NCEL is compared with “state-of-the-art EL methods.”\n- [21] compares against “all baselines.”\n- [34] mentions comparisons between “state-of-the-art models.”\n\nSo, **insufficient evidence** to list the actual state-of-the-art models.",
+      "answer_b": "The evidence does not identify a single specific set of “state-of-the-art models.” It only says that some papers compare against or make available state-of-the-art models, for example:\n\n- jiant aims to make “implementations of state-of-the-art models available for experimentation” [1].\n- One paper says it compares its model with “state-of-art generative models” [6].\n- Another says it compares against “the current state-of-the-art” [7].\n- Several papers mention “state-of-the-art baseline models” or “state-of-the-art EL methods” [20, 22].\n\nHowever, the provided evidence does not list which models are state-of-the-art. So the answer is insufficiently specified by the evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 5
+    },
+    "meta": {
+      "ga_chunks": 43,
+      "ga_tokens": 2000,
+      "greedy_chunks": 51,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 38,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5820229575037956,
+      "fitness_end": 0.5884820699691772,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 80,
+    "question": "What are the three steps to feature elimination?",
+    "ground_truth": "Reduction; Selection; Rank",
+    "paper_title": "Feature Studies to Inform the Classification of Depressive Symptoms from Twitter Data for Population Health",
+    "ga_vs_greedy": {
+      "answer_a": "The paper describes a **three-tiered feature elimination approach** ([1]):\n\n1. **Remove features that occur only once in the full dataset** — this reduced the initial matrix from almost 17,000 features to 5,761 ([6]).  \n2. **Apply Chi-Square feature selection** to rank the remaining features ([6]).  \n3. **Evaluate top-ranked feature subsets at cumulative 5% intervals** using an SVM with linear kernel and stratified 5-fold cross validation ([6]).\n\nEvidence is sufficient from chunks **[1]** and **[6]**.",
+      "answer_b": "The paper says feature elimination is done in a **three-tiered feature elimination approach** ([1]), but the provided evidence does **not specify the three steps themselves**. It only gives examples of elimination criteria such as removing features that occur less than twice ([5]) or only once ([7]). So, **the three steps are insufficiently specified in the evidence provided**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not** specify the three steps of the feature elimination approach. It only says that the authors used a “three-tiered feature elimination approach” and that feature elimination is often used to remove irrelevant/noisy features, improve classifier performance, and reduce training/run times, but it does **not list the three steps themselves** ([1]). So the answer is **insufficient evidence**.",
+      "answer_b": "The paper says feature elimination is done in a **three-tiered feature elimination approach** ([1]), but the provided evidence does **not specify the three steps themselves**. It only gives examples of elimination criteria such as removing features that occur less than twice ([5]) or only once ([7]). So, **the three steps are insufficiently specified in the evidence provided**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.5,
+      "greedy": 0.5,
+      "mmr": 0.25,
+      "n_gold": 4
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1992,
+      "greedy_chunks": 33,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5912498503923416,
+      "fitness_end": 0.6007956311106681,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 81,
+    "question": "what phenomena do they mention is hard to capture?",
+    "ground_truth": "Four discourse phenomena - deixis, lexical cohesion, VP ellipsis, and ellipsis which affects NP inflection.",
+    "paper_title": "Context-Aware Monolingual Repair for Neural Machine Translation",
+    "ga_vs_greedy": {
+      "answer_a": "They say it is hard to capture the **linguistic signals underpinning different forms of dehumanization**, especially because the signals for **animalistic** versus **mechanistic** dehumanization could differ substantially ([2]). They also note that their framework could be expanded to include other dehumanization processes like **psychological distancing, essentialism, and denial of subjectivity**, implying these are not yet well captured ([2]).",
+      "answer_b": "They mention that **“the why of the situation”** is hard to capture in image descriptions, i.e., explaining the reason behind what is happening. In the Flickr30K paper, they note that annotations often focus on explaining why something is happening, but say it is **“beyond the scope of this paper to test whether or not the Flickr30K data suffers from the SEB”** (Stereotypic Explanatory Bias) [1]. They also say that descriptions can contain information that **“cannot come from the image alone”** [18], which suggests capturing such unwarranted inferences is difficult.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They mention that **“the why of the situation”** is hard to capture in image descriptions, i.e., explaining the reason behind what is happening. In the Flickr30K paper, they note that annotations often focus on explaining why something is happening, but say it is **“beyond the scope of this paper to test whether or not the Flickr30K data suffers from the SEB”** (Stereotypic Explanatory Bias) [1]. They also say that descriptions can contain information that **“cannot come from the image alone”** [18], which suggests capturing such unwarranted inferences is difficult.",
+      "answer_b": "They mention that it is hard to capture whether the Flickr30K data suffers from **stereotypic explanatory bias (SEB)**, because “it is beyond the scope of this paper to test whether or not the Flickr30K data suffers from the SEB” ([1]). They also note that illusions are generally viewed as isolated examples and “far from the instances encountered in everyday life,” but this is about auditory illusions, not the hard-to-capture phenomenon in the question ([29]).  \n\nSo, based on the evidence, the hard-to-capture phenomenon is **stereotypic explanatory bias in the Flickr30K dataset** ([1]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 2000,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 34,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.4915989637374878,
+      "fitness_end": 0.4977575592696667,
+      "generations": 23
+    }
+  },
+  {
+    "q_idx": 82,
+    "question": "What types of online harassment are studied?",
+    "ground_truth": "indirect harassment, sexual and physical harassment",
+    "paper_title": "Attention-based method for categorizing different types of online harassment language",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence shows that the paper(s) study several types of online harassment, including:\n\n- **Sexism / sexist tweets** and related subtypes such as **hostile sexism** and **benevolent sexism** ([1], [5])\n- **Racism / racist tweets** ([5], [7])\n- More specific sexist-harassment categories: **indirect harassment, information threat, sexual harassment, and physical harassment** ([5])\n- Broader forms of antisocial online behavior such as **harassment, cyberbullying, aggression, abusive language, bullying, trolling, hate speech, toxic/offensive language** ([2], [6], [8], [10], [11], [12])\n\nEvidence is **insufficient** to say that one single paper studies all of these in the same way; rather, the provided chunks show that different papers study different types of online harassment ([1], [5], [8], [11]).",
+      "answer_b": "The paper evidence shows several types of online harassment studied, including:\n\n- **Sexism and racism**: one paper notes prior work collected hateful tweets categorized as “sexist, racist or neither” [5].\n- **Hostile and benevolent sexism**: another study proposed these two sexism categories [5].\n- **Indirect harassment, information threat, sexual harassment, and physical harassment**: these were proposed as more specific categories of sexist/online harassment language [5].\n- **Cyberbullying**: studied as a significant social media phenomenon and defined as hurting or embarrassing another person via internet/devices [4, 12].\n- **Harassment / general aggression / antisocial behavior**: online antisocial behavior is described as including harassment, cyberbullying, and general aggression [3].\n- **Insults and threats targeted at individuals**: these are identified as individual-targeted offensive posts and are often defined as cyberbullying [7].\n- **Untargeted profanity / swearing**: offensive language that is non-targeted profanity and swearing is also studied [6, 11].\n- **Offensive tweets / offensive language**: described as explicit or implicit insults or attacks against other people, or inappropriate language [14].\n\nEvidence is **insufficient** to say these are the only types studied, but these are the types explicitly mentioned in the provided chunks.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper evidence shows several types of online harassment studied, including:\n\n- **Sexism and racism**: one paper notes prior work collected hateful tweets categorized as “sexist, racist or neither” [5].\n- **Hostile and benevolent sexism**: another study proposed these two sexism categories [5].\n- **Indirect harassment, information threat, sexual harassment, and physical harassment**: these were proposed as more specific categories of sexist/online harassment language [5].\n- **Cyberbullying**: studied as a significant social media phenomenon and defined as hurting or embarrassing another person via internet/devices [4, 12].\n- **Harassment / general aggression / antisocial behavior**: online antisocial behavior is described as including harassment, cyberbullying, and general aggression [3].\n- **Insults and threats targeted at individuals**: these are identified as individual-targeted offensive posts and are often defined as cyberbullying [7].\n- **Untargeted profanity / swearing**: offensive language that is non-targeted profanity and swearing is also studied [6, 11].\n- **Offensive tweets / offensive language**: described as explicit or implicit insults or attacks against other people, or inappropriate language [14].\n\nEvidence is **insufficient** to say these are the only types studied, but these are the types explicitly mentioned in the provided chunks.",
+      "answer_b": "The paper studies **different types of online harassment language**, specifically **indirect, physical, and sexual harassment language** [1], [16]. It also frames harassment more broadly as including **harassment, cyberbullying, and general aggression** in related work [9], and notes that **insults and threats targeted at individuals** are often considered cyberbullying [3]. \n\nEvidence is **insufficient** to say the paper studies any additional harassment types beyond those explicitly named in the provided chunks.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1999,
+      "greedy_chunks": 14,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.633538381755352,
+      "fitness_end": 0.640803337097168,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 83,
+    "question": "Is WordNet useful for taxonomic reasoning for this task?",
+    "ground_truth": "Yes",
+    "paper_title": "What Does My QA Model Know? Devising Controlled Probes using Expert Knowledge",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper says WordNet is used because it provides glosses and example sentences that “allows us to construct natural language questions that contextualize the types of concepts we want to probe” [1]. It also states that the authors build datasets based on WordNet’s semantic relations, including hypernymy and hyponymy, which are taxonomic relations [4]. More specifically, the paper says they “devise probes that measure model competence in definition and taxonomic knowledge,” including “hypernymy” and “hyponymy” detection [12]. It further notes that state-of-the-art QA models still have room to improve in “taxonomic hierarchies” [11].",
+      "answer_b": "Yes. The paper explicitly says WordNet is used to build probes for **taxonomic knowledge** and **hypernymy/hyponymy** reasoning: it “focus[es] on probing… definition and taxonomic knowledge” including “hypernymy, hyponymy” ([5]), and it builds datasets based on WordNet semantic relations including “hypernymy (i.e., generalization or ISA reasoning up a taxonomy, ISA↑)” and “hyponymy (ISA↓)” ([3]). It also notes WordNet synsets have “ISA links” that express “complex taxonomic relations” ([1]).  \n\nSo, for this task, WordNet is useful for taxonomic reasoning.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper says WordNet is used because it provides glosses, example sentences, and ISA links that form a directed, edge-labeled graph, which lets the authors construct natural language questions to probe taxonomic concepts ([1]). It also explicitly notes that hypernym expansion relies on WordNet’s hypernym structure, though the depth of hypernyms can vary and static thresholds can hurt recall ([7]).",
+      "answer_b": "Yes. The paper says WordNet is used because it provides glosses and example sentences that “allows us to construct natural language questions that contextualize the types of concepts we want to probe” [1]. It also states that the authors build datasets based on WordNet’s semantic relations, including hypernymy and hyponymy, which are taxonomic relations [4]. More specifically, the paper says they “devise probes that measure model competence in definition and taxonomic knowledge,” including “hypernymy” and “hyponymy” detection [12]. It further notes that state-of-the-art QA models still have room to improve in “taxonomic hierarchies” [11].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 13,
+      "ga_tokens": 1990,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 16,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6229199081659318,
+      "fitness_end": 0.6282979041337967,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 84,
+    "question": "What are the sources of the datasets?",
+    "ground_truth": "Friends TV sitcom; Facebook messenger chats",
+    "paper_title": "EmotionX-IDEA: Emotion BERT -- an Affectional Model for Conversation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single set of sources for “the datasets,” because the provided chunks describe many different datasets with different origins.\n\nExamples of sources mentioned include:\n- News articles from GDELT/Event-related documents for the Google dataset in event extraction [8]\n- Wikipedia entity pages and revision history [20]\n- Internet-collected bilingual ancient-modern Chinese articles [21]\n- Scientific articles from arXiv [7]\n- Data from Amazon datasets [25]\n- Multiple sources such as traditional media, web archives, Twitter, Facebook, campaign manifestos, surveys, experiments, and field observations [11]\n- A corpus composed of newspapers, internet pages, magazines, fiction, non-fiction prose, textbooks, etc. [34]\n\nBecause the question asks generally “What are the sources of the datasets?” and the evidence covers multiple unrelated papers/datasets, the exact answer cannot be determined from the provided evidence alone.",
+      "answer_b": "The evidence is insufficient to identify a single set of dataset sources for the question as asked. The paper evidence mentions multiple different dataset sources depending on the dataset:\n\n- Wikipedia / WikiData for WikiReading and WikiBio-related datasets: Wikipedia articles and corresponding WikiData pages are used as sources for question-answer pairs and biography articles ([25], [17]).\n- Internet / web sources for ancient-modern Chinese translation: articles were collected “from the internet,” including ancient Chinese history records and articles written by celebrities ([10]).\n- Twitter for one event extraction dataset: tweets published in December 2010 using the Twitter streaming API ([20]).\n- GDELT Event Database / news articles for another event extraction dataset: documents retrieved from the GDELT Event Database using event-related words ([14]).\n- arXiv scientific articles for equation embeddings and document quality assessment datasets: scientific articles published on arXiv ([23]) and datasets including Wikipedia and arXiv ([18]).\n- Financial news at stock level for stock volatility prediction ([29]).\n- News corpora / news articles for several datasets ([9], [11], [14], [29]).\n\nBecause the evidence spans many papers and datasets, it does not support one definitive answer beyond these examples.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single set of dataset sources for the question as asked. The paper evidence mentions multiple different dataset sources depending on the dataset:\n\n- Wikipedia / WikiData for WikiReading and WikiBio-related datasets: Wikipedia articles and corresponding WikiData pages are used as sources for question-answer pairs and biography articles ([25], [17]).\n- Internet / web sources for ancient-modern Chinese translation: articles were collected “from the internet,” including ancient Chinese history records and articles written by celebrities ([10]).\n- Twitter for one event extraction dataset: tweets published in December 2010 using the Twitter streaming API ([20]).\n- GDELT Event Database / news articles for another event extraction dataset: documents retrieved from the GDELT Event Database using event-related words ([14]).\n- arXiv scientific articles for equation embeddings and document quality assessment datasets: scientific articles published on arXiv ([23]) and datasets including Wikipedia and arXiv ([18]).\n- Financial news at stock level for stock volatility prediction ([29]).\n- News corpora / news articles for several datasets ([9], [11], [14], [29]).\n\nBecause the evidence spans many papers and datasets, it does not support one definitive answer beyond these examples.",
+      "answer_b": "The evidence is insufficient to identify a single set of dataset sources for all the datasets mentioned. The paper evidence shows multiple different sources depending on the dataset, for example:\n\n- Books from Project Gutenberg for BookTest ([22])\n- ArXiv scientific articles for Equation Embeddings ([6])\n- Gigafida 2.0 corpus for Slovene training data ([9])\n- Food.com scraped data for recipes and user-recipe interactions ([10])\n- GDELT Event Database for the Google news dataset ([12])\n- OpenStreetMap for the RUN dataset ([31])\n- Twitter for sarcastic tweets ([27])\n- Internet-collected ancient-modern Chinese articles for the translation dataset ([24])\n\nBecause the question asks generally “What are the sources of the datasets?”, the provided evidence indicates that dataset sources vary by dataset and are not given as one unified source ([2], [4], [6], [10], [12], [22], [24], [27], [31]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 1998,
+      "greedy_chunks": 35,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 37,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6230616748332978,
+      "fitness_end": 0.626469300687313,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 85,
+    "question": "What are the source and target domains?",
+    "ground_truth": "we use set 1 of the source domain as the only source with sentiment label information during training, and we evaluate the trained model on set 1 of the target domain; Book (BK), Electronics (E), Beauty (BT), and Music (M)",
+    "paper_title": "Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify a single pair of source and target domains for the question as written. Different papers use different domain pairs:\n\n- In cross-domain sentiment classification, the **source domain** is the domain with labeled training data and the **target domain** is the new domain with few or no labels ([10], [17]). The paper also says the model is trained from the source domain and adapted to the target domain ([7], [6]).\n- In spoken question answering, the **source domain** is **reference transcriptions** and the **target domain** is **ASR hypotheses** ([9], [11]).\n- In biomedical PTLM adaptation, the **source domain** is a **general-domain PTLM** and the **target domain** is **unlabeled target-domain text** ([5]); more specifically, domain adaptation is done by pretraining on **target-domain text** such as biomedical corpora, starting from a general-domain model ([13], [15]).\n\nSo, **insufficient evidence to name one specific source and target domain without knowing which paper/task you mean**.",
+      "answer_b": "The evidence does **not specify the exact source and target domains** for the question. It only says the method assumes access to “a general-domain PTLM” and “a corpus of unlabeled target-domain text” [20]. That is insufficient to identify the specific source and target domains.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify the source and target domains in a way that lets me identify them confidently.\n\n- Evidence [6] says the paper uses **two SQA models**, one trained from **target domain data (ASR hypotheses)** and another from **source domain data (reference transcriptions)**.\n- Evidence [17] similarly refers to examples from the **target domain** and **source domain**, but the actual domain names are not given.\n\nSo, based only on the provided evidence, the source domain is **reference transcriptions** and the target domain is **ASR hypotheses** in the spoken question answering setting ([6], [17]).",
+      "answer_b": "The evidence does **not specify the exact source and target domains** for the question. It only says the method assumes access to “a general-domain PTLM” and “a corpus of unlabeled target-domain text” [20]. That is insufficient to identify the specific source and target domains.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1991,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.49997921735048295,
+      "fitness_end": 0.5122279718518257,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 86,
+    "question": "what was the baseline?",
+    "ground_truth": "traditional phrase-based statistical machine translation (SMT); NMT system",
+    "paper_title": "Combining Advanced Methods in Japanese-Vietnamese Neural Machine Translation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify a single specific baseline for the question as asked. The paper excerpts mention multiple different baselines in different contexts, for example:\n\n- “three kinds of baselines” in Automatic Judgment Prediction via Legal Reading Comprehension [1]\n- “the baseline S1” and “S2” in Automated News Suggestions for Populating Wikipedia Entity Pages [20]\n- “the CoNLL–SIGMORPHON 2018 baseline” in Copenhagen at CoNLL--SIGMORPHON 2018 [23]\n\nBecause the question does not specify which paper/task, the baseline cannot be determined from the provided evidence alone.",
+      "answer_b": "The evidence is insufficient to identify a single baseline, because the provided chunks mention many different papers and baseline setups. For example, one explicit baseline is the **MFS baseline**, which “selects the most frequent sense in the training corpus for each target word” in GlossBERT [45]. Other chunks only say “we use the following baselines” without specifying them [1–8, 10–14, 17, 19–20].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not identify a single specific baseline for the question as asked. The paper excerpts mention multiple different baselines in different contexts, for example:\n\n- “three kinds of baselines” in Automatic Judgment Prediction via Legal Reading Comprehension [1]\n- “the baseline S1” and “S2” in Automated News Suggestions for Populating Wikipedia Entity Pages [20]\n- “the CoNLL–SIGMORPHON 2018 baseline” in Copenhagen at CoNLL--SIGMORPHON 2018 [23]\n\nBecause the question does not specify which paper/task, the baseline cannot be determined from the provided evidence alone.",
+      "answer_b": "The evidence is insufficient to identify a single baseline. The paper excerpts mention multiple different baselines across different tasks and papers, such as a “very simple logistic regression classifier with default parameters” for the SLC task in one paper [5], majority-class baselines in another [14], and other task-specific baselines in several other excerpts [1], [12], [20], [25], [30], [32]. No single baseline is specified for the question as asked.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 24,
+      "ga_tokens": 1997,
+      "greedy_chunks": 45,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 32,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5612291619181633,
+      "fitness_end": 0.5757316663861275,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 87,
+    "question": "Does the model evaluated on NLG datasets or dialog datasets?",
+    "ground_truth": "NLG datasets",
+    "paper_title": "Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks",
+    "ga_vs_greedy": {
+      "answer_a": "The model was evaluated on **dialog datasets**, not NLG datasets.\n\n- Evidence [3] says the paper evaluates contextual language models on the **Switchboard Dialog Act Corpus (SwDA)**, which is a dialog corpus.\n- Evidence [17] confirms the evaluation was on **Switchboard Dialog Act Corpus** and discusses dialog context language models.\n- Evidence [12] is about **NLG datasets** in a different paper, but there is no evidence that the model in question was evaluated on those datasets.\n\nSo, based on the provided evidence, the answer is **dialog datasets**.",
+      "answer_b": "The model was evaluated on **NLG datasets**. Evidence [5] says the proposed generator was “extensively evaluated on **four different NLG datasets**,” and evidence [12] identifies the paper as about **Natural Language Generation**. There is no evidence here that it was evaluated on dialog datasets.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The model was evaluated on **NLG datasets**. Evidence [5] says the proposed generator was “extensively evaluated on **four different NLG datasets**,” and evidence [12] identifies the paper as about **Natural Language Generation**. There is no evidence here that it was evaluated on dialog datasets.",
+      "answer_b": "The evidence is insufficient to determine this definitively. The paper evidence mentions both NLG-related datasets and dialog-related datasets across different works, but it does not identify a single model being evaluated here or state whether that model was evaluated on NLG datasets or dialog datasets.\n\nRelevant evidence:\n- NLG datasets are explicitly mentioned in [13] (“COCO image caption dataset”, “EMNLP2017 WMT dataset”) and [14] (human evaluation for generated descriptions).\n- Dialog datasets are explicitly mentioned in [3] (“300 labeled dialogues”), [5] (SwDA corpus), [8] (complete dialogs), [11] (dialog systems), and [16] (dialog dataset for interactive learning).\n\nBecause the provided evidence does not specify which model “the model” refers to, I cannot conclude whether it was evaluated on NLG datasets or dialog datasets.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1992,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5902278989553451,
+      "fitness_end": 0.6037680625915527,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 88,
+    "question": "What datasets are used in evaluation?",
+    "ground_truth": "The homographic dataset contains 2,250 contexts, 1,607 of which contain a pun. The heterographic dataset consists of 1,780 contexts with 1,271 containing a pun.",
+    "paper_title": "Joint Detection and Location of English Puns",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says it used **two WSD datasets for evaluation** ([1]). However, the provided evidence does **not name the datasets**, so the specific datasets used in evaluation cannot be determined from the evidence alone.",
+      "answer_b": "The evidence is insufficient to identify a single set of datasets used in evaluation for the paper in question. The provided chunks mention many different papers and their evaluation datasets, for example:\n\n- Two WSD datasets in chunk [1]\n- Three evaluation metrics in chunk [2], but not datasets\n- Two scientific paper datasets, arXiv and PubMed, in chunk [15]\n- Wikipedia and arXiv in chunk [26]\n- Multiple other papers with their own datasets in chunks [7], [8], [9], [21], [32], etc.\n\nHowever, no single chunk clearly states which specific datasets are used in evaluation for the target paper.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper says it evaluated on **two datasets** in the WSD test sets: **“two WSD datasets for evaluation”** ([1]). However, the evidence does **not name the datasets**, so the specific dataset names used in evaluation are **insufficiently specified** in the provided evidence ([1]).",
+      "answer_b": "The paper says it used **two WSD datasets for evaluation** ([1]). However, the provided evidence does **not name the datasets**, so the specific datasets used in evaluation cannot be determined from the evidence alone.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 33,
+      "ga_tokens": 1999,
+      "greedy_chunks": 34,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 30,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6029210150241852,
+      "fitness_end": 0.6065340980887413,
+      "generations": 25
+    }
+  },
+  {
+    "q_idx": 89,
+    "question": "By how much did they improve?",
+    "ground_truth": "They decrease MAE in 0.34",
+    "paper_title": "Multitask Learning for Fine-Grained Twitter Sentiment Analysis",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine **by how much they improved**. The provided chunks mention improvements in several papers, but none clearly identify **which specific “they”** or give a single unambiguous improvement amount tied to the question. For example, one chunk reports an improvement of **“up to 10%”** for a Nepali NER model ([6]), while others report different gains in different tasks ([9], [10], [11], [14], [19]). Without knowing which paper/model the question refers to, I can’t give a specific improvement amount from the evidence.",
+      "answer_b": "The evidence is insufficient to determine **by how much they improved** in general, because the question does not specify which result or baseline “they” refers to.\n\nThe only explicit improvement amounts in the provided evidence are:\n- **0.7 BLEU** over the baseline and CADec, and **0.5 BLEU** over the sentence-level repair version for DocRepair ([3]).\n- **P=+0.5** precision and **R=+0.4** recall over baseline B1, with a similar F1 improvement, in article–entity placement ([8]).\n- **P=0.17** and **P=0.18** improvements in article-section placement for different year ranges ([5]).\n\nIf you mean a specific paper/result, please specify which one.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to determine **by how much they improved**. The only relevant evidence says the model “outperforms the baseline and CADec by **0.7 BLEU**, and its sentence-level repair version by **0.5 BLEU**” [24], but it does not specify which exact improvement the question refers to beyond that.",
+      "answer_b": "The evidence is insufficient to determine **by how much they improved** in general, because the question does not specify which result or baseline “they” refers to.\n\nThe only explicit improvement amounts in the provided evidence are:\n- **0.7 BLEU** over the baseline and CADec, and **0.5 BLEU** over the sentence-level repair version for DocRepair ([3]).\n- **P=+0.5** precision and **R=+0.4** recall over baseline B1, with a similar F1 improvement, in article–entity placement ([8]).\n- **P=0.17** and **P=0.18** improvements in article-section placement for different year ranges ([5]).\n\nIf you mean a specific paper/result, please specify which one.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 4
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1998,
+      "greedy_chunks": 24,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.4378658846020699,
+      "fitness_end": 0.44654603153467176,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 90,
+    "question": "what were the evaluation metrics?",
+    "ground_truth": "INLINEFORM0 scores",
+    "paper_title": "Compound Probabilistic Context-Free Grammars for Grammar Induction",
+    "ga_vs_greedy": {
+      "answer_a": "The paper does not specify a single set of evaluation metrics in the provided evidence. It only says, “We use the following three evaluation metrics,” but the actual metrics are not listed in the excerpt ([1]). Therefore, the evaluation metrics cannot be determined from the provided evidence alone.",
+      "answer_b": "The evaluation metrics were **not specified in the provided evidence** for the paper **“Massively Multilingual Neural Grapheme-to-Phoneme Conversion”**. Evidence chunk **[1]** only says, “We use the following three evaluation metrics,” but the actual metrics are not included in the provided excerpt. Therefore, the evidence is insufficient to answer the question.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper evidence does **not provide enough information to identify a single set of evaluation metrics** for the question as asked.\n\nWhat is stated is only that:\n- “We use the following three evaluation metrics” in the grapheme-to-phoneme paper, but the actual metrics are **not listed in the provided excerpt** [1].\n- Other papers mention different metrics, such as BLEU [5], micro-averaged precision/recall/F1 [7], MAP and nDCG [11], METEOR [14], and ROUGE/Pyramid/Sera correlations [18], but these are from **different studies** and do not answer which metrics were used in the target paper.\n\nSo, based on the provided evidence, the evaluation metrics are **insufficiently specified** [1].",
+      "answer_b": "The evaluation metrics were **not specified in the provided evidence** for the paper **“Massively Multilingual Neural Grapheme-to-Phoneme Conversion”**. Evidence chunk **[1]** only says, “We use the following three evaluation metrics,” but the actual metrics are not included in the provided excerpt. Therefore, the evidence is insufficient to answer the question.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 1997,
+      "greedy_chunks": 29,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5756817668676376,
+      "fitness_end": 0.583312825858593,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 91,
+    "question": "What are the differences between this dataset and pre-existing ones?",
+    "ground_truth": "no prior work has explored the target of the offensive language",
+    "paper_title": "Predicting the Type and Target of Offensive Posts in Social Media",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says the new dataset differs from pre-existing ones in that it “bring[s] new value to the community” because “its biggest advantage is its size,” and it “can furthermore be easily upscaled without expensive human annotation” ([15]). It also notes that, although there are several related datasets, they “differ sufficiently” from the new one ([15]).  \n\nHowever, the evidence provided does **not specify exactly which concrete properties differ** from each pre-existing dataset beyond size and scalability, so more detailed differences are **insufficiently supported** by the evidence ([15]).",
+      "answer_b": "The evidence says only that the dataset differs from pre-existing ones in that it “bring[s] new value to the community” because its “biggest advantage is its size,” and that it can be “easily upscaled without expensive human annotation” [20]. It also states that “there are several datasets related to task we are aiming to solve, they differ sufficiently” from this dataset [20], but it does not specify the exact differences. Evidence is insufficient to give more detailed differences.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper says the new dataset differs from pre-existing ones in that it “bring[s] new value to the community” because “its biggest advantage is its size,” and it “can furthermore be easily upscaled without expensive human annotation” ([15]). It also notes that, although there are several related datasets, they “differ sufficiently” from the new one ([15]).  \n\nHowever, the evidence provided does **not specify exactly which concrete properties differ** from each pre-existing dataset beyond size and scalability, so more detailed differences are **insufficiently supported** by the evidence ([15]).",
+      "answer_b": "The paper says the new **BookTest** dataset differs from pre-existing datasets in that it is built from the original CBT **NE** and **CN** data, but **extended with new NE and CN examples**; the resulting dataset contains **more training examples and tokens** than the original CBT data ([21]). It also notes that, unlike the other word types in the dataset, the authors focus only on **NE and CN** because human evaluation suggested these are **more context dependent** than prepositions and verbs ([2]).\n\nHowever, the provided evidence does **not** give a detailed comparison against specific pre-existing datasets beyond this.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 1993,
+      "greedy_chunks": 37,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 33,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5730269178748131,
+      "fitness_end": 0.5804054155945778,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 92,
+    "question": "What is a second order co-ocurrence matrix?",
+    "ground_truth": "frequencies of the other words which occur with both of them (i.e., second order co–occurrences)",
+    "paper_title": "Improving Correlation with Human Judgments by Integrating Semantic Similarity with Second--Order Vectors",
+    "ga_vs_greedy": {
+      "answer_a": "A second-order co-occurrence matrix is a matrix built from co-occurrence information of words/terms, where each term is represented by a vector derived from the words that co-occur with it, and similarity between terms is then computed from these vectors. In the provided evidence, this is described as creating a vector for each word in a concept’s definition based on which words co-occur with it in a corpus, then averaging those word vectors to form a single co-occurrence vector for the concept ([10]). The paper also says that after a second-order co-occurrence vector is constructed for each term, cosine similarity is calculated between the vectors to measure relatedness ([11]). Evidence is insufficient to give a more formal matrix definition beyond this description.",
+      "answer_b": "A **second-order co-occurrence matrix** is not explicitly defined in the evidence as a matrix, but the paper evidence describes the related concept as a **second-order co-occurrence vector** formed by **averaging the first-order co-occurrence vectors associated with the terms in a super-gloss** to represent a term’s meaning ([5]). The first-order co-occurrence vectors themselves are extracted from a previously created co-occurrence matrix ([6]).  \n\nSo, based on the provided evidence, a second-order co-occurrence matrix/vector is a representation built from first-order co-occurrence information, but **the evidence is insufficient to give a precise formal definition of a “second order co-occurrence matrix”** ([5], [6]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "A **second-order co-occurrence matrix** is not explicitly defined in the provided evidence. The paper only says that after constructing a **second-order co-occurrence vector** for each term, the relatedness between terms is measured by cosine similarity ([1]). It also says a **first-order co-occurrence vector** is extracted from a co-occurrence matrix ([36]).  \n\nSo, based on the evidence, a second-order co-occurrence matrix would be **insufficiently specified** here; the paper does **not** provide a direct definition.",
+      "answer_b": "A second-order co-occurrence matrix is a matrix built from co-occurrence information of words/terms, where each term is represented by a vector derived from the words that co-occur with it, and similarity between terms is then computed from these vectors. In the provided evidence, this is described as creating a vector for each word in a concept’s definition based on which words co-occur with it in a corpus, then averaging those word vectors to form a single co-occurrence vector for the concept ([10]). The paper also says that after a second-order co-occurrence vector is constructed for each term, cosine similarity is calculated between the vectors to measure relatedness ([11]). Evidence is insufficient to give a more formal matrix definition beyond this description.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 1998,
+      "greedy_chunks": 37,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 36,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5493453577160836,
+      "fitness_end": 0.5625449880957604,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 93,
+    "question": "What is the definition of offensive language?",
+    "ground_truth": " Most prior work focuses on a different aspect of offensive language such as abusive language BIBREF0 , BIBREF1 , (cyber-)aggression BIBREF2 , (cyber-)bullying BIBREF3 , BIBREF4 , toxic comments INLINEFORM0 , hate speech BIBREF5 , BIBREF6 , BIBREF7 , BIBREF8 , BIBREF9 , BIBREF10 , and offensive language BIBREF11 . Prior work has focused on these aspects of offensive language in Twitter BIBREF3 , BIBREF7 , BIBREF8 , BIBREF11 , Wikipedia comments, and Facebook posts BIBREF2 .",
+    "paper_title": "Predicting the Type and Target of Offensive Posts in Social Media",
+    "ga_vs_greedy": {
+      "answer_a": "Offensive language is defined as language that contains “any form of non-acceptable language (profanity) or a targeted offense,” which may be “veiled or direct,” and includes “insults, threats, and posts containing profane language or swear words” [1]. Relatedly, another paper describes offensive tweets as containing “explicit or implicit insults or attacks against other people, or inappropriate language” [3].",
+      "answer_b": "Offensive language is defined as language that contains “any form of non-acceptable language (profanity) or a targeted offense,” including “insults, threats, and posts containing profane language or swear words” [1]. More broadly, another paper describes abusive/offensive language as “any type of insult, vulgarity, or profanity that debases the target” and notes it can also be “anything that causes aggravation” [15].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Offensive language is defined as language that contains “any form of non-acceptable language (profanity) or a targeted offense,” including “insults, threats, and posts containing profane language or swear words” [1]. The paper also describes offensive tweets as containing “explicit or implicit insults or attacks against other people, or inappropriate language” [20].",
+      "answer_b": "Offensive language is defined as language that contains “any form of non-acceptable language (profanity) or a targeted offense,” including “insults, threats, and posts containing profane language or swear words” [1]. More broadly, another paper describes abusive/offensive language as “any type of insult, vulgarity, or profanity that debases the target” and notes it can also be “anything that causes aggravation” [15].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1986,
+      "greedy_chunks": 24,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.638314500451088,
+      "fitness_end": 0.6463641405105591,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 94,
+    "question": "Was the approach used in this work to detect fake news fully supervised?",
+    "ground_truth": "Yes",
+    "paper_title": "FacTweet: Profiling Fake News Twitter Accounts",
+    "ga_vs_greedy": {
+      "answer_a": "Yes, the approach was **supervised**, but the evidence does **not** say it was **fully supervised**.\n\n- The paper says that “**supervised models** are powerful” and that annotations are used “**to train machine learning models to automatically recognize them**” ([11]).\n- It also describes fake news detection as a **binary classification task** using features and machine learning/deep learning methods ([4]).\n- However, none of the provided evidence explicitly states that the method was **fully supervised** or that all training labels were manually fully annotated. In fact, related work notes that some datasets use **distant supervision**, which introduces noise ([13]).\n\nSo, based on the provided evidence, **insufficient evidence to conclude it was fully supervised**.",
+      "answer_b": "No. The evidence indicates the work used **manual annotation** of tweets and explicitly says the dataset is **not ground truth**, which suggests it was not fully supervised in the standard sense of having a fully reliable labeled dataset. Specifically, the paper says the 1327 viral tweets “were manually annotated” and that “we do not claim that this dataset can be considered a ground truth” [10]. It also frames the study as a “preliminary attempt” using meta-data [12] and says the hypotheses would be tested over the collected dataset [5].  \n\nHowever, the evidence does **not explicitly state** whether the downstream detection model was fully supervised or not. So the safest answer is: **insufficient evidence to confirm it was fully supervised** [10][12][5].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The paper says the findings “suggest that it is indeed possible to model and automatically detect fake news” and discusses using features to predict fake news, but it does **not** state that the approach was fully supervised ([1]). The evidence provided is insufficient to confirm a fully supervised setup.",
+      "answer_b": "Yes, the approach was **supervised**, but the evidence does **not** say it was **fully supervised**.\n\n- The paper says that “**supervised models** are powerful” and that annotations are used “**to train machine learning models to automatically recognize them**” ([11]).\n- It also describes fake news detection as a **binary classification task** using features and machine learning/deep learning methods ([4]).\n- However, none of the provided evidence explicitly states that the method was **fully supervised** or that all training labels were manually fully annotated. In fact, related work notes that some datasets use **distant supervision**, which introduces noise ([13]).\n\nSo, based on the provided evidence, **insufficient evidence to conclude it was fully supervised**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1987,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1980,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1979,
+      "fitness_start": 0.5860972106456757,
+      "fitness_end": 0.6089241623878479,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 95,
+    "question": "What was the previous best model?",
+    "ground_truth": "(c) previous best model trained on S-SQuAD BIBREF5 by using Dr.QA BIBREF20 ",
+    "paper_title": "Mitigating the Impact of Speech Recognition Errors on Spoken Question Answering by Adversarial Domain Adaptation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify **what the previous best model was**. The provided chunks mention comparisons to prior models or baselines in several papers, but none explicitly state a single “previous best model” for the question’s target context. For example, one paper says it compares against “the current state-of-the-art” but does not name it [30], and another says it compares with “the previous model” without specifying which one [19].",
+      "answer_b": "The evidence does not specify what the “previous best model” was. The closest relevant evidence only says that one model “outperforms the previous models” or compares against “previous models,” but it does not name a specific previous best model ([21], [29], [31], [32]). So the answer cannot be determined from the provided evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not specify what the “previous best model” was**. It only says that the authors compared against “the following models” in the baseline section, but no model names or ranking are provided in the evidence chunk. So the answer is **insufficient evidence** to identify the previous best model. [1]",
+      "answer_b": "The evidence does not specify what the “previous best model” was. The closest relevant evidence only says that one model “outperforms the previous models” or compares against “previous models,” but it does not name a specific previous best model ([21], [29], [31], [32]). So the answer cannot be determined from the provided evidence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 35,
+      "ga_tokens": 1996,
+      "greedy_chunks": 49,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 26,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.49251551628112794,
+      "fitness_end": 0.5030158653855323,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 96,
+    "question": "What was their performance on emotion detection?",
+    "ground_truth": "Answer with content missing: (Table 3) Best author's model B-M average micro f-score is 0.409, 0.459, 0.411 on Affective, Fairy Tales and ISEAR datasets respectively. ",
+    "paper_title": "Distant supervision for emotion detection using Facebook reactions",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to give a single overall performance number for “their performance on emotion detection.”\n\nWhat is provided:\n- For the Affective Text dataset, the paper says they reported results on the three standard emotion-classification datasets, but the actual performance values are not included in the evidence here ([11]).\n- For another emotion-detection paper, the best results included F-measures up to 72.1 for joy and 13.9 for surprise ([3]), but this is a different study.\n- Another paper reports improvements of 26 to 57 F-measure points on a new dataset ([12]), but again this is a different study.\n\nSo, based only on the provided evidence, the exact performance of “their” emotion detection system cannot be determined.",
+      "answer_b": "The evidence says they achieved **competitive results** on existing emotion-detection benchmarks, but it does **not provide a specific numeric performance score** in the provided chunks. The abstract states that using only automatically derived information, they “**can achieve competitive results**” and that there is “**large room for improvement**” ([12]). The dataset section also says the three benchmark datasets were used for evaluation ([1]), but no exact performance values are given in the evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence is insufficient to determine **their overall performance on emotion detection**.\n\nWhat is available:\n- One paper reports that its model showed a **10% increase in F-measure for joy** and up to a **61.7-point increase in F-measure for surprise**, with an **average 26.8-point increase in F-measure across all categories** compared to Wang et al. [11].\n- Another paper says it used benchmark datasets for evaluation, but does **not report performance numbers** in the provided evidence [1], [9], [13].\n\nSo, based only on the evidence given, the only specific performance result is from [11]: **average +26.8 F-measure points across all emotion categories**, with improvements ranging from **+10% for joy** to **+61.7 points for surprise**.",
+      "answer_b": "The evidence says they achieved **competitive results** on existing emotion-detection benchmarks, but it does **not provide a specific numeric performance score** in the provided chunks. The abstract states that using only automatically derived information, they “**can achieve competitive results**” and that there is “**large room for improvement**” ([12]). The dataset section also says the three benchmark datasets were used for evaluation ([1]), but no exact performance values are given in the evidence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1992,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 16,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5710931986570359,
+      "fitness_end": 0.5796785056591034,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 97,
+    "question": "How did they obtain the OSG dataset?",
+    "ground_truth": "data has been developed by crawling and pre-processing an OSG web forum",
+    "paper_title": "Affective Behaviour Analysis of On-line User Interactions: Are On-line Support Groups more Therapeutic than Twitter?",
+    "ga_vs_greedy": {
+      "answer_a": "The provided evidence is **insufficient** to determine how they obtained the OSG dataset.\n\nThe only relevant evidence says that the paper discusses “online support groups” and therapeutic factors, but it does **not** describe the source or collection method of the OSG dataset ([34]). No other evidence chunk mentions OSG dataset acquisition.",
+      "answer_b": "The evidence does not specify how the OSG dataset was obtained. The only relevant chunk says the methodology could be used on online support groups (OSG), but it does not describe dataset collection or acquisition details ([31]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify how the OSG dataset was obtained. The only relevant chunk says the methodology could be used on online support groups (OSG), but it does not describe dataset collection or acquisition details ([31]).",
+      "answer_b": "The evidence does not say how the OSG dataset was obtained. The only relevant chunk says the paper discusses “online support groups” and compares them with Twitter, but it does not describe dataset acquisition or collection methods for the OSG dataset [2].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 37,
+      "ga_tokens": 1998,
+      "greedy_chunks": 44,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 32,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.53570856153965,
+      "fitness_end": 0.5451422527432441,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 98,
+    "question": "Who are the crowdworkers?",
+    "ground_truth": "people in the US that use Amazon Mechanical Turk",
+    "paper_title": "Performance Comparison of Crowdworkers and NLP Tools onNamed-Entity Recognition and Sentiment Analysis of Political Tweets",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify the crowdworkers as a specific group beyond being crowd contributors recruited through crowdsourcing platforms. For example, one paper says crowdworkers were “random high quality contributors” on Crowdflower [2], another says they were recruited on Amazon Mechanical Turk and had “master” status in the U.S. [4], and another says they were “Masters workers” [5]. However, there is no single, paper-wide definition of who the crowdworkers are.",
+      "answer_b": "The crowdworkers are **Amazon Mechanical Turk workers with “master” status located in the United States of America** ([1]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The crowdworkers are **Amazon Mechanical Turk workers with “master” status located in the United States of America** ([1]).",
+      "answer_b": "The evidence does not provide a general definition of “crowdworkers.” It only shows that crowdworkers are people recruited through crowdsourcing platforms to perform annotation or question-elicitation tasks, such as workers on CrowdFlower or Amazon Mechanical Turk ([7], [9], [10], [20], [21], [24]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1999,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5390320852398872,
+      "fitness_end": 0.5498666808009147,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 99,
+    "question": "How was the dataset collected?",
+    "ground_truth": "Contributors record voice clips by reading from a bank of donated sentences.",
+    "paper_title": "CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify **which specific dataset** the question refers to.\n\nThe provided chunks describe **multiple different datasets** and collection methods, for example:\n- collected using **CrowdFlower crowdsourcing** for dialog data [5]\n- collected using the **Twitter API** for OLID [8]\n- collected from the **internet** for ancient-modern Chinese translation [19]\n- downloaded from **Deepset-AI Covid-QA** [25]\n- scraped from **Food.com** [32]\n\nBecause the question asks “How was the dataset collected?” without naming the dataset, I can’t answer specifically from the evidence alone.",
+      "answer_b": "The evidence is **insufficient to answer how the dataset was collected**. The provided chunks mention that a dataset was collected or describe its purpose, size, or availability, but they do **not** specify the collection method for the dataset in question. For example, chunk **[4]** says the dataset was collected to enable interactive learning, and chunk **[18]** says it has standard train/dev/test splits, but neither explains **how** it was collected.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient to answer this question specifically**. None of the provided chunks clearly identify **which dataset** “the dataset” refers to, and the collection methods vary across papers.\n\nWhat the evidence does show for some datasets:\n- **Crowdsourcing via an Android app** for DeepMine ([6]).\n- **Web scraping from publicly available car reviews** for the car-speak dataset ([7]).\n- **Manual curation of Twitter accounts followed by collecting follower profiles** for the LokSabhaElections2019 dataset ([14]).\n- **Scraping recipes and user-recipe interactions from Food.com** for the recipe dataset ([10]).\n- **Collecting 1.7K bilingual articles from the internet** for the ancient-modern Chinese dataset ([13]).\n- **Using Twitter API to collect annotated tweets** for OLID ([17]).\n\nBut without knowing which dataset the question refers to, I cannot give a single correct answer from the evidence alone.",
+      "answer_b": "The evidence is insufficient to identify **which specific dataset** the question refers to.\n\nThe provided chunks describe **multiple different datasets** and collection methods, for example:\n- collected using **CrowdFlower crowdsourcing** for dialog data [5]\n- collected using the **Twitter API** for OLID [8]\n- collected from the **internet** for ancient-modern Chinese translation [19]\n- downloaded from **Deepset-AI Covid-QA** [25]\n- scraped from **Food.com** [32]\n\nBecause the question asks “How was the dataset collected?” without naming the dataset, I can’t answer specifically from the evidence alone.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 2000,
+      "greedy_chunks": 40,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 30,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5823126673698424,
+      "fitness_end": 0.5893545150756836,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 100,
+    "question": "What were their results on the new dataset?",
+    "ground_truth": "average recipe-level coherence scores of 1.78-1.82; human evaluators preferred personalized model outputs to baseline 63% of the time",
+    "paper_title": "Generating Personalized Recipes from Historical User Preferences",
+    "ga_vs_greedy": {
+      "answer_a": "The paper reports that the new dataset was released for research use, but it does **not** provide specific performance results on that dataset in the provided evidence. Evidence only says the dataset and source code are available ([2]) and that the paper discusses dataset statistics or experimental setups in other contexts ([3], [9], [10], [25], [31]), but no result for the “new dataset” is given. So the answer is **insufficient evidence**.",
+      "answer_b": "The evidence does not specify any experimental results on the “new dataset” itself. It only says the dataset was introduced and that results were reported elsewhere or that code/data were released, but no performance numbers or outcome on the new dataset are given in the provided chunks ([1], [3], [7], [38], [39]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper reports that the new dataset was released for research use, but it does **not** provide specific performance results on that dataset in the provided evidence. Evidence only says the dataset and source code are available ([2]) and that the paper discusses dataset statistics or experimental setups in other contexts ([3], [9], [10], [25], [31]), but no result for the “new dataset” is given. So the answer is **insufficient evidence**.",
+      "answer_b": "The evidence is insufficient to answer the question. The provided chunks do not include the actual question being asked, and chunk [33] only contains the prompt “What were their results on the new dataset?” without the corresponding answer.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 1997,
+      "greedy_chunks": 39,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 33,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6333769589662552,
+      "fitness_end": 0.6390169605612754,
+      "generations": 46
+    }
+  }
+]

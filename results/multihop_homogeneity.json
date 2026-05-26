@@ -1,0 +1,12 @@
+{
+  "intra_mean": 0.42995515340948337,
+  "intra_median": 0.43161267042160034,
+  "intra_std": 0.08315667168931311,
+  "intra_p25": 0.3824308514595032,
+  "intra_p75": 0.4801744818687439,
+  "intra_p95": 0.5650142073631287,
+  "inter_mean": 0.07295767943375558,
+  "articles_high_homogeneity": 0,
+  "articles_low_homogeneity": 609,
+  "total_articles_analyzed": 609
+}

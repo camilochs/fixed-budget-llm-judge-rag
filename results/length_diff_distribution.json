@@ -1,0 +1,31 @@
+{
+  "computed_at": "2026-05-23T23:46Z",
+  "purpose": "Pre-registered sample-size check for length-matched robustness analysis",
+  "data_sources": [
+    "results/arxiv_csml_pairs.jsonl",
+    "results/arxiv_matsci_pairs.jsonl",
+    "results/arxiv_csml_judgments_api.jsonl",
+    "results/arxiv_matsci_judgments_api.jsonl"
+  ],
+  "csml": {
+    "n_total_pairs": 200,
+    "pairs_in_bin_le_50": 32,
+    "pairs_in_bin_le_100": 60,
+    "pairs_in_bin_le_200": 99,
+    "pairs_in_bin_le_300": 124,
+    "decisive_pairs_in_bin_le_200": 96,
+    "median_abs_diff_chars": 202,
+    "iqr_abs_diff_chars": [86, 447]
+  },
+  "matsci": {
+    "n_total_pairs": 200,
+    "pairs_in_bin_le_50": 34,
+    "pairs_in_bin_le_100": 66,
+    "pairs_in_bin_le_200": 110,
+    "pairs_in_bin_le_300": 140,
+    "decisive_pairs_in_bin_le_200": 107,
+    "median_abs_diff_chars": 167,
+    "iqr_abs_diff_chars": [80, 344]
+  },
+  "decision": "Both areas have decisive_in_bin >= 80, so bin-based win-rate with bootstrap CI is the primary length-matched method. Logistic regression reported as secondary sensitivity in Appendix."
+}

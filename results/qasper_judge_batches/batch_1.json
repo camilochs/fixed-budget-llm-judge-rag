@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 1,
+    "question": "What is quantitative improvement of proposed method (the best variant) w.r.t. baseline (the best variant)?",
+    "ground_truth": "Hierarchical-k",
+    "paper_title": "A Hierarchical Model for Data-to-Text Generation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine the quantitative improvement of the proposed method over the best baseline variant.\n\nThe provided chunks mention comparisons to baselines, but they do not give the actual scores for the proposed method and the best baseline in a way that allows computing an improvement. For example, chunk [35] only says the system is compared to the baseline system, without numbers, and chunk [1] similarly only states that baselines are compared. No chunk provides the needed quantitative results.",
+      "answer_b": "The evidence is insufficient to determine the quantitative improvement of the proposed method over the best baseline variant. The provided chunks mention comparisons to baselines, but they do not include the actual scores for the proposed method and the best baseline needed to compute the improvement. For example, chunk [35] gives baseline and human performance, but not the proposed method’s score; chunk [39] states NCEL outperforms baselines by average gains, but does not specify the exact best-variant comparison requested.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient** to determine the quantitative improvement of the proposed method’s best variant over the baseline’s best variant.\n\n- Evidence [20] says the proposed method “significantly outperforms baselines,” but gives **no numeric value**.\n- Evidence [1] only says they compare with baselines, but provides **no results**.\n- None of the provided chunks identify both the **best proposed variant** and the **best baseline variant** with a quantitative comparison.",
+      "answer_b": "The evidence is insufficient to determine the quantitative improvement of the proposed method over the best baseline variant.\n\nThe provided chunks mention comparisons to baselines, but they do not give the actual scores for the proposed method and the best baseline in a way that allows computing an improvement. For example, chunk [35] only says the system is compared to the baseline system, without numbers, and chunk [1] similarly only states that baselines are compared. No chunk provides the needed quantitative results.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 35,
+      "ga_tokens": 2000,
+      "greedy_chunks": 47,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.621582143008709,
+      "fitness_end": 0.6289578691124916,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 2,
+    "question": "How is diversity measured?",
+    "ground_truth": "diversity score as the ratio of observed number versus optimal number",
+    "paper_title": "Going Beneath the Surface: Evaluating Image Captioning for Grammaticality, Truthfulness and Diversity",
+    "ga_vs_greedy": {
+      "answer_a": "Diversity is measured in different ways depending on the paper, but the evidence gives several explicit definitions:\n\n- **As overall disagreement between attention heads**, using a **generalization of the Jensen-Shannon divergence** ([1]).\n- **As crowd/answer diversity**, measured as the **number of all true answers collected per visual question**; larger values mean more diversity ([3]).\n- In the answer collection system, diversity is also described as the **set of unique answers captured** under a given human budget, with total diversity depending on how many true answers are captured ([14]).\n- **As recommendation diversity**, defined as the **average dissimilarity of all pairs of tags** in the recommended list ([9]).\n- In captioning, diversity is measured as the **ratio of observed number versus optimal number** of language constructions used ([15]).\n\nIf you mean the main definition from the visual question paper, diversity is measured as **the number of all true answers collected per visual question** ([3]).",
+      "answer_b": "Diversity is measured in different ways depending on the task, but the clearest definition in the evidence is:\n\n- For visual questions, diversity is measured as **the number of all true answers collected per visual question**; larger values mean greater captured diversity ([4]).\n- More generally, recommendation diversity is measured as **the average dissimilarity of all pairs of items in the recommended list** ([18]).\n- In another setting, diversity of attention heads is measured using **a generalization of Jensen-Shannon divergence** to quantify overall disagreement between heads ([10]).\n\nIf you mean the visual-question setting specifically, the paper says diversity is the **count of unique true answers captured** ([4], [15]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Diversity is measured as the **overall disagreement between attention heads**, using a **generalization of the Jensen-Shannon divergence** as the head-diversity metric ([1]).",
+      "answer_b": "Diversity is measured in different ways depending on the task, but the clearest definition in the evidence is:\n\n- For visual questions, diversity is measured as **the number of all true answers collected per visual question**; larger values mean greater captured diversity ([4]).\n- More generally, recommendation diversity is measured as **the average dissimilarity of all pairs of items in the recommended list** ([18]).\n- In another setting, diversity of attention heads is measured using **a generalization of Jensen-Shannon divergence** to quantify overall disagreement between heads ([10]).\n\nIf you mean the visual-question setting specifically, the paper says diversity is the **count of unique true answers captured** ([4], [15]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1996,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 29,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5278620287775994,
+      "fitness_end": 0.5352051079273223,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 3,
+    "question": "What are the clinical datasets used in the paper?",
+    "ground_truth": "MEDDOCAN; NUBes-PHI",
+    "paper_title": "Sensitive Data Detection and Classification in Spanish Clinical Text: Experiments with BERT",
+    "ga_vs_greedy": {
+      "answer_a": "The paper uses two clinical datasets for its experiments: **NUBes-PHI** and **MEDDOCAN 2019**. Evidence says the first experiment set uses **NUBes-PHI**, described as “a corpus of real medical reports manually annotated with sensitive information,” and the second set uses the **MEDDOCAN 2019 shared task competition dataset** because NUBes-PHI is not publicly available [8].",
+      "answer_b": "The paper uses **two clinical datasets**:\n\n1. **Nursing Progress Notes and Discharge Summaries from the Intensive Care Unit of a large tertiary care hospital**, manually annotated for high-context phenotypes; this dataset contains **1102 Discharge Summaries and 1000 Nursing Progress Notes** ([8]).  \n2. The corpus is also described as **discharge summaries and nursing notes in English**, focused on frequently readmitted patients and labeled with **15 clinical patient phenotypes** ([11]).\n\nEvidence is insufficient to identify any additional clinical datasets beyond these descriptions.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper uses two clinical datasets for its experiments: **NUBes-PHI** and **MEDDOCAN 2019**. Evidence says the first experiment set uses **NUBes-PHI**, described as “a corpus of real medical reports manually annotated with sensitive information,” and the second set uses the **MEDDOCAN 2019 shared task competition dataset** because NUBes-PHI is not publicly available [8].",
+      "answer_b": "The evidence is insufficient to identify the clinical datasets used in the paper. The provided chunks mention several medical or clinical corpora and resources, but none explicitly states the full set of clinical datasets used in the target paper. For example, one chunk describes a corpus of annotated ICU patient notes linked to MIMIC-III ([10]), another mentions incident reports from the NRLS ([12]), and another describes pathology reports ([13]), but there is no single evidence chunk that lists the clinical datasets used in the paper in question.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.3333333333333333,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1999,
+      "greedy_chunks": 16,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5701118499040604,
+      "fitness_end": 0.5832342818379402,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 4,
+    "question": "What aspects of discussion are relevant to instructor intervention, according to the attention mechanism?",
+    "ground_truth": "context inference",
+    "paper_title": "When to reply? Context Sensitive Models to Predict Instructor Interventions in MOOC Forums",
+    "ga_vs_greedy": {
+      "answer_a": "According to the paper, the attention mechanism helps identify **what aspects of a discussion post propagate through the discussion thread that prompt instructor intervention** [5]. More specifically, the model is designed to **infer the latent context necessary to predict intervention** and to **discover the proper context subsequence of posts that is the most plausible motivation for an intervention** [5][6][9]. The paper also says that attention can help **select a contiguous subsequence of student posts** as the relevant context for the intervention decision [1][2].",
+      "answer_b": "According to the paper, the attention mechanism is used to infer the latent context or subsequence of posts that triggers an instructor intervention, rather than the whole thread in all cases. Specifically, it focuses on “the series of posts that trigger their reply” and “a contiguous subsequence of student posts” as the relevant context for intervention ([1], [3]). The paper also says that attention helps identify “what aspects of a discussion post propagate through the discussion thread that prompts instructor intervention” ([4]).  \n\nHowever, the evidence does not specify a finer-grained list of “aspects” beyond this context/sequence of posts, so more detailed characterization is insufficient from the provided evidence ([4], [13]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "According to the paper, the attention mechanism helps identify **the relevant context/posts in a discussion thread that trigger instructor intervention**. Specifically, instructors “pay attention to a specific post or a series of posts” that trigger their reply, and the models aim to infer “the appropriate context – represented by a sequence of posts – as the basis for the intervention” ([1]). The abstract also says that “introspection of attention help us better understand what aspects of a discussion post propagate through the discussion thread that prompts instructor intervention” ([13]).\n\nThe evidence does **not** specify a more detailed list of aspects beyond these context posts/propagating discussion content, so more specific aspects are insufficiently supported ([1], [13]).",
+      "answer_b": "According to the paper, the attention mechanism helps identify **what aspects of a discussion post propagate through the discussion thread that prompt instructor intervention** [5]. More specifically, the model is designed to **infer the latent context necessary to predict intervention** and to **discover the proper context subsequence of posts that is the most plausible motivation for an intervention** [5][6][9]. The paper also says that attention can help **select a contiguous subsequence of student posts** as the relevant context for the intervention decision [1][2].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1995,
+      "greedy_chunks": 13,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6497794136404991,
+      "fitness_end": 0.6572405725717545,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 5,
+    "question": "Do the authors train a Naive Bayes classifier on their dataset?",
+    "ground_truth": "No",
+    "paper_title": "Named Entity Recognition for Nepali Language",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence states that the authors use/train a Naive Bayes classifier on their data: in the methodology, “the scikit-learn multinomial naive Bayes classifier is used for the implementation” with hashed text features and smoothing [1]. It also says the naive Bayesian classifier is trained to predict language labels [1].",
+      "answer_b": "Yes. The evidence states that the authors use/train a Naive Bayes classifier on their data: in [1], “The naive Bayesian classifier is trained to predict the specific language label of a piece of text,” and in [13], the “naive Bayesian classifier” is used as part of the language identification method. Evidence [1] also specifies the implementation as a scikit-learn multinomial naive Bayes classifier.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says that “the naive Bayesian classifier is trained” and that the authors use “the scikit-learn multinomial naive Bayes classifier” for implementation [1].",
+      "answer_b": "Yes. The evidence states that the authors use/train a Naive Bayes classifier on their data: in [1], “The naive Bayesian classifier is trained to predict the specific language label of a piece of text,” and in [13], the “naive Bayesian classifier” is used as part of the language identification method. Evidence [1] also specifies the implementation as a scikit-learn multinomial naive Bayes classifier.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 0
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1992,
+      "greedy_chunks": 18,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.5253695175051689,
+      "fitness_end": 0.5329041540622712,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 6,
+    "question": "What dataset is used to train the model?",
+    "ground_truth": "2,50,000 tweets; Stock opening and closing prices of Microsoft from August 31st, 2015 to August 25th, 2016",
+    "paper_title": "Sentiment Analysis of Twitter Data for Predicting Stock Market Movements",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single specific dataset used to train “the model.” Several chunks mention training data in general, but none clearly name one dataset for the model in question. For example, chunk [10] says the model is pre-trained on “the large dataset \\(\\mathcal{A}\\) and \\(\\mathcal{M}\\),” but does not name those datasets, and chunk [35] only says the models were trained on “4 machine translation datasets” without listing them. Therefore, I cannot determine the exact dataset from the provided evidence.",
+      "answer_b": "The evidence does not identify a single specific dataset used to train “the model” in general. Several chunks mention training data or datasets, but they refer to different papers/models:\n\n- Some papers say the model is trained on the dataset collected in that study, but do not name it explicitly, e.g. “the training data set” in [32] and “the dataset” in [30].\n- Others specify particular datasets for their own experiments, such as the Google dataset/news articles in [33] or the SIGHAN Bakeoff 2005 datasets in [24].\n\nSo, based only on the provided evidence, the dataset used to train the model is **not sufficiently specified**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not identify a single specific dataset used to train “the model” in general. Several chunks mention training data or datasets, but they refer to different papers/models:\n\n- Some papers say the model is trained on the dataset collected in that study, but do not name it explicitly, e.g. “the training data set” in [32] and “the dataset” in [30].\n- Others specify particular datasets for their own experiments, such as the Google dataset/news articles in [33] or the SIGHAN Bakeoff 2005 datasets in [24].\n\nSo, based only on the provided evidence, the dataset used to train the model is **not sufficiently specified**.",
+      "answer_b": "The evidence is insufficient to identify a single dataset used to train “the model.” Several chunks mention training data or datasets, but none clearly specify one unique model and its training dataset in the question’s context.\n\nRelevant evidence:\n- Chunk [1] says the dataset has training, development, and test splits, but does not name the dataset.\n- Chunk [11] says they used “the data we used for training the model,” but does not specify which dataset.\n- Chunk [23] says the dataset and code are publicly available, but does not name the dataset used for training the model.\n\nSo, based only on the provided evidence, the dataset used to train the model cannot be determined.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 36,
+      "ga_tokens": 1998,
+      "greedy_chunks": 45,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 30,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5796991989016533,
+      "fitness_end": 0.5893393874168396,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 7,
+    "question": "what are the baseline systems?",
+    "ground_truth": " the dl4mt-tutorial",
+    "paper_title": "Edinburgh Neural Machine Translation Systems for WMT 16",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is **insufficient to identify a single set of “the baseline systems”** because multiple papers in the provided evidence mention baselines, and the question does not specify which paper/task it refers to.\n\nIf you mean the **Copenhagen at CoNLL--SIGMORPHON 2018** paper, the baseline system is described as:\n- an **encoder-decoder on character sequences** that takes a lemma as input and generates a word form, conditioned on context [31]\n- it concatenates **embeddings for context word forms, lemmas, and MSDs** into a context vector, then uses an **LSTM encoder** and **LSTM decoder with attention** [31]\n- the authors state their system is a **modification of the provided CoNLL–SIGMORPHON 2018 baseline system** [10]\n\nIf you mean another paper, please specify which one.",
+      "answer_b": "The evidence is insufficient to identify a single specific set of “baseline systems” for the question as written, because the paper excerpts mention many different tasks and different baselines across them.\n\nWhat can be said from the evidence is that several papers explicitly introduce baselines or baseline systems, for example:\n- “the baseline system” in Copenhagen at CoNLL--SIGMORPHON 2018 [1], [7], [13]\n- “three kinds of baselines” in Automatic Judgment Prediction via Legal Reading Comprehension [2]\n- “the following baselines” in multiple papers such as [10], [15], [16], [17], [28], [31]\n- specific baseline types like majority-class baselines [21], random baseline [22], lexical-feature baseline [23], and logistic regression baseline [32]\n\nHowever, the evidence does not provide enough context to determine which paper or task the question refers to, so I cannot name “the baseline systems” uniquely from the provided chunks alone.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper does not specify a single set of baseline systems in the provided evidence. It only says that “three kinds of baselines” were adopted and re-implemented, but the actual baseline systems are not listed in the evidence chunk provided ([35]). Evidence from other chunks mentions baseline systems in different papers, but not for this paper’s question. So the baseline systems cannot be identified from the provided evidence.",
+      "answer_b": "The evidence is insufficient to identify a single specific set of “baseline systems” for the question as written, because the paper excerpts mention many different tasks and different baselines across them.\n\nWhat can be said from the evidence is that several papers explicitly introduce baselines or baseline systems, for example:\n- “the baseline system” in Copenhagen at CoNLL--SIGMORPHON 2018 [1], [7], [13]\n- “three kinds of baselines” in Automatic Judgment Prediction via Legal Reading Comprehension [2]\n- “the following baselines” in multiple papers such as [10], [15], [16], [17], [28], [31]\n- specific baseline types like majority-class baselines [21], random baseline [22], lexical-feature baseline [23], and logistic regression baseline [32]\n\nHowever, the evidence does not provide enough context to determine which paper or task the question refers to, so I cannot name “the baseline systems” uniquely from the provided chunks alone.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 35,
+      "ga_tokens": 1997,
+      "greedy_chunks": 41,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 35,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6479256480932236,
+      "fitness_end": 0.6541449040174484,
+      "generations": 26
+    }
+  },
+  {
+    "q_idx": 8,
+    "question": "Where does the data come from?",
+    "ground_truth": "For ins scope data collection:crowd workers which provide questions and commands related to topic domains and additional data the rephrase and scenario crowdsourcing tasks proposed by BIBREF2 is used. \nFor out of scope data collection:  from workers mistakes-queries written for one of the 150 intents that did not actually match any of the intents and using scoping and scenario tasks with prompts based on topic areas found on Quora, Wikipedia, and elsewhere.",
+    "paper_title": "An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that the data come from **multiple sources**, but it is **not enough to identify one specific source for the dataset in question**.\n\nRelevant evidence:\n- The paper says the next step is “deciding on the data sources, collecting and compiling the dataset” [7].\n- It also notes that researchers may work with “multiple data sources,” such as “traditional media, web archives, Twitter and Facebook, campaign manifestos” [13].\n- Another passage mentions that data can come from “born-digital sources,” e.g., social media [9], and that data may also be gathered from archived web pages via the Internet Archive’s Wayback Machine [15].\n\nSo, **the data come from selected data sources, potentially multiple and possibly born-digital sources, but the exact source is not specified in the provided evidence** [7, 9, 13, 15].",
+      "answer_b": "The evidence is insufficient to answer this precisely for the specific dataset in question. The provided chunks mention several different data sources across different papers, but none identify the source for the dataset referenced in chunk [36]. Chunk [36] only says the Deepset-AI Covid-QA dataset was downloaded, but the actual source URL or origin is not included.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that the data come from **multiple sources**, but it is **not enough to identify one specific source for the dataset in question**.\n\nRelevant evidence:\n- The paper says the next step is “deciding on the data sources, collecting and compiling the dataset” [7].\n- It also notes that researchers may work with “multiple data sources,” such as “traditional media, web archives, Twitter and Facebook, campaign manifestos” [13].\n- Another passage mentions that data can come from “born-digital sources,” e.g., social media [9], and that data may also be gathered from archived web pages via the Internet Archive’s Wayback Machine [15].\n\nSo, **the data come from selected data sources, potentially multiple and possibly born-digital sources, but the exact source is not specified in the provided evidence** [7, 9, 13, 15].",
+      "answer_b": "The evidence does not identify a single dataset for the question “Where does the data come from?” across all chunks. The only explicit data-source descriptions are:\n\n- Collected from the internet, specifically ancient Chinese history records and articles written by celebrities, for the ancient-modern Chinese dataset [7].\n- Collected via the Reddit API for the CMV dataset [12].\n- Publicly available car reviews scraped from cars.usnews.com using web-scraping tools [6].\n- Provided by HGV GmbH for e-book annotation data [9].\n- Incident reports submitted to the NRLS for the health-record clustering dataset [15].\n\nIf you meant one specific paper/dataset, the evidence is insufficient to determine the source without that context.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 28,
+      "ga_tokens": 2000,
+      "greedy_chunks": 36,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5682228952646255,
+      "fitness_end": 0.5783465176820755,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 9,
+    "question": "What extracted features were most influencial on performance?",
+    "ground_truth": "BERT",
+    "paper_title": "Neural Architectures for Fine-Grained Propaganda Detection in News",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single set of “most influential” extracted features across the paper. The provided chunks describe feature ranking, ablation, or feature-combination experiments, but they do not give a unified result for the paper as a whole.\n\nWhat can be said from the evidence:\n- In the sarcasm detection paper, **gaze features** dominated the top-ranked features: **16 of the top 20** features were gaze features, and **Average Fixation Duration per Word** and **Largest Regression Position** were the two most significant features [9].\n- In the Wikipedia article quality paper, the authors report **Information Gain** for features, but the excerpt does not state which specific features were most influential [12].\n- In the Wikipedia entity placement paper, **relative entity frequency from the salience feature group** was close to the performance of all features combined, while **authority and novelty features** further improved precision by about **7%–10%** [14].\n- In the dependency-based reordering paper, **DS features** improved over baseline, and combining **DS features with Path features** gave the best result [8].\n\nSo, based only on the provided evidence, the most clearly influential features mentioned are **gaze features** in [9], but there is **not enough evidence to generalize this to the entire paper set or to name one universal most influential feature set**.",
+      "answer_b": "The evidence is **insufficient to identify a single set of extracted features that were most influential on performance** across the paper(s) provided.\n\nWhat the evidence does show is that several papers analyzed feature importance or feature combinations:\n\n- In the sarcasm detection paper, the authors say they “analyze the importance of features” and report that **gaze features dominated the top-ranked features**: “**16 out of top 20 features**” were gaze features, and **Average Fixation Duration per Word** and **Largest Regression Position** were the two most significant features ([20]).\n- In the SMT reordering paper, **DS features** improved over baseline and DDP, and combining **DS + Path** gave the best result ([9]).\n- In the tweet emotion intensity paper, performance depended on **different combinations of feature extractors**, but the evidence does not specify which individual extracted features were most influential ([23]).\n- In the discourse segmentation paper, the **marker “which”** was said to contribute to improving performance ([17]).\n\nSo, based only on the provided evidence, the most clearly identified influential extracted features are the **gaze features** in [20], especially **Average Fixation Duration per Word** and **Largest Regression Position**. However, there is **not enough evidence to generalize this as the answer for all papers**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient to identify a single set of extracted features that were most influential on performance** across the paper(s) provided.\n\nWhat the evidence does show is that several papers analyzed feature importance or feature combinations:\n\n- In the sarcasm detection paper, the authors say they “analyze the importance of features” and report that **gaze features dominated the top-ranked features**: “**16 out of top 20 features**” were gaze features, and **Average Fixation Duration per Word** and **Largest Regression Position** were the two most significant features ([20]).\n- In the SMT reordering paper, **DS features** improved over baseline and DDP, and combining **DS + Path** gave the best result ([9]).\n- In the tweet emotion intensity paper, performance depended on **different combinations of feature extractors**, but the evidence does not specify which individual extracted features were most influential ([23]).\n- In the discourse segmentation paper, the **marker “which”** was said to contribute to improving performance ([17]).\n\nSo, based only on the provided evidence, the most clearly identified influential extracted features are the **gaze features** in [20], especially **Average Fixation Duration per Word** and **Largest Regression Position**. However, there is **not enough evidence to generalize this as the answer for all papers**.",
+      "answer_b": "The evidence is insufficient to identify a specific set of extracted features that were “most influential on performance.” The paper evidence only says that additional experiments were conducted to understand feature impact, but it does not name which extracted features had the greatest influence in the provided chunks [7], [20], or [32].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1999,
+      "greedy_chunks": 31,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 32,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5721864625811577,
+      "fitness_end": 0.5780351802706718,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 10,
+    "question": "Did they use a crowdsourcing platform for annotations?",
+    "ground_truth": "No",
+    "paper_title": "How big is big enough? Unsupervised word sense disambiguation using a very large corpus",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says they used a crowdsourcing platform for annotations in multiple places:\n\n- In the pilot study, “the proposed crowdsourcing scheme” was used to obtain importance annotations, and it was described as efficient and scalable ([1]).\n- Another paper explicitly says “the final annotations can be collected using a crowdsourcing platform” ([3]).\n- A dataset collection process states, “we used the crowdsourcing platform CrowdFlower (CF) for our data collection” ([20]).\n\nSo, based on the evidence, the answer is yes ([1], [3], [20]).",
+      "answer_b": "Yes. The paper explicitly says they used a crowdsourcing platform for collecting annotations: “The final annotations can be collected using a crowdsourcing platform” [7]. It also mentions using “crowdworkers on Amazon Mechanical Turk (AMT)” to label data [11], and that “a practical approach for collecting a sufficiently large corpus would be to use crowdsourcing platforms like Amazon Mechanical Turk (MTurk)” [8].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The paper states that they used a crowdsourcing platform for data collection/annotations: “we used the crowdsourcing platform CrowdFlower (CF) for our data collection” [6]. It also describes annotations being done by crowdworkers in other studies, e.g., “The dataset includes 12K annotated question and answer pairs. Each post is manually labeled by three workers” [3], but the direct evidence for this paper’s use of a crowdsourcing platform is [6].",
+      "answer_b": "Yes. The evidence says they used a crowdsourcing platform for annotations in multiple places:\n\n- In the pilot study, “the proposed crowdsourcing scheme” was used to obtain importance annotations, and it was described as efficient and scalable ([1]).\n- Another paper explicitly says “the final annotations can be collected using a crowdsourcing platform” ([3]).\n- A dataset collection process states, “we used the crowdsourcing platform CrowdFlower (CF) for our data collection” ([20]).\n\nSo, based on the evidence, the answer is yes ([1], [3], [20]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1990,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5820155620574952,
+      "fitness_end": 0.5890813678503036,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 11,
+    "question": "Do they use other evaluation metrics besides ROUGE?",
+    "ground_truth": "Yes",
+    "paper_title": "Ranking Sentences for Extractive Summarization with Reinforcement Learning",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows they use other evaluation metrics besides ROUGE.\n\n- In one summarization study, experiments were conducted “with **ROUGE and METEOR** scores as automatic evaluation metrics” ([5]).\n- Another paper reports that a model “obtained the highest scores with the **METEOR and BLEU-3** metrics but lagged behind … with the **ROUGE** and CIDEr metrics” ([3]).\n- A different work explicitly says they use “**ROUGE and METEOR**” for evaluation ([5]), and another mentions “**BLEU scores**” alongside human analysis ([19]).\n- One paper also notes that the proposed alternative metric had “much higher and more consistent correlations with manual judgments in comparison to the well-established **Rouge**” ([12]), indicating a metric other than ROUGE was used.\n\nSo, based on the evidence, **yes, they do use other evaluation metrics besides ROUGE** ([3], [5], [12], [19]).",
+      "answer_b": "Yes. The evidence shows several papers using evaluation metrics besides ROUGE, including:\n\n- **METEOR** alongside ROUGE for summarization experiments ([5]).\n- **Macro-average F1-score** for stance detection ([10]) and **precision/recall/F1** for article-entity placement ([18]).\n- **BLEU** and human evaluation metrics such as **adequacy, fluency, and relative ranking** for machine translation ([20]).\n- **Pearson correlation with human judgments** to evaluate automatic metrics in table-to-text generation ([16]).\n- **Exact Match** is mentioned as a metric, though noted as problematic in one setting ([9]).\n- **Human evaluation / qualitative evaluation** is also used in multiple papers ([9], [20], [21]).\n\nSo, based on the evidence, they do use other evaluation metrics besides ROUGE ([5], [9], [10], [16], [18], [20], [21]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows they use other evaluation metrics besides ROUGE.\n\n- In one summarization study, experiments were conducted “with **ROUGE and METEOR** scores as automatic evaluation metrics” ([5]).\n- Another paper reports that a model “obtained the highest scores with the **METEOR and BLEU-3** metrics but lagged behind … with the **ROUGE** and CIDEr metrics” ([3]).\n- A different work explicitly says they use “**ROUGE and METEOR**” for evaluation ([5]), and another mentions “**BLEU scores**” alongside human analysis ([19]).\n- One paper also notes that the proposed alternative metric had “much higher and more consistent correlations with manual judgments in comparison to the well-established **Rouge**” ([12]), indicating a metric other than ROUGE was used.\n\nSo, based on the evidence, **yes, they do use other evaluation metrics besides ROUGE** ([3], [5], [12], [19]).",
+      "answer_b": "Yes. The evidence shows they use other evaluation metrics besides ROUGE in several papers:\n\n- **ROUGE and METEOR** are used together for summarization evaluation in one study ([12]).\n- **F1-score and precision** are used for clause alignment evaluation ([19]).\n- **MAP and nDCG** are used for ranking quality evaluation ([16]).\n- **Macro-averaged MAE** is used for fine-grained sentiment analysis ([11]).\n- **BLEU/SPICE** are mentioned as evaluation scores in image captioning ([10]).\n- **RMSE** is used to evaluate style transfer judgments ([6]).\n- **Human evaluation / judgment scores** are also used in multiple papers ([13], [14], [18]).\n\nSo, based on the evidence, **yes, they do use other evaluation metrics besides ROUGE** ([12], [16], [19], [11], [10], [6], [13], [14], [18]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1998,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.5915164574980736,
+      "fitness_end": 0.5978431090712547,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 12,
+    "question": "What is specific to multi-granularity and multi-tasking neural arhiteture design?",
+    "ground_truth": "An output layer for each task",
+    "paper_title": "Neural Architectures for Fine-Grained Propaganda Detection in News",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates that a **multi-granularity and multi-tasking neural architecture** is designed to **jointly learn related tasks at different levels of granularity**, often by **sharing information through shared layers or representations**:\n\n- In multi-task learning, the model “takes advantage of the multiplicity of interdependent tasks while jointly learning them,” and this is useful when tasks are correlated because the learner can use “shared information” to improve generalization ([6]).\n- More specifically, multi-task learning is described as simultaneous optimization of multiple loss functions, with knowledge transferred “through the use of one or multiple shared layers” ([9]).\n- A concrete example of **multi-granularity** design is a system that “takes a joint learning approach to the sentence- and phrase-level tasks,” concatenating the representation of the less granular task with the more fine-grained task using learned weights ([12]).\n\nSo, what is specific to such architectures is **joint learning across related tasks or levels of granularity, with shared representations/layers and task-specific outputs combined to transfer knowledge and improve generalization** ([6], [9], [12]).",
+      "answer_b": "The evidence suggests that a **multi-granularity and multi-tasking neural architecture** is designed to combine information from **different levels of granularity** and to **optimize multiple tasks jointly**.\n\n- For **multi-granularity**, the architecture can use representations from both a **less granular task** and a **more fine-grained task**, and **concatenate** them with learned weights ([21]).\n- For **multi-tasking**, the model is trained with **simultaneous optimization of multiple loss functions**, often using **shared layers** to transfer knowledge between tasks and improve generalization ([20]).\n- A related example of multi-task training shows that different tasks can be trained together by assigning them proportions of the training time, such as randomly choosing among tasks during pre-training ([14]) or using weighted task mixtures in baseline experiments ([4]).\n\nSo, what is specific is the combination of:\n1. **multiple task objectives trained jointly**, and  \n2. **information sharing across tasks or granularity levels via shared layers or concatenated representations** ([20], [21], [14], [4]).\n\nEvidence is sufficient for this general description, but it does not provide a more formal definition beyond these design features.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence suggests that **multi-granularity and multi-task neural architecture design is characterized by jointly learning related tasks and combining representations from different levels of granularity**, often with **shared parameters or learned weights**.\n\nSpecific evidence:\n- A multitask approach leverages “**the multiplicity of interdependent tasks while jointly learning them**,” and if tasks are correlated, the model can use “**shared information**” to improve generalization [6].\n- In a multi-granularity neural network, the system uses a **joint learning approach to sentence-level and phrase-level tasks**, “**concatenating the output representation of the less granular (sentence-level) task with the more fine-grained task using learned weights**” [15].\n- Another example of multi-task design uses **shared decoder parameters across languages** [14].\n- Multi-task baselines can also be implemented with **weighted task mixtures** such as \\(\\alpha_{st}\\), \\(\\alpha_{asr}\\), and \\(\\alpha_{mt}\\) to balance tasks during training [1].\n\nSo, what is specific is the **joint learning of correlated tasks across different granularities, with shared or weighted task representations** [6, 15, 14, 1].",
+      "answer_b": "The evidence suggests that a **multi-granularity and multi-tasking neural architecture** is designed to combine information from **different levels of granularity** and to **optimize multiple tasks jointly**.\n\n- For **multi-granularity**, the architecture can use representations from both a **less granular task** and a **more fine-grained task**, and **concatenate** them with learned weights ([21]).\n- For **multi-tasking**, the model is trained with **simultaneous optimization of multiple loss functions**, often using **shared layers** to transfer knowledge between tasks and improve generalization ([20]).\n- A related example of multi-task training shows that different tasks can be trained together by assigning them proportions of the training time, such as randomly choosing among tasks during pre-training ([14]) or using weighted task mixtures in baseline experiments ([4]).\n\nSo, what is specific is the combination of:\n1. **multiple task objectives trained jointly**, and  \n2. **information sharing across tasks or granularity levels via shared layers or concatenated representations** ([20], [21], [14], [4]).\n\nEvidence is sufficient for this general description, but it does not provide a more formal definition beyond these design features.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1999,
+      "greedy_chunks": 25,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5360264703631401,
+      "fitness_end": 0.5482791885733604,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 13,
+    "question": "How much data is needed to train the task-specific encoder?",
+    "ground_truth": "57,505 sentences",
+    "paper_title": "Predicting Annotation Difficulty to Improve Task Routing and Model Performance for Biomedical Information Extraction",
+    "ga_vs_greedy": {
+      "answer_a": "The provided evidence is insufficient to determine **how much data is needed to train the task-specific encoder**.\n\n- Evidence [13] says that **encoder pretrained models** perform better with lower amounts of training data and that the performance gap shrinks as data size increases, but it does **not specify an exact amount of data needed** to train the task-specific encoder.\n- None of the other evidence chunks give a concrete data requirement for training the task-specific encoder.",
+      "answer_b": "The evidence does **not specify how much data is needed to train the task-specific encoder**. The closest relevant information only says that the encoder is pretrained/fine-tuned with certain learning rates and warmup steps, or that smaller datasets use smaller batch sizes, but it does not state a required amount of data for training the task-specific encoder ([1], [3], [7]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence does **not** specify how much data is needed to train the task-specific encoder. The closest relevant evidence only says that task-specific output heads map sentence encoder representations to task outputs and compute loss for training, but it does not mention any data amount required for training the encoder ([2]).",
+      "answer_b": "The provided evidence is insufficient to determine **how much data is needed to train the task-specific encoder**.\n\n- Evidence [13] says that **encoder pretrained models** perform better with lower amounts of training data and that the performance gap shrinks as data size increases, but it does **not specify an exact amount of data needed** to train the task-specific encoder.\n- None of the other evidence chunks give a concrete data requirement for training the task-specific encoder.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 13,
+      "ga_tokens": 1987,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.6106713443994523,
+      "fitness_end": 0.6190618708729745,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 14,
+    "question": "What other examples of morphologically-rich languages do the authors give?",
+    "ground_truth": "Russian",
+    "paper_title": "To lemmatize or not to lemmatize: how word normalisation affects ELMo performance in word sense disambiguation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence gives several examples of morphologically rich languages, but it does not provide a single exhaustive list. The authors explicitly mention:\n\n- **Finnish** as “an agglutinative language” that is “morphologically richer than English” [1].\n- **Russian** as a “rich-morphology language” [6] and “more strongly inflected” [12].\n- **Latvian** and **Estonian** as “morphologically complex” [8].\n- **Tamil** as a morphologically rich language with agglutination [10].\n- **Indonesian** is included among typologically diverse languages, but it is not explicitly described as morphologically rich in the evidence [3].\n\nSo, based on the provided evidence, the clear examples of morphologically rich languages are **Finnish, Russian, Latvian, Estonian, and Tamil** [1, 6, 8, 10, 12].",
+      "answer_b": "The authors give several examples of morphologically rich languages in the evidence:\n\n- **Finnish** is described as “an agglutinative language like Finnish, which is morphologically richer than English” [1].\n- **Tamil** is explicitly called a morphologically rich language, with many inflectional forms for verbs and nouns [6], [9].\n- **Russian** is referred to as a “rich-morphology” language [12], [13].\n- **Arabic** is implied to have morphological patterns captured by stem templates in the “word-morph” setup [14], though the evidence does not explicitly label Arabic as morphologically rich.\n- **Turkish** appears in the context of limited semantic similarity resources, but the evidence does not explicitly call it morphologically rich [7].\n\nSo, the clearly supported examples are **Finnish, Tamil, and Russian** [1], [6], [9], [12], [13].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The authors give several examples of morphologically rich languages, including:\n\n- **Finnish** — described as “an agglutinative language like Finnish, which is morphologically richer than English” [1].\n- **Arabic** — described as “a Semitic language with derivational morphology” and detailed as having roots and templates that encode morphological features [7].\n- **Tamil** — described as “a morphologically rich language” in the context of machine translation [10].\n- **Russian** — referred to as a “rich-morphology language” [12].\n\nEvidence is sufficient for these examples [1], [7], [10], [12].",
+      "answer_b": "The authors give several examples of morphologically rich languages in the evidence:\n\n- **Finnish** is described as “an agglutinative language like Finnish, which is morphologically richer than English” [1].\n- **Tamil** is explicitly called a morphologically rich language, with many inflectional forms for verbs and nouns [6], [9].\n- **Russian** is referred to as a “rich-morphology” language [12], [13].\n- **Arabic** is implied to have morphological patterns captured by stem templates in the “word-morph” setup [14], though the evidence does not explicitly label Arabic as morphologically rich.\n- **Turkish** appears in the context of limited semantic similarity resources, but the evidence does not explicitly call it morphologically rich [7].\n\nSo, the clearly supported examples are **Finnish, Tamil, and Russian** [1], [6], [9], [12], [13].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1999,
+      "greedy_chunks": 14,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6222571969032287,
+      "fitness_end": 0.6251170754432678,
+      "generations": 21
+    }
+  },
+  {
+    "q_idx": 15,
+    "question": "What other models do they compare to?",
+    "ground_truth": "SAN Baseline, BNA, DocQA, R.M-Reader, R.M-Reader+Verifier and DocQA+ELMo",
+    "paper_title": "Stochastic Answer Networks for SQuAD 2.0",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify **which specific paper** “they” refers to and therefore insufficient to say what “other models” were compared to.\n\nWhat the evidence does show is that several papers mention comparisons to baselines or previous models, for example:\n- “We compare our models against the following five baselines” [2]\n- “We compare with the following models” [4]\n- “We compare our model with the following state-of-art generative models” [20]\n- “We conducted extensive experiments on our models and compared against the previous methods” [22]\n\nBut none of the provided chunks specify the exact set of “other models” for the question as asked.",
+      "answer_b": "The evidence is insufficient to identify the specific “other models” being compared, because the provided chunks only say that the authors compare against baselines or prior methods, but do not list the model names in the relevant chunks.\n\nFor example:\n- “We compare with the following models” appears in several chunks, but no models are named in those chunks ([1], [2], [5], [6], [8], [10], [32], [34], [38], [42], [49]).\n- Some chunks mention comparisons to prior methods or previous models, but again without naming them in the relevant comparison statement ([12], [13], [19], [43]).\n\nSo, based only on the provided evidence, I cannot specify which other models they compare to.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify **which specific paper** “they” refers to and therefore insufficient to say what “other models” were compared to.\n\nWhat the evidence does show is that several papers mention comparisons to baselines or previous models, for example:\n- “We compare our models against the following five baselines” [2]\n- “We compare with the following models” [4]\n- “We compare our model with the following state-of-art generative models” [20]\n- “We conducted extensive experiments on our models and compared against the previous methods” [22]\n\nBut none of the provided chunks specify the exact set of “other models” for the question as asked.",
+      "answer_b": "The evidence is insufficient to identify the specific “other models” being compared. The only relevant chunk says, “We compare with the following models” but does not list them ([1]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 29,
+      "ga_tokens": 1998,
+      "greedy_chunks": 50,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 30,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5902677983045578,
+      "fitness_end": 0.6024454951286315,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 16,
+    "question": "What are the state of the art models?",
+    "ground_truth": "BIBREF9 ; BIBREF8 ",
+    "paper_title": "A Deeper Look into Sarcastic Tweets Using Deep Convolutional Neural Networks",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify which specific models are “state of the art” in general. The only direct mention is that one paper says it compares against “the following state-of-art generative models” but does not name them in the provided excerpt ([8]). Another paper says it uses “cutting-edge models” and makes “state-of-the-art models” available, but again does not list them ([3], [32]).",
+      "answer_b": "The evidence is insufficient to identify a specific set of “state of the art models.”\n\nWhat the paper evidence does show is only that some studies compare against “state-of-the-art models” or “current state-of-the-art” in general, for example:\n- jiant aims to make “implementations of state-of-the-art models available for experimentation” [1, 49].\n- Several papers say they compare with “state-of-art generative models” or “state-of-the-art EL methods” [8, 29].\n- One paper says it compares against “the current state-of-the-art” [6].\n\nHowever, none of the provided evidence names which models are the state-of-the-art models in question.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify which specific models are “state of the art” in general. The only direct mention is that one paper says it compares against “the following state-of-art generative models” but does not name them in the provided excerpt ([8]). Another paper says it uses “cutting-edge models” and makes “state-of-the-art models” available, but again does not list them ([3], [32]).",
+      "answer_b": "The evidence is insufficient to identify a specific set of “state of the art models” across the papers. The closest relevant evidence only says that some papers compare against or use state-of-the-art models, but it does not enumerate them comprehensively.\n\nRelevant evidence:\n- [1] says jiant should make “implementations of state-of-the-art models available for experimentation.”\n- [11] mentions “three of the most popular transfer learning models: various versions of ELMo, BERT, and RoBERTa.”\n- [23] says QANet was chosen because it “achieves the second best performance on SQuAD.”\n- [28] says incorporating Dolores into existing state-of-the-art models improves performance.\n\nHowever, none of the chunks provide a definitive list of “the state of the art models” in general.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 44,
+      "ga_tokens": 1992,
+      "greedy_chunks": 55,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 43,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5387904971837998,
+      "fitness_end": 0.5463067203760147,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 17,
+    "question": "What do they mean by a person's industry?",
+    "ground_truth": "the aggregate of enterprises in a particular field",
+    "paper_title": "Predicting the Industry of Users on Social Media",
+    "ga_vs_greedy": {
+      "answer_a": "A person’s **industry** means **“the aggregate of enterprises in a particular field”** [3].",
+      "answer_b": "A person’s “industry” means “the aggregate of enterprises in a particular field” [12].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "A person’s **industry** means **“the aggregate of enterprises in a particular field”** [3].",
+      "answer_b": "A person’s **industry** refers to the **economic activity or sector they work in**, organized by standardized industry taxonomies based on similar production processes, products or services, delivery systems, or behavior in financial markets ([13]). The paper also treats it as a **profile field** used to categorize users, with examples like automotive, tourism, investment banking, and banking ([19], [31], [30]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 1997,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 35,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.537260864675045,
+      "fitness_end": 0.5483771502971649,
+      "generations": 39
+    }
+  },
+  {
+    "q_idx": 18,
+    "question": "Is the student reflection data very different from the newspaper data?  ",
+    "ground_truth": "Yes",
+    "paper_title": "Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis",
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The paper says the student reflection dataset is a “small corpus” and that the authors explored tuning a model trained on newspaper data to improve performance on student reflections, implying the two are different domains ([2], [9]). However, the evidence does **not** explicitly say the student reflection data is “very different” from newspaper data in content or distribution, only that domain transfer from newspaper data was useful ([2], [9]).",
+      "answer_b": "The evidence does **not** directly say whether the student reflection data is “very different” from the newspaper data. It only says that the authors **tuned a state-of-the-art model trained on newspaper data on student reflection data** and that this **improved ROUGE scores** compared with models trained on just student reflection data or just newspaper data ([4]). This suggests the two domains were different enough to motivate **domain transfer**, but the paper does **not explicitly characterize how different** they are ([4], [6]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not** directly say whether the student reflection data is “very different” from the newspaper data. It only says that the authors **tuned a state-of-the-art model trained on newspaper data on student reflection data** and that this **improved ROUGE scores** compared with models trained on just student reflection data or just newspaper data ([4]). This suggests the two domains were different enough to motivate **domain transfer**, but the paper does **not explicitly characterize how different** they are ([4], [6]).",
+      "answer_b": "Yes. The student reflection data is described as student comments collected after classroom lectures in response to instructor prompts about what was interesting or confusing, forming “student reflection documents” for abstractive summarization ([1]). In contrast, the newspaper data in the provided evidence is discussed as “news articles” paired with entities for Wikipedia page relevance ([2]) and as a source with strong position bias compared to scientific papers ([13]). These are clearly different data types and purposes, so the student reflection data is very different from the newspaper data ([1], [2], [13]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 13,
+      "ga_tokens": 1999,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5544756039977073,
+      "fitness_end": 0.5658235028386116,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 19,
+    "question": "Who were the human evaluators used?",
+    "ground_truth": "20 evaluators were recruited from our institution and asked to each perform 20 annotations",
+    "paper_title": "Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify who the human evaluators were in the paper. The only relevant evidence says that human evaluation was conducted, but does not specify the evaluators’ identities or background in the provided chunks. For example, chunk [26] mentions “The human evaluation Kappa co-efficient results are calculated with respect to...” but does not state who the evaluators were.",
+      "answer_b": "The evidence does not identify a single set of human evaluators across the papers. It mentions different evaluator groups in different studies:\n\n- MTurk workers were used in one user study [1], with 15 users in the dataset [4].\n- In another study, 3 people participated in each of two surveys (English and Estonian) [2].\n- A human evaluation with 12 participants, all affiliated project researchers, was conducted in another paper [11].\n\nSo, based on the provided evidence, the human evaluators were **MTurk workers, small groups of human participants, and project researchers**, depending on the study [1][2][4][11].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify who the human evaluators were in the paper. The only relevant evidence says that human evaluation was conducted, but does not specify the evaluators’ identities or background in the provided chunks. For example, chunk [26] mentions “The human evaluation Kappa co-efficient results are calculated with respect to...” but does not state who the evaluators were.",
+      "answer_b": "The paper says the human evaluators were **crowd workers on Amazon Mechanical Turk** for the story evaluation study [29]. It also says **three graduates who passed the intermediate English test (College English Test Band 6) and were familiar with NBA games** performed the human evaluation in another experiment [23]. In the zero-shot monolingual translation study, **3 people participated in each survey** [6]. \n\nEvidence is insufficient to identify a single set of human evaluators across all papers/chunks.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 1994,
+      "greedy_chunks": 24,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 33,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5347440898418426,
+      "fitness_end": 0.5486927479505539,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 20,
+    "question": "How much better than the baseline is LiLi?",
+    "ground_truth": "In case of Freebase knowledge base, LiLi model had better F1 score than the single model by 0.20 , 0.01, 0.159 for kwn, unk, and all test Rel type.  The values for WordNet are 0.25, 0.1, 0.2. \n",
+    "paper_title": "Towards a Continuous Knowledge Learning Engine for Chatbots",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not provide a single overall numeric amount by which LiLi is better than “the baseline.” It only states that LiLi outperforms specific baselines in certain settings, but the exact improvement values are redacted as `INLINEFORM` placeholders in the evidence.\n\nRelevant evidence:\n- LiLi “outperforms Sep with INLINEFORM12” and, under few-clue training, “outperforms Sep with INLINEFORM14 on Freebase considering MCC” [4].\n- LiLi’s guessing mechanism works better “( INLINEFORM17 ) than blind guessing (BG)” [4].\n- The past task selection mechanism improves performance over “w/o PTS” [4], and [7] defines w/o PTS as not asking for additional clues.\n\nSo, based only on the provided evidence, the amount better is **not specified**.",
+      "answer_b": "The evidence is insufficient to determine **how much better LiLi is than the baseline** in a single numeric amount.\n\nWhat the paper does say is that LiLi **outperforms Sep** on both KBs and all relation types, and that the improvement is statistically significant, but the exact numeric difference is not provided in the evidence chunks shown ([3]). It also notes other comparative improvements such as over **F-th** and **BG**, but again without a single overall “how much better” value ([3]).\n\nSo, based only on the provided evidence, I can say: **LiLi is better than the baseline(s), but the exact amount is not specified** ([3]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not provide a single overall numeric amount by which LiLi is better than “the baseline.” It only states that LiLi outperforms specific baselines in certain settings, but the exact improvement values are redacted as `INLINEFORM` placeholders in the evidence.\n\nRelevant evidence:\n- LiLi “outperforms Sep with INLINEFORM12” and, under few-clue training, “outperforms Sep with INLINEFORM14 on Freebase considering MCC” [4].\n- LiLi’s guessing mechanism works better “( INLINEFORM17 ) than blind guessing (BG)” [4].\n- The past task selection mechanism improves performance over “w/o PTS” [4], and [7] defines w/o PTS as not asking for additional clues.\n\nSo, based only on the provided evidence, the amount better is **not specified**.",
+      "answer_b": "The evidence does **not provide a direct numeric comparison** of LiLi against a baseline in terms of “how much better” overall. It only says that **LiLi’s performance improves significantly as it acquires more clues from the user** and that the results show **“the effectiveness of LiLi’s guessing mechanism and continual learning ability”** with average positive F1 of **0.57 on FB** and **0.62 on WN** under minimal user participation [22].  \n\nHowever, the baseline performance values needed to compute “how much better” are **not given** in the provided evidence, so the exact improvement cannot be determined from these chunks [22], [5].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.2857142857142857,
+      "greedy": 0.5714285714285714,
+      "mmr": 0.2857142857142857,
+      "n_gold": 7
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1995,
+      "greedy_chunks": 24,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6258279785513878,
+      "fitness_end": 0.6309730544686317,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 21,
+    "question": "what debates dataset was used?",
+    "ground_truth": "Intelligence Squared Debates",
+    "paper_title": "Conversational flow in Oxford-style debates",
+    "ga_vs_greedy": {
+      "answer_a": "The paper used the **Intelligence Squared Debates (IQ2)** dataset, consisting of transcripts of all US Oxford-style debates held from **September 2006 to September 2015** ([1], [8]). It includes **108 debates** in total ([1]).",
+      "answer_b": "The debates dataset used was the **Intelligence Squared (IQ2) debate transcripts dataset**: transcripts of all IQ2 debates held in the US from September 2006 to September 2015, totaling 108 debates [1]. The paper also says these were **Oxford-style debates** from the public debate series “Intelligence Squared Debates” [9].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The debates dataset used was the **Intelligence Squared (IQ2) debate dataset**: the transcripts of all IQ2 debates held in the US from September 2006 to September 2015, totaling 108 debates [1].",
+      "answer_b": "The paper used the **Intelligence Squared Debates (IQ2)** dataset, consisting of transcripts of all US Oxford-style debates held from **September 2006 to September 2015** ([1], [8]). It includes **108 debates** in total ([1]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1982,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5927170976996422,
+      "fitness_end": 0.5971238106489182,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 22,
+    "question": "Which architecture do they use for the encoder and decoder?",
+    "ground_truth": "In encoder they use convolutional, NIN and bidirectional LSTM layers and in decoder they use unidirectional LSTM ",
+    "paper_title": "Attention-based Wav2Text with Feature Transfer Learning",
+    "ga_vs_greedy": {
+      "answer_a": "The paper uses a **Transformer-style encoder-decoder architecture**. Specifically, the **encoder** is a stack of identical layers, and each layer has **multi-head self-attention** plus a **position-wise fully connected feed-forward network**; the **decoder** is also a stack of identical layers and includes those two sub-layers plus a **third multi-head attention sub-layer over the encoder outputs** [1]. This is also described as the Transformer encoder having a stack of \\(N\\) identical layers with self-attention and feed-forward layers [5].",
+      "answer_b": "They use a **Transformer-style encoder-decoder architecture**. Specifically, the encoder is “a stack of N identical layers,” and each layer has **one multi-head self-attention layer** and **one position-wise fully connected feed-forward layer**; the decoder is similarly a stack of identical layers, and in addition to those two sub-layers, it includes **a third multi-head attention sub-layer over the encoder outputs** [8]. This is also described in the Transformer NMT paper as the encoder and decoder each being stacks of identical layers, with the decoder attending to the encoder stack output [1].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates they use a **Transformer-style encoder-decoder architecture** in at least one of the cited systems: the **encoder** is “a stack of identical layers,” each with **multi-head self-attention** and a **position-wise feed-forward network**, and the **decoder** is also “a stack of identical layers” with those two sub-layers plus a **third multi-head attention sub-layer over the encoder output** [1].  \n\nHowever, the evidence is **insufficient to determine a single architecture for “they”** because multiple papers describe different encoder/decoder designs, including GRU-based decoders [18], LSTM-based decoders [13], and fully convolutional/WaveNet sub-networks [19].",
+      "answer_b": "They use a **Transformer-style encoder-decoder architecture**. Specifically, the encoder is “a stack of N identical layers,” and each layer has **one multi-head self-attention layer** and **one position-wise fully connected feed-forward layer**; the decoder is similarly a stack of identical layers, and in addition to those two sub-layers, it includes **a third multi-head attention sub-layer over the encoder outputs** [8]. This is also described in the Transformer NMT paper as the encoder and decoder each being stacks of identical layers, with the decoder attending to the encoder stack output [1].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 2000,
+      "greedy_chunks": 26,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6215127378702163,
+      "fitness_end": 0.6275533869862556,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 23,
+    "question": "What examples of the difficulties presented by the context-dependent nature of online aggression do they authors give?",
+    "ground_truth": "detecting abusive language extremely laborious; it is difficult to build a large and reliable dataset",
+    "paper_title": "Comparative Studies of Detecting Abusive Language on Twitter",
+    "ga_vs_greedy": {
+      "answer_a": "The authors give examples showing that a post’s meaning can depend on surrounding context, making abuse harder to detect:\n\n- A tweet may be labeled abusive because of vulgar language, but its true intention is clearer only when looking at the tweet it replies to or quotes ([4], [11]).\n- Context tweets can be important for understanding the abusive tweet and for identifying the target of the malice ([8], [11]).\n- More generally, the paper notes that abusive language can be directed at a specific individual/entity or at a generalized group, and can be explicit or implicit, which adds to the difficulty of classification ([5]).\n- Another example of context dependence is that the same word can have different associations across datasets/topics: in a Twitter dataset heavy on sexism and racism, “slave” is similar to targets of racism and sexism, while in a Wikipedia dataset about personal attacks it is not ([10]).\n\nThese examples show that online aggression is not always interpretable from the text alone; surrounding conversational context and dataset/topic context matter ([4], [8], [10], [11]).",
+      "answer_b": "The authors give examples showing that online aggression can be hard to interpret without context:\n\n- In abusive-language detection, a tweet may be labeled abusive because of vulgar language, but “the intention of the user can be better understood with its context tweet” ([9]).\n- They also note that the context tweet is important for understanding the abusive tweet, especially for identifying “the target of the malice” ([8]).\n- More generally, the paper on offensive posts says prior work had not explored the target of offensive language, even though it matters when the abuse is directed at “a specific individual or entity” versus “a generalized group” ([11]).\n- It further distinguishes targets as individual, group, or other, showing that the meaning of offensive language depends on who or what is being targeted ([16], [12]).\n\nSo, the difficulty is that the same aggressive wording can mean different things depending on surrounding conversation and the intended target ([8], [9], [11], [12], [16]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The authors give examples showing that context is needed to interpret whether language is actually aggressive:\n\n- In one example, a post may be labeled abusive because it uses vulgar language, but “the intention of the user can be better understood with its context tweet” [8].\n- They also note that offensive language can be directed at different targets, including an individual, group, or other, and that insults and threats aimed at an individual are often considered cyberbullying [6], [15].\n- More generally, they emphasize that online antisocial behavior includes harassment, cyberbullying, and general aggression, which can vary by situation and context [1].\n\nEvidence is insufficient to provide more specific examples of context-dependent online aggression beyond these points.",
+      "answer_b": "The authors give examples showing that online aggression can be hard to interpret without context:\n\n- In abusive-language detection, a tweet may be labeled abusive because of vulgar language, but “the intention of the user can be better understood with its context tweet” ([9]).\n- They also note that the context tweet is important for understanding the abusive tweet, especially for identifying “the target of the malice” ([8]).\n- More generally, the paper on offensive posts says prior work had not explored the target of offensive language, even though it matters when the abuse is directed at “a specific individual or entity” versus “a generalized group” ([11]).\n- It further distinguishes targets as individual, group, or other, showing that the meaning of offensive language depends on who or what is being targeted ([16], [12]).\n\nSo, the difficulty is that the same aggressive wording can mean different things depending on surrounding conversation and the intended target ([8], [9], [11], [12], [16]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 2000,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5602086752653122,
+      "fitness_end": 0.5777422219514847,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 24,
+    "question": "what dataset was used?",
+    "ground_truth": "WASSA-2017 Shared Task on Emotion Intensity",
+    "paper_title": "Seernet at EmoInt-2017: Tweet Emotion Intensity Estimator",
+    "ga_vs_greedy": {
+      "answer_a": "The paper used the **TAC 2014 dataset** for the pyramid annotations, which were released through a public repository [40]. Evidence does not specify any other dataset used.",
+      "answer_b": "The evidence is insufficient to identify a single specific dataset used. The only explicit dataset-related statement in the provided evidence is that the dataset was “biased/imbalanced” ([32]), but it does not name the dataset.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a specific dataset. The only dataset-related information provided is that the dataset was “biased/imbalanced” and “comparatively smaller” in the Offensive Language Detection paper ([3], [36]), but no dataset name is given.",
+      "answer_b": "The evidence is insufficient to identify a single specific dataset used. The only explicit dataset-related statement in the provided evidence is that the dataset was “biased/imbalanced” ([32]), but it does not name the dataset.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 32,
+      "ga_tokens": 1998,
+      "greedy_chunks": 40,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 36,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5934104040265084,
+      "fitness_end": 0.5980659052729607,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 25,
+    "question": "what was the baseline?",
+    "ground_truth": "system presented by deri2016grapheme",
+    "paper_title": "Massively Multilingual Neural Grapheme-to-Phoneme Conversion",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify a single specific baseline for the question as asked. It only shows that multiple papers used different baselines, for example:\n\n- “three kinds of baselines” in one study [1]\n- “the baseline S1” and “S2” in another [20]\n- “the CoNLL–SIGMORPHON 2018 baseline” in another [23]\n\nSo, based on the provided evidence alone, the baseline cannot be determined precisely.",
+      "answer_b": "The evidence is insufficient to identify a single baseline, because the provided chunks mention many different papers and baseline setups, but the question does not specify which paper/task it refers to.\n\nExamples of baseline descriptions in the evidence include:\n- “the most frequent sense in the training corpus” for GlossBERT [45]\n- “the most frequent class in the training set” for X-Stance [28]\n- “a sliding window approach” for MCScript [9]\n- “a very simple logistic regression classifier” for NLP4IF-2019 [31]\n\nIf you meant a specific paper, please specify which one.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not identify a single specific baseline for the question. It only shows that the paper used baselines in general or lists baseline models in several different papers, but no one baseline is clearly tied to the asked paper from the provided evidence. For example, one paper says “We use the following baselines” without naming them in the excerpt [1], and another says “We choose the following three models as the baselines” without listing them here [32]. So the baseline cannot be determined from the provided evidence alone.",
+      "answer_b": "The evidence does not identify a single specific baseline for the question as asked. It only shows that multiple papers used different baselines, for example:\n\n- “three kinds of baselines” in one study [1]\n- “the baseline S1” and “S2” in another [20]\n- “the CoNLL–SIGMORPHON 2018 baseline” in another [23]\n\nSo, based on the provided evidence alone, the baseline cannot be determined precisely.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 24,
+      "ga_tokens": 1997,
+      "greedy_chunks": 45,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 32,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5612291619181633,
+      "fitness_end": 0.5757316663861275,
+      "generations": 39
+    }
+  }
+]

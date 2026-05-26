@@ -1,0 +1,83 @@
+{
+  "computed_at": "2026-05-23",
+  "judges": {
+    "primary": "Claude Opus 4.7 (Anthropic, closed)",
+    "secondary": "DeepSeek V4 Pro thinking mode (DeepSeek, closed-ish)"
+  },
+  "note": "Cohen kappa Landis-Koch: 0.41-0.60 moderate, 0.61-0.80 substantial, 0.81+ almost perfect",
+  "comparisons": {
+    "csml_ga_vs_greedy": {
+      "opus_wr": 57.4,
+      "deepseek_wr": 57.4,
+      "delta": 0.1,
+      "raw_pct": 87.0,
+      "kappa": 0.745,
+      "gwet_ac1": 0.826,
+      "n": 200
+    },
+    "csml_ga_vs_mmr": {
+      "opus_wr": 60.1,
+      "deepseek_wr": 62.2,
+      "delta": 2.1,
+      "raw_pct": 85.5,
+      "kappa": 0.705,
+      "gwet_ac1": 0.808,
+      "n": 200
+    },
+    "matsci_ga_vs_greedy": {
+      "opus_wr": 58.7,
+      "deepseek_wr": 61.1,
+      "delta": 2.4,
+      "raw_pct": 84.9,
+      "kappa": 0.693,
+      "gwet_ac1": 0.8,
+      "n": 199
+    },
+    "matsci_ga_vs_mmr": {
+      "opus_wr": 62.1,
+      "deepseek_wr": 59.4,
+      "delta": -2.7,
+      "raw_pct": 86.4,
+      "kappa": 0.731,
+      "gwet_ac1": 0.819,
+      "n": 199
+    },
+    "csml_hybrid_vs_bm25": {
+      "opus_wr": 57.0,
+      "deepseek_wr": 52.0,
+      "delta": -5.0,
+      "raw_pct": 83.0,
+      "kappa": 0.658,
+      "gwet_ac1": 0.663,
+      "n": 200
+    },
+    "matsci_hybrid_vs_bm25": {
+      "opus_wr": 43.7,
+      "deepseek_wr": 41.7,
+      "delta": -2.0,
+      "raw_pct": 77.0,
+      "kappa": 0.535,
+      "gwet_ac1": 0.694,
+      "n": 200
+    }
+  },
+  "summary": {
+    "kappa_range": [
+      0.535,
+      0.745
+    ],
+    "gwet_ac1_range": [
+      0.663,
+      0.826
+    ],
+    "raw_agreement_range_pct": [
+      77.0,
+      87.0
+    ],
+    "wr_delta_range_pp": [
+      -5.0,
+      2.4
+    ],
+    "directional_agreement": "6/6 comparisons agree on direction (GA wins primary; hybrid wins CSML vs BM25, loses MatSci vs BM25)"
+  }
+}

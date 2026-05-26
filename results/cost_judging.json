@@ -1,0 +1,54 @@
+[
+  {
+    "area": "csml",
+    "ts": "2026-05-19 21:47:42",
+    "input_tokens": 16304,
+    "output_tokens": 2731,
+    "cost_usd": 0.4494,
+    "cost_eur": 0.4134,
+    "pricing_usd_per_mtok": {
+      "input": 15.0,
+      "output": 75.0
+    },
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "matsci",
+    "ts": "2026-05-19 22:01:13",
+    "input_tokens": 221211,
+    "output_tokens": 31988,
+    "cost_usd": 5.7173,
+    "cost_eur": 5.2599,
+    "pricing_usd_per_mtok": {
+      "input": 15.0,
+      "output": 75.0
+    },
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "csml",
+    "ts": "2026-05-19 23:03:16",
+    "input_tokens": 204083,
+    "output_tokens": 28559,
+    "cost_usd": 5.2032,
+    "cost_eur": 4.7869,
+    "pricing_usd_per_mtok": {
+      "input": 15.0,
+      "output": 75.0
+    },
+    "model": "claude-opus-4-7"
+  },
+  {
+    "area": "matsci",
+    "ts": "2026-05-19 23:17:28",
+    "input_tokens": 404687,
+    "output_tokens": 59031,
+    "cost_usd": 10.4976,
+    "cost_eur": 9.6578,
+    "pricing_usd_per_mtok": {
+      "input": 15.0,
+      "output": 75.0
+    },
+    "model": "claude-opus-4-7"
+  }
+]

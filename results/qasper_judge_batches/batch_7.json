@@ -1,0 +1,977 @@
+[
+  {
+    "q_idx": 151,
+    "question": "what corpus is used to learn behavior?",
+    "ground_truth": "DSTC2",
+    "paper_title": "Neural User Simulation for Corpus-based Policy Optimisation for Spoken Dialogue Systems",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a specific corpus used to learn behavior. The provided chunks mention corpora for tasks like readability assessment, pronunciation, speech-to-text, argumentation mining, and conversational systems, but none explicitly state a corpus used to “learn behavior” in general. The closest relevant evidence is that some systems collect structured and labeled training data for learning [17], and chatbot systems can be trained on intent datasets [16], but no corpus is named as being used to learn behavior.",
+      "answer_b": "The evidence indicates that a **dialogue corpus** is used to learn behavior. Specifically, the user simulator is “trained on a dialogue corpus to learn what responses a real user would provide in a given dialogue context” [18]. The same source also says the simulator is trained using supervised learning to learn “typical user behaviour” [18].\n\nIf you mean a different kind of “behavior,” the evidence is insufficient to identify a more specific corpus.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a specific corpus used to learn behavior. The provided chunks mention corpora for tasks like readability assessment, pronunciation, speech-to-text, argumentation mining, and conversational systems, but none explicitly state a corpus used to “learn behavior” in general. The closest relevant evidence is that some systems collect structured and labeled training data for learning [17], and chatbot systems can be trained on intent datasets [16], but no corpus is named as being used to learn behavior.",
+      "answer_b": "The evidence is insufficient to identify a specific “corpus used to learn behavior.” None of the provided chunks explicitly state that a corpus is used to learn behavior in general.\n\nThe closest relevant evidence is:\n- [6], which says the system “collects structured and labeled training data” and assembled “training dialogues,” but it does not mention behavior.\n- [17], which says NLI-PT can be used for “educational NLP applications,” but not behavior learning.\n- [10], which discusses learning language style from character traits, but not a corpus for behavior.\n\nSo, based only on the provided evidence, I cannot determine which corpus is used to learn behavior.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1992,
+      "greedy_chunks": 29,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5608520865440368,
+      "fitness_end": 0.5762029364705086,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 152,
+    "question": "What is the size of this dataset?",
+    "ground_truth": "23,700 ",
+    "paper_title": "An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does **not identify a single dataset clearly enough to determine its size**. Several chunks mention dataset sizes, but the question does not specify which dataset “this dataset” refers to. For example, different chunks report sizes such as:\n\n- **22,880 users, 41,094 blogs, and 561,003 posts** in one dataset [12]\n- **11,909 news articles** in another [17]\n- **1,000 tweets** in another [20]\n- **9,731 training questions, 1,411 development questions, and 2,797 test questions** in another [26]\n\nBecause the target dataset is ambiguous, **insufficient evidence** is provided to answer with one size.",
+      "answer_b": "The evidence is insufficient to determine the size of “this dataset” because no single dataset is clearly identified in the question, and the provided chunks describe multiple different datasets with different sizes. For example, one dataset has 11,909 news articles [9], another has 22,880 users, 41,094 blogs, and 561,003 posts [23], and another has 1380 questions [32].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does **not identify a single dataset clearly enough to determine its size**. Several chunks mention dataset sizes, but the question does not specify which dataset “this dataset” refers to. For example, different chunks report sizes such as:\n\n- **22,880 users, 41,094 blogs, and 561,003 posts** in one dataset [12]\n- **11,909 news articles** in another [17]\n- **1,000 tweets** in another [20]\n- **9,731 training questions, 1,411 development questions, and 2,797 test questions** in another [26]\n\nBecause the target dataset is ambiguous, **insufficient evidence** is provided to answer with one size.",
+      "answer_b": "The evidence is insufficient to determine the dataset size. Chunk [22] only says the dataset has training, development, and test files, but gives no numbers or counts for its size.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 34,
+      "ga_tokens": 1994,
+      "greedy_chunks": 38,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 31,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5433195769786835,
+      "fitness_end": 0.5500916182994843,
+      "generations": 42
+    }
+  },
+  {
+    "q_idx": 153,
+    "question": "What baseline is used?",
+    "ground_truth": "Waseem and Hovy BIBREF5; Davidson et al. BIBREF9; Waseem et al. BIBREF10",
+    "paper_title": "A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single baseline used. The provided chunks only say that the authors “compare with the following baselines” or similar, but they do not specify which baseline in the question’s context. For example, several papers mention baselines generally ([1], [2], [3], [4], [8], [10], [12], [13], [15], [17], [30]), but no specific baseline is named in the question itself.",
+      "answer_b": "The evidence is insufficient to identify a single baseline used. The paper excerpt only says that “we evaluate two types of baselines” ([29]) and elsewhere mentions various baseline models in different contexts ([2], [8], [14], [21], [26]), but it does not specify which one is being asked about.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a specific baseline from the paper. The relevant chunks only say “We use the following baselines” without naming them in the provided evidence ([1], [37]).",
+      "answer_b": "The evidence is insufficient to identify a single baseline used. The paper excerpt only says that “we evaluate two types of baselines” ([29]) and elsewhere mentions various baseline models in different contexts ([2], [8], [14], [21], [26]), but it does not specify which one is being asked about.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 29,
+      "ga_tokens": 1999,
+      "greedy_chunks": 40,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 37,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.58551886677742,
+      "fitness_end": 0.6015428870916366,
+      "generations": 46
+    }
+  },
+  {
+    "q_idx": 154,
+    "question": "What language model architectures are used?",
+    "ground_truth": "uni-directional model to augment the decoder",
+    "paper_title": "Pre-trained Language Model Representations for Language Generation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence indicates several language model architectures are used:\n\n- **Uni-directional language-model-like models** in previous setups ([1]).\n- **Forward and backward language models**, including **LSTM-based** implementations; a **Bi-Directional LSTM** combines both directions ([6]).\n- A **5-gram n-gram language model** ([5]).\n- **Transformer models** and **LSTM models** are compared as language models ([10]).\n- **Recurrent Neural Networks (RNNs)** are used for dialog context language modeling ([20]).\n- **Pre-trained language model representations** are integrated into sequence-to-sequence generation models, including **ELMo-style representations** and **fine-tuning the language model** ([9]).\n\nEvidence is insufficient to say these are the only architectures used.",
+      "answer_b": "The evidence indicates that the paper uses **recurrent neural network-based language models**, specifically **LSTMs/RNNs**. Evidence [9] states that “recently deep neural models like **LSTMs and RNNs** have been used to build such language models,” and describes both **forward** and **backward LSTM language models**, as well as a **Bi-Directional LSTM** that combines them. Evidence [4] also names an **“External State Interactive Dialog Context Language Model (ESIDCLM)”**, which is a recurrent neural network language model.\n\nHowever, the evidence is **insufficient to identify all language model architectures used in the paper with certainty**, because only these RNN/LSTM-based architectures are explicitly described in the provided chunks [4], [9].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates that the paper uses **recurrent neural network-based language models**, specifically **LSTMs/RNNs**. Evidence [9] states that “recently deep neural models like **LSTMs and RNNs** have been used to build such language models,” and describes both **forward** and **backward LSTM language models**, as well as a **Bi-Directional LSTM** that combines them. Evidence [4] also names an **“External State Interactive Dialog Context Language Model (ESIDCLM)”**, which is a recurrent neural network language model.\n\nHowever, the evidence is **insufficient to identify all language model architectures used in the paper with certainty**, because only these RNN/LSTM-based architectures are explicitly described in the provided chunks [4], [9].",
+      "answer_b": "The evidence does not specify the language model architectures used in the paper. It only says, “We use the following variants of each model” ([24]), but the actual variants/architectures are not provided in the supplied evidence. Therefore, the language model architectures used cannot be determined from the evidence given.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.6293291836977004,
+      "fitness_end": 0.638246124982834,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 155,
+    "question": "What are the baselines?",
+    "ground_truth": "KG-A2C; A2C; A2C-chained; A2C-Explore",
+    "paper_title": "How To Avoid Being Eaten By a Grue: Exploration Strategies for Text-Adventure Agents",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence does not identify a single set of baselines for the question as written. Multiple papers list different baselines, but the provided evidence is insufficient to determine which paper/task you mean.\n\nExamples of baseline descriptions in the evidence include:\n- “We use the following baselines” for a machine reading comprehension task [1].\n- “We compare with the following baselines” for cross-domain sentiment classification [4].\n- “We choose the following three models as the baselines” for open event extraction [8].\n- “We describe baselines on this task, including a human performance baseline” for privacy policy QA [22].\n\nIf you want the baselines for a specific paper, please specify which evidence chunk or paper title.",
+      "answer_b": "The provided evidence is insufficient to identify a single set of baselines, because it contains many different papers/tasks, each with its own baselines. The evidence only shows that various papers “use,” “compare with,” or “describe” baselines, but most entries do not specify what those baselines are.\n\nSpecific baseline descriptions that are given include:\n\n- **X-Stance**: majority-class baselines  \n  - global majority class and target-wise majority class [23]\n- **Automated News Suggestions for Populating Wikipedia Entity Pages**\n  - Article–Entity Placement: a salience-based feature baseline [22]\n  - Article-Section Placement: a most-frequent-section baseline [26]\n- **MCScript**\n  - a sliding-window cosine-distance baseline [12]\n  - a pure word-overlap baseline is mentioned as worst-performing [38]\n- **RUN through the Streets**\n  - NO-MOVE is the best baseline mentioned [24]\n- **NLP4IF-2019 Shared Task**\n  - sentence-length logistic regression baseline for SLC [30]\n  - random span/technique baseline for FLC [35]\n- **GlossBERT**\n  - MFS (most frequent sense) baseline [41]\n- **Conversational flow in Oxford-style debates**\n  - length baselines and unigram/BOW baseline [15]\n\nFor many other cited papers, the evidence only says baselines were used or compared against, without naming them [",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not identify a single set of baselines for the question as written. Multiple papers list different baselines, but the provided evidence is insufficient to determine which paper/task you mean.\n\nExamples of baseline descriptions in the evidence include:\n- “We use the following baselines” for a machine reading comprehension task [1].\n- “We compare with the following baselines” for cross-domain sentiment classification [4].\n- “We choose the following three models as the baselines” for open event extraction [8].\n- “We describe baselines on this task, including a human performance baseline” for privacy policy QA [22].\n\nIf you want the baselines for a specific paper, please specify which evidence chunk or paper title.",
+      "answer_b": "The paper does not specify a single set of baselines in the provided evidence. It only says that baselines are being used or introduced in several sections, but the actual baseline models are not listed here.\n\nRelevant evidence:\n- “We use the following baselines:” but no baselines are named in the excerpt [1].\n- “We evaluate two types of baselines…” without specifying them in the excerpt [2].\n- “For comparison, we adopt and re-implement three kinds of baselines as follows:” but the baselines themselves are not included in the excerpt [36].\n- “In this section, we present the baseline models…” again without details [39].\n\nSo, based on the provided evidence, the baselines are **insufficiently specified**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 5
+    },
+    "meta": {
+      "ga_chunks": 26,
+      "ga_tokens": 2000,
+      "greedy_chunks": 42,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 39,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6396759659051895,
+      "fitness_end": 0.64638342410326,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 156,
+    "question": "How was the StackExchange dataset collected?",
+    "ground_truth": "they obtained computer science related topics by looking at titles and user-assigned tags",
+    "paper_title": "Generating Diverse Numbers of Diverse Keyphrases",
+    "ga_vs_greedy": {
+      "answer_a": "The provided evidence does **not** describe how the **StackExchange dataset** was collected. None of the evidence chunks mention StackExchange dataset collection methods or procedures. Evidence is insufficient to answer this question.",
+      "answer_b": "The provided evidence does **not** describe how the **StackExchange dataset** was collected. None of the evidence chunks mention StackExchange or its collection process, so the answer is **insufficient from the provided evidence**.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence does **not** mention a StackExchange dataset or describe how it was collected. Therefore, the evidence is insufficient to answer the question.",
+      "answer_b": "The provided evidence does **not** describe how the **StackExchange dataset** was collected. None of the evidence chunks mention StackExchange dataset collection methods or procedures. Evidence is insufficient to answer this question.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 1997,
+      "greedy_chunks": 28,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 27,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5639610037207603,
+      "fitness_end": 0.5724656984210015,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 157,
+    "question": "What embeddings are used?",
+    "ground_truth": " simple lookup table embeddings learned from scratch; using high-performance contextual embeddings, which are ELMo BIBREF11, BERT BIBREF16 and ClinicalBERT BIBREF13",
+    "paper_title": "Medication Regimen Extraction From Clinical Conversations",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single specific embedding type used, because the question “What embeddings are used?” is ambiguous and the provided chunks mention many different embeddings across different papers, including:\n\n- standard word embeddings / word vectors ([1], [4], [12], [16], [24])\n- contextual embeddings such as ELMo and BERT ([3], [12], [14], [16], [25])\n- character, POS-tag, and handcrafted feature embeddings ([5], [17])\n- position feature vectors / position embeddings ([9], [17])\n- entity/sense embeddings ([18])\n- equation embeddings ([15], [22])\n- document embeddings ([8])\n\nIf you meant a specific paper or model, please specify which one; otherwise the evidence does not support one unique answer.",
+      "answer_b": "The paper evidence does not specify a particular embedding type beyond saying that it uses a **standard embedding layer with no trainable parameters** that takes **word indices** as input and returns a **matrix of word embeddings** [1].  \n\nOther evidence mentions different embedding types in other papers (e.g., ELMo contextual embeddings [3], word embeddings and position feature vectors [5], word/character embeddings [15]), but these are not about the same paper. So, **insufficient evidence to identify exactly what embeddings are used beyond word embeddings from a standard embedding layer** [1].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper uses **word embeddings** as the main embedding type in the relevant model components.\n\n- In the multimodal deep learning stock volatility paper, the embedding layer “receives a vector of word indices as input and returns a matrix of word embeddings” [1].\n- In the relation classification paper, words are represented by “a word embedding and a position feature vector,” and the model also incorporates “position embeddings” [20, 23].\n- In the hierarchical data-to-text paper, the traditional embedding layer is replaced by a **record embedding layer** [12].\n- In the NLP DNN framework, the embedding layer supports **word/character embeddings** and extra handcrafted feature embeddings such as **POS-tagging** [14].\n\nSo, based on the evidence, the embeddings used include **word embeddings**, **position embeddings**, **record embeddings**, and **character/feature embeddings** depending on the model [1, 12, 14, 20, 23].",
+      "answer_b": "The paper evidence does not specify a particular embedding type beyond saying that it uses a **standard embedding layer with no trainable parameters** that takes **word indices** as input and returns a **matrix of word embeddings** [1].  \n\nOther evidence mentions different embedding types in other papers (e.g., ELMo contextual embeddings [3], word embeddings and position feature vectors [5], word/character embeddings [15]), but these are not about the same paper. So, **insufficient evidence to identify exactly what embeddings are used beyond word embeddings from a standard embedding layer** [1].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1991,
+      "greedy_chunks": 25,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.6020999416708946,
+      "fitness_end": 0.605893649160862,
+      "generations": 26
+    }
+  },
+  {
+    "q_idx": 158,
+    "question": "Which datasets are used?",
+    "ground_truth": "ShapeWorldICE datasets: OneShape, MultiShapes, TwoShapes, MultiShapes, Count, and Ratio",
+    "paper_title": "Going Beneath the Surface: Evaluating Image Captioning for Grammaticality, Truthfulness and Diversity",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says that **two datasets** are used in the experiments: **Wikipedia** and **arXiv** ([19]).",
+      "answer_b": "The paper does not specify a single dataset in the provided evidence for the question “Which datasets are used?” It only states generally that the model was evaluated on multiple datasets.\n\nEvidence:\n- “We evaluate our models on five different datasets” [7]\n- “We evaluated our models on 3 different datasets” [36]\n- “We evaluate our model on two publicly available datasets” [37]\n\nHowever, the actual dataset names are not given in the provided evidence chunks, so the specific datasets used cannot be determined from this evidence alone.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper says that **two datasets** are used in the experiments: **Wikipedia** and **arXiv** ([19]).",
+      "answer_b": "The paper states that **five datasets are used for the machine reading comprehension task**: **SQuAD v1.1, SQuAD v2.0, BIBREF4, BIBREF6, and Quoref** [13].  \n\nEvidence is **insufficient** to identify what **BIBREF4** and **BIBREF6** specifically refer to from the provided chunks.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 31,
+      "ga_tokens": 1992,
+      "greedy_chunks": 37,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 34,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6093109518289566,
+      "fitness_end": 0.6172456547617913,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 159,
+    "question": "How do the authors evidence the claim that many engineers find it a big overhead to choose from multiple frameworks, models and optimization techniques?",
+    "ground_truth": "By conducting a survey among engineers",
+    "paper_title": "NeuronBlocks: Building Your NLP DNN Models Like Playing Lego",
+    "ga_vs_greedy": {
+      "answer_a": "The provided evidence is **insufficient** to support that specific claim about “many engineers” finding it a big overhead to choose among multiple frameworks, models, and optimization techniques.\n\nWhat the evidence does show is:\n\n- **Framework overhead for engineers:** NeuronBlocks states that using general-purpose frameworks like TensorFlow, PyTorch, and Keras “requires a large overhead of mastering these framework details,” and that “higher level abstraction to hide the framework details is favored by many engineers” ([7]).\n- **Need to compare multiple models/techniques:** Several papers describe evaluating multiple models, baselines, or hyperparameter settings, e.g. “we compare our models against the following five baselines” ([18]), “we choose the following three models as the baselines” ([19]), and “performed comprehensive hyper-parameters searches” ([20]).\n- **Support for experimentation with multiple models:** One paper says it modified a methodology “to support experimentation with multiple models” ([4]).\n\nHowever, none of the provided chunks explicitly evidence the broader claim that **many engineers find it a big overhead to choose from multiple frameworks, models, and optimization techniques** all together.",
+      "answer_b": "The evidence is **insufficient to support that specific claim** as stated.\n\nWhat the paper evidence does show is that:\n- General-purpose deep learning frameworks like TensorFlow, PyTorch, and Keras “offer huge flexibility,” but “building models under these frameworks requires a large overhead of mastering these framework details,” and therefore “higher level abstraction to hide the framework details is favored by many engineers” ([14]).\n- jiant aims to make state-of-the-art models available and reduce code modification needs ([2], [16], [24]).\n\nHowever, none of the provided evidence explicitly says that **many engineers find it a big overhead to choose from multiple frameworks, models, and optimization techniques**. The closest support is the overhead of mastering framework details in [14], but the “choose from multiple frameworks, models and optimization techniques” part is not directly evidenced.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient to support that specific claim** as stated.\n\nWhat the paper evidence does show is that:\n- General-purpose deep learning frameworks like TensorFlow, PyTorch, and Keras “offer huge flexibility,” but “building models under these frameworks requires a large overhead of mastering these framework details,” and therefore “higher level abstraction to hide the framework details is favored by many engineers” ([14]).\n- jiant aims to make state-of-the-art models available and reduce code modification needs ([2], [16], [24]).\n\nHowever, none of the provided evidence explicitly says that **many engineers find it a big overhead to choose from multiple frameworks, models, and optimization techniques**. The closest support is the overhead of mastering framework details in [14], but the “choose from multiple frameworks, models and optimization techniques” part is not directly evidenced.",
+      "answer_b": "The evidence is **insufficient to support that exact claim**. The provided paper chunks do not state that “many engineers” find it a big overhead to choose among multiple frameworks, models, and optimization techniques.\n\nThe closest supporting evidence is:\n\n- **[7]** says that while frameworks like TensorFlow, PyTorch, and Keras offer flexibility, “**building models under these frameworks requires a large overhead of mastering these framework details. Therefore, higher level abstraction to hide the framework details is favored by many engineers.**”\n- **[21]** says jiant aims to provide “**availability of cutting-edge models**” for experimentation.\n- **[20]** mentions an optimization method (“**L-BFGS can be used for parameter estimation**”), but does not discuss choice overhead.\n\nSo, the paper **does evidence overhead in mastering framework details and a preference for higher-level abstraction** in **[7]**, but it does **not specifically evidence** the broader claim about overhead from choosing among multiple frameworks, models, and optimization techniques.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 25,
+      "ga_tokens": 2000,
+      "greedy_chunks": 34,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 27,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.5144246280193329,
+      "fitness_end": 0.5258001558482647,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 160,
+    "question": "How do they determine if tweets have been used by journalists?",
+    "ground_truth": " we look into the archived snapshots of two major news websites (CNN, NBC), and then extract the tweet blocks that are embedded in the news articles",
+    "paper_title": "TWEETQA: A Social Media Focused Question Answering Dataset",
+    "ga_vs_greedy": {
+      "answer_a": "They determine this by **restricting the dataset to tweets that appear in news articles written by journalists**: they **crawl thousands of news articles that include tweet quotations** and use those tweets as the data source, “implicitly implying that such tweets contain useful and relevant information” [7]. They also describe extracting **tweet blocks embedded in news articles** from archived snapshots of CNN and NBC articles [1]. \n\nThe evidence does **not** specify a separate automated test for whether a tweet was used by journalists beyond finding it quoted/embedded in news articles [1, 7].",
+      "answer_b": "They determine this by **crawling thousands of news articles that include tweet quotations** and then **restricting the dataset to tweets that appear in those journalist-used quotations**. The paper says this “implicitly imply[ies] that such tweets contain useful and relevant information” ([13]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They determine this by **crawling thousands of news articles that include tweet quotations** and then **restricting the dataset to tweets that appear in those journalist-used quotations**. The paper says this “implicitly imply[ies] that such tweets contain useful and relevant information” ([13]).",
+      "answer_b": "The provided evidence is insufficient to determine how they decide whether tweets have been used by journalists. The closest relevant evidence says they collected tweets embedded in news articles from CNN and NBC snapshots rather than from Twitter search or official news accounts ([1]), but it does not explain any method for identifying whether a tweet was used by journalists.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1997,
+      "greedy_chunks": 15,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 19,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5918005198240279,
+      "fitness_end": 0.6045104652643203,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 161,
+    "question": "what previous RNN models do they compare with?",
+    "ground_truth": "Variational LSTM, CharCNN, Pointer Sentinel-LSTM, RHN, NAS Cell, SRU, QRNN, RAN, 4-layer skip-connection LSTM, AWD-LSTM, Quantized LSTM",
+    "paper_title": "Pyramidal Recurrent Unit for Language Modeling",
+    "ga_vs_greedy": {
+      "answer_a": "They compare their RNN model against:\n\n- **Uni-directional RNNs**\n- **Bi-directional RNNs without additional hidden layer connections**  \n  Evidence: [1]\n\nThey also describe a baseline **uni-directional RNN that predicts the relation after processing the whole sentence**.  \nEvidence: [17]\n\nAdditionally, in their broader RNN experiments they vary the model by:\n- adding **bi-directionality**\n- adding **connections between hidden layers** (“connectionist”)\n- using **ranking instead of softmax**\n- increasing **word embedding dimension to 400**  \nEvidence: [2]\n\nSo, the previous RNN models they compare with are the **uni-directional RNN baseline** and the **bi-directional RNN baseline without hidden-layer connections**.",
+      "answer_b": "The paper compares its RNN models with:\n\n- **Uni-directional RNNs** and **bi-directional RNNs without additional hidden layer connections** in the relation classification experiments [1].\n- A **uni-directional RNN baseline** that predicts the relation after processing the whole sentence [14].\n\nIt also says they **successively vary the RNN models** by:\n- adding **bi-directionality**,\n- adding **connections between hidden layers** (“connectionist”),\n- using **ranking instead of softmax**,\n- and increasing the **word embedding dimension to 400** [3].\n\nSo, based on the evidence, the previous RNN models they compare against are the **uni-directional RNN** and the **bi-directional RNN without extra hidden-layer connections** [1, 14].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They compare their RNN model against:\n\n- **Uni-directional RNNs**\n- **Bi-directional RNNs without additional hidden layer connections**  \n  Evidence: [1]\n\nThey also describe a baseline **uni-directional RNN that predicts the relation after processing the whole sentence**.  \nEvidence: [17]\n\nAdditionally, in their broader RNN experiments they vary the model by:\n- adding **bi-directionality**\n- adding **connections between hidden layers** (“connectionist”)\n- using **ranking instead of softmax**\n- increasing **word embedding dimension to 400**  \nEvidence: [2]\n\nSo, the previous RNN models they compare with are the **uni-directional RNN baseline** and the **bi-directional RNN baseline without hidden-layer connections**.",
+      "answer_b": "They compare the RNN model with **uni-directional RNNs and bi-directional RNNs without additional hidden layer connections** in the experiments. Evidence: chunk **[1]**.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1995,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5443599045276643,
+      "fitness_end": 0.5518221169710159,
+      "generations": 28
+    }
+  },
+  {
+    "q_idx": 162,
+    "question": "What are the benchmark attacking methods?",
+    "ground_truth": "FGM, FGVM, DeepFool BIBREF5, HotFlip BIBREF3) and TYC BIBREF4",
+    "paper_title": "Elephant in the Room: An Evaluation Framework for Assessing Adversarial Examples in NLP",
+    "ga_vs_greedy": {
+      "answer_a": "The benchmark attacking methods are **FGM, FGVM, DeepFool, HotFlip, and TYC**. Evidence chunk **[1]** states: “We experiment with five benchmark attacking methods for texts: FGM, FGVM, DeepFool, HotFlip and TYC.”",
+      "answer_b": "The benchmark attacking methods are **FGM, FGVM, DeepFool, HotFlip, and TYC** [1]. Evidence also notes that these are the methods tested as benchmark attacks in the paper’s evaluation framework [7], [18].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The benchmark attacking methods are **FGM, FGVM, DeepFool, HotFlip, and TYC**. Evidence chunk **[1]** states: “We experiment with five benchmark attacking methods for texts: FGM, FGVM, DeepFool, HotFlip and TYC.”",
+      "answer_b": "The benchmark attacking methods are **FGM, FGVM, DeepFool, HotFlip, and TYC** [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1990,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5688619181513787,
+      "fitness_end": 0.574029304087162,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 163,
+    "question": "How is the quality of singing voice measured?",
+    "ground_truth": "To compare the conversions between USVC and PitchNet, we employed an automatic evaluation score and a human evaluation score.",
+    "paper_title": "PitchNet: Unsupervised Singing Voice Conversion with Pitch Adversarial Network",
+    "ga_vs_greedy": {
+      "answer_a": "The quality of the converted singing voice is measured using **Mean Opinion Score (MOS)**, a subjective evaluation where listeners rate **naturalness** and **similarity** on a **1–5 scale** ([14]). The paper also reports that the proposed method’s quality was compared against USVC and the original converted samples, with higher naturalness and similarity scores for PitchNet ([14], [4]).",
+      "answer_b": "The provided evidence does **not** state a specific objective metric for measuring singing voice quality. It only says that the authors compared audio quality and that their evaluation showed an improvement in **MOS** (“2.92 vs 3.75 in MOS”) for the converted singing voice [12]. However, the evidence does not explain how MOS was obtained or define it as the quality measure. So, based on the provided evidence, the best-supported answer is that singing voice quality was evaluated using **MOS**, but the evidence is insufficient to say more about the measurement method [12].",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence does **not** state a specific objective metric for measuring singing voice quality. It only says that the authors compared audio quality and that their evaluation showed an improvement in **MOS** (“2.92 vs 3.75 in MOS”) for the converted singing voice [12]. However, the evidence does not explain how MOS was obtained or define it as the quality measure. So, based on the provided evidence, the best-supported answer is that singing voice quality was evaluated using **MOS**, but the evidence is insufficient to say more about the measurement method [12].",
+      "answer_b": "The quality of the converted singing voice is measured using **Mean Opinion Score (MOS)**, a subjective evaluation metric. In the paper, MOS is described as asking listeners two questions: **(1) the quality/naturalness of the audio** and **(2) how well the converted version matches the original/similarity**, with scores from **1 to 5** ([4]). The abstract also reports improved quality in MOS (2.92 vs 3.75) ([3]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.5,
+      "mmr": 0.5,
+      "n_gold": 4
+    },
+    "meta": {
+      "ga_chunks": 17,
+      "ga_tokens": 2000,
+      "greedy_chunks": 17,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5869409695267678,
+      "fitness_end": 0.5890283852815628,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 164,
+    "question": "What baseline method is used?",
+    "ground_truth": "using word2vec to create features that are used as input to the SVM",
+    "paper_title": "Generating Word and Document Embeddings for Sentiment Analysis",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a specific baseline method. The provided chunks only say that the paper “uses the following baselines” or similar, but they do not name any baseline method for the target paper [1], [2], [3], [6], [9], [11], [12], [13], [20], [26], [27], [33], [45], etc. The only explicit baseline methods mentioned are in other papers, not the target one.",
+      "answer_b": "The baseline method used is a **CRF model trained with standard back-propagation to minimize its loss function** ([28]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The baseline method used is a **CRF model trained with standard back-propagation to minimize its loss function** ([28]).",
+      "answer_b": "The baseline method used is the **baseline CRF model**, trained with standard back-propagation to minimize its loss function [11]. Evidence also indicates that the paper refers to “the baseline model” in the loss-function description [32], but the specific baseline method named is **CRF** [11].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 28,
+      "ga_tokens": 2000,
+      "greedy_chunks": 46,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 32,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.6295487269759178,
+      "fitness_end": 0.6416354984045028,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 165,
+    "question": "What is the invertibility condition?",
+    "ground_truth": "The neural projector must be invertible.",
+    "paper_title": "Unsupervised Learning of Syntactic Structure with Invertible Neural Projections",
+    "ga_vs_greedy": {
+      "answer_a": "The paper states that the invertibility condition for the neural projector is that it must satisfy two requirements: **(1) the transformation is invertible and (2) the inverse exists** [14]. It also says this is achieved by using a **volume-preserving invertible neural network** with **unit Jacobian determinant**, which “thus” guarantees invertibility [3], [14].",
+      "answer_b": "The paper states that the invertibility condition for the neural projector is that it must satisfy two requirements: **(1) a transformation exists and (2) its inverse exists** ([6]). It also says the architecture used is designed to guarantee a **unit Jacobian determinant**, which “thus” ensures invertibility ([3]), and that for the coupling-layer transformation the Jacobian determinant is always one, so the invertibility condition is naturally satisfied ([1]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper states that the invertibility condition for the neural projector is that it must satisfy two requirements: **(1) the transformation is invertible and (2) the inverse exists** [14]. It also says this is achieved by using a **volume-preserving invertible neural network** with **unit Jacobian determinant**, which “thus” guarantees invertibility [3], [14].",
+      "answer_b": "The invertibility condition is that the neural projector must satisfy two requirements: **(1) the transformation is invertible and (2) the inverse exists** [33]. The paper further explains that for the specific invertible neural projection used, the Jacobian matrix is triangular with all ones on the main diagonal, so the Jacobian determinant is always one and invertibility is naturally satisfied [1].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 39,
+      "ga_tokens": 1994,
+      "greedy_chunks": 46,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 40,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.42033210694789885,
+      "fitness_end": 0.42601017132401464,
+      "generations": 23
+    }
+  },
+  {
+    "q_idx": 166,
+    "question": "What tasks were evaluated?",
+    "ground_truth": "ReviewQA's test set",
+    "paper_title": "ReviewQA: a relational aspect-based opinion reading dataset",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify a single specific set of tasks evaluated across the paper(s) because the provided chunks refer to different papers and different experimental setups. However, several chunks explicitly mention tasks or task sets:\n\n- **[1]** says: “For the experiments, we defined **two tasks**.”\n- **[8]** says the CoNLL-2010 Shared Task had **3 different subtasks**: Task 1B, Task 1W, and Task 2.\n- **[12]** says the shared task was divided into **three phases**: development, testing, and analysis.\n- **[14]** says: “We use the following **tasks** for our experiments,” but the actual tasks are not listed in the provided evidence.\n- **[17]** says the shared task features **two subtasks**.\n- **[25]** says models were compared to **two baselines** for the shared task.\n\nSo, based only on the evidence, I can say that the evaluated tasks included **two tasks** in one experiment ([1]), **three subtasks** in the CoNLL-2010 shared task ([8]), and **two subtasks** in another shared task ([17]). But the exact task names for the question’s target paper are **not fully specified in the provided evidence**.",
+      "answer_b": "The paper evaluated **two tasks** in the experiments ([1]). However, the evidence does **not specify what those two tasks were**. So, based on the provided evidence, the exact tasks evaluated cannot be determined.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify a single set of evaluated tasks across the paper(s) provided. The only explicit task descriptions are:\n\n- “For the experiments, we defined two tasks” in the conversational assistant paper, but the tasks themselves are not named in the provided evidence chunk [1].\n- “We will also consider the following regression tasks” in the geographic locations paper, but the specific tasks are not listed in the provided evidence chunk [30].\n\nSo, based only on the provided evidence, I cannot specify exactly what tasks were evaluated.",
+      "answer_b": "The evidence is insufficient to identify a single specific set of tasks evaluated across the paper(s) because the provided chunks refer to different papers and different experimental setups. However, several chunks explicitly mention tasks or task sets:\n\n- **[1]** says: “For the experiments, we defined **two tasks**.”\n- **[8]** says the CoNLL-2010 Shared Task had **3 different subtasks**: Task 1B, Task 1W, and Task 2.\n- **[12]** says the shared task was divided into **three phases**: development, testing, and analysis.\n- **[14]** says: “We use the following **tasks** for our experiments,” but the actual tasks are not listed in the provided evidence.\n- **[17]** says the shared task features **two subtasks**.\n- **[25]** says models were compared to **two baselines** for the shared task.\n\nSo, based only on the evidence, I can say that the evaluated tasks included **two tasks** in one experiment ([1]), **three subtasks** in the CoNLL-2010 shared task ([8]), and **two subtasks** in another shared task ([17]). But the exact task names for the question’s target paper are **not fully specified in the provided evidence**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 30,
+      "ga_tokens": 1998,
+      "greedy_chunks": 33,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 30,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5888348549604415,
+      "fitness_end": 0.5940678179264068,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 167,
+    "question": "how is mitigation of gender bias evaluated?",
+    "ground_truth": "Using INLINEFORM0 and INLINEFORM1",
+    "paper_title": "Reducing Gender Bias in Word-Level Language Models with a Gender-Equalizing Loss Function",
+    "ga_vs_greedy": {
+      "answer_a": "Mitigation of gender bias is evaluated using bias evaluation metrics that measure whether a method reduces gender bias in model outputs. In the paper on reducing gender bias in word-level language models, the authors say they use “an array of bias evaluation metrics” to show their approach “successfully mitigates gender bias” and that it performs better than existing strategies in “all bias evaluation metrics” [16]. They also specifically evaluate co-occurrence bias by comparing occurrences of gender-neutral words with female and male words [8], and report results on occupation bias and causal occupation bias metrics [15].",
+      "answer_b": "Mitigation of gender bias is evaluated by measuring whether the debiasing method reduces bias according to predefined evaluation metrics on model outputs. In the language-model paper, bias is assessed using co-occurrence bias from model-generated texts by comparing how often gender-neutral words occur with female vs. male words; a word is considered biased toward a gender if it co-occurs more frequently with that gender’s words [6]. The paper also states that the proposed method is empirically shown to reduce bias “as measured with different evaluation metrics” [14]. \n\nEvidence is insufficient to specify all metrics used beyond this description [6], [14].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Mitigation of gender bias is evaluated by comparing model outputs on paired samples that differ only in gender and interpreting the output disparity as bias. Specifically, the paper says that “the model is exposed to paired samples which differ only in one attribute (e.g. gender) and the disparity in the output is interpreted as bias related to that attribute” [8]. It also notes that this causal-testing approach was used to measure gender bias in language modeling [8].",
+      "answer_b": "Mitigation of gender bias is evaluated using bias evaluation metrics that measure whether a method reduces gender bias in model outputs. In the paper on reducing gender bias in word-level language models, the authors say they use “an array of bias evaluation metrics” to show their approach “successfully mitigates gender bias” and that it performs better than existing strategies in “all bias evaluation metrics” [16]. They also specifically evaluate co-occurrence bias by comparing occurrences of gender-neutral words with female and male words [8], and report results on occupation bias and causal occupation bias metrics [15].",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1995,
+      "greedy_chunks": 15,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6078799903392792,
+      "fitness_end": 0.6281815811991691,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 168,
+    "question": "What error types is their model more reliable for?",
+    "ground_truth": "grammatical, spelling and word order errors",
+    "paper_title": "Grammatical Error Correction and Style Transfer via Zero-shot Monolingual Translation",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is **insufficient to determine which specific error types their model is more reliable for**.\n\nThe closest relevant evidence says the model handles some errors reliably and others not, but it does **not name the specific error types** in the provided chunk:\n- [9] says the paper presents analysis of “which kinds of errors are handled reliably and which are not,” but no types are listed.\n\nOther chunks mention particular error categories in different papers, but they do not identify “their model” or state reliability by error type.",
+      "answer_b": "The evidence is insufficient to identify a single model and its reliable error types in general. However, for the grammatical error correction model discussed in [4], the qualitative analysis says it is more reliable for **spelling/typo-like errors**, especially cases where “two letters are needed but one is written and vice versa” such as *detailled → detailed* and *planing → planning* ([14]). It is **less reliable** on “more complicated mistakes,” especially when combined with other error types ([14]).\n\nFor the Arabic diacritic recovery model, the system is reliable for the **basic markers** kasra, fatHa, damma, and sukun, each with about **~1% CEER**, and the **virtual CE mark** is described as “a fairly easy task” ([2]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is **insufficient to determine which specific error types their model is more reliable for**.\n\nThe closest relevant evidence says the model handles some errors reliably and others not, but it does **not name the specific error types** in the provided chunk:\n- [9] says the paper presents analysis of “which kinds of errors are handled reliably and which are not,” but no types are listed.\n\nOther chunks mention particular error categories in different papers, but they do not identify “their model” or state reliability by error type.",
+      "answer_b": "The evidence is insufficient to identify which specific error types “their model” is more reliable for. The closest relevant evidence says the model’s GEC results show “which kinds of errors are handled reliably and which are not,” but it does not name the error types in the provided chunk ([14]). Another chunk notes some errors are “potentially fixable” and others are “more difficult,” but again does not specify which types the model is more reliable for overall ([11]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1998,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5657390803098679,
+      "fitness_end": 0.5748398989439011,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 169,
+    "question": "What are the weaknesses found by non-expert annotators of current state-of-the-art NLI models?",
+    "ground_truth": "state-of-the-art models learn to exploit spurious statistical patterns in datasets; human annotators—be they seasoned NLP researchers or non-experts—might easily be able to construct examples that expose model brittleness",
+    "paper_title": "Adversarial NLI: A New Benchmark for Natural Language Understanding",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says non-expert annotators were able to find and exploit **weaknesses/vulnerabilities in current state-of-the-art NLI models**, but the provided evidence does **not specify the exact types of weaknesses** in detail. It states that annotators were “encouraged to find vulnerabilities that fool the model into predicting the wrong label” and that they were “remarkably creative at finding and exploiting weaknesses in models” [7]. It also says the analysis “sheds light on the shortcomings of current models” [2], and that model errors decreased over rounds but annotators could still “fool ensembles of state-of-the-art models with relative ease” [9].\n\nMore specifically, the paper mentions that the benchmark was designed to expose model brittleness and spurious statistical patterns [3], and that hypothesis-only models performed poorly on the dataset [16], but it does not list a detailed taxonomy of the weaknesses found by annotators in the provided evidence.\n\n",
+      "answer_b": "The paper says non-expert annotators were able to find and exploit **model brittleness** by creating examples that **fool the model into predicting the wrong label**. Specifically, they exposed weaknesses caused by models **exploiting spurious statistical patterns** rather than learning meaning in a generalizable way ([7], [11]). The dataset was designed to be challenging, and the annotators were “remarkably creative at finding and exploiting weaknesses in models” ([11]). \n\nThe evidence does **not** specify a more detailed list of particular weakness types beyond this general brittleness and susceptibility to adversarial examples ([7], [11]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The paper says non-expert annotators were able to find and exploit **model brittleness** by creating examples that **fool the model into predicting the wrong label**. Specifically, they exposed weaknesses caused by models **exploiting spurious statistical patterns** rather than learning meaning in a generalizable way ([7], [11]). The dataset was designed to be challenging, and the annotators were “remarkably creative at finding and exploiting weaknesses in models” ([11]). \n\nThe evidence does **not** specify a more detailed list of particular weakness types beyond this general brittleness and susceptibility to adversarial examples ([7], [11]).",
+      "answer_b": "The evidence indicates that non-expert annotators were able to find that current state-of-the-art NLI models are **brittle and can be fooled by human-generated adversarial examples**. Specifically, the paper says human annotators can “construct examples that expose model brittleness” [13], and in the adversarial setup, annotators were asked to write hypotheses that would “fool the model into misclassifying the label” [9]. The dataset statistics further show that “untrained annotators can fool ensembles of state-of-the-art models with relative ease” [12].\n\nHowever, the evidence does **not** specify a more detailed list of particular weaknesses beyond this general brittleness and susceptibility to adversarially crafted examples [9, 12, 13].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 1.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 2000,
+      "greedy_chunks": 16,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.6211771607398986,
+      "fitness_end": 0.6299055159091949,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 170,
+    "question": "What are the limitations of existing Vietnamese word segmentation systems?",
+    "ground_truth": " ambiguous words; unknown words",
+    "paper_title": "State-of-the-Art Vietnamese Word Segmentation",
+    "ga_vs_greedy": {
+      "answer_a": "The paper says existing Vietnamese word segmentation systems have **limitations in accuracy and evaluation consistency**, but it does **not provide a detailed list of specific limitations** beyond that.\n\nEvidence:\n- The paper notes that the reported systems are **“not evaluated on a same corpus”**, so their results are not directly comparable [2].\n- It also says the study reports **“a few of achievements and limitations in existing Vietnamese word segmentation systems”** but does not specify those limitations in the provided evidence [3].\n- The evaluation on a shared corpus shows different accuracies for the two toolkits: **vnTokenizer 95.6%** and **JVnSegmenter 93.4%**, indicating performance differences [6].\n- More generally, the paper states that recent studies focus on **improving or modifying learning models to get the highest accuracy**, implying that current systems still need improvement [4].\n\nSo, based on the provided evidence, the main limitations we can confirm are:\n1. **Lack of standardized evaluation across the same corpus** [2].\n2. **Accuracy is not perfect and varies across systems** [6].\n3. **The paper acknowledges limitations exist, but does not enumerate them in the provided excerpts** [3].",
+      "answer_b": "The evidence indicates several limitations of existing Vietnamese word segmentation systems:\n\n- **Dependence on labeled corpora and manual annotation:** The best-performing methods are machine-learning approaches that learn from a labeled corpus, but this makes them “hard and expensive to be applied in other domains” ([2]). Also, available corpora are manually annotated with word boundary tags and are mostly drawn from news articles or books, which limits domain coverage ([12]).\n\n- **Domain and resource limitations:** Existing systems were evaluated on specific corpora, and the review notes that the evaluation was meant to show advantages and disadvantages to help system enhancement, implying current systems still have shortcomings ([1]). The corpora and systems described are largely based on news/book data ([12]).\n\n- **Difficulty with proper names and unknown words:** Vietnamese word segmentation has an “unknown word issue,” and proper names are not always in the dictionary, making them an important unresolved problem ([6]).\n\n- **Dictionary limitations:** Since not all meaningful proper names are in the dictionary, dictionary-based segmentation can fail on such cases ([6]). The paper also discusses reliance on dictionaries for evaluation and feature extraction, suggesting dictionary coverage matters ([11]).\n\n- **Word-definition ambiguity in Vietnamese:** Vietnamese “tu” are often separated by spaces but are “not a word in linguistic term,” which complicates segmentation and means naive tokenization is unsuitable ([9]). The paper also notes that Vietnamese is isolating and morphemes are the smallest meaningful unit, adding",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence indicates several limitations of existing Vietnamese word segmentation systems:\n\n- They rely on **different methods and features**, but the review only says it evaluated existing toolkits to show their **advantages and disadvantages**; it does not list all limitations in detail [1].\n- **Machine-learning-based segmentation methods require labeled corpora**, which makes them **hard and expensive to apply in other domains** [17].\n- Vietnamese segmentation is complicated by **proper names that are not in the dictionary**, creating an **unknown-word problem** [15].\n- The corpus itself can be problematic because **available annotated corpora are still inconsistent**, even with annotation guidelines [12].\n- Some approaches depend on **features around a word position** and additional attributes, but the evidence does not say whether this fully solves the problem; it only notes that CRFs add features to improve selection [8].\n- Vietnamese is an **isolating language** with many syllables/tokens, which makes identifying morphemes/word boundaries nontrivial [5].\n\nSo, based on the provided evidence, the main limitations are **data scarcity and cost, dictionary/unknown-word issues, corpus inconsistency, and the difficulty of adapting systems across domains** [12][15][17][1].",
+      "answer_b": "The evidence indicates several limitations of existing Vietnamese word segmentation systems:\n\n- **Dependence on labeled corpora and manual annotation:** The best-performing methods are machine-learning approaches that learn from a labeled corpus, but this makes them “hard and expensive to be applied in other domains” ([2]). Also, available corpora are manually annotated with word boundary tags and are mostly drawn from news articles or books, which limits domain coverage ([12]).\n\n- **Domain and resource limitations:** Existing systems were evaluated on specific corpora, and the review notes that the evaluation was meant to show advantages and disadvantages to help system enhancement, implying current systems still have shortcomings ([1]). The corpora and systems described are largely based on news/book data ([12]).\n\n- **Difficulty with proper names and unknown words:** Vietnamese word segmentation has an “unknown word issue,” and proper names are not always in the dictionary, making them an important unresolved problem ([6]).\n\n- **Dictionary limitations:** Since not all meaningful proper names are in the dictionary, dictionary-based segmentation can fail on such cases ([6]). The paper also discusses reliance on dictionaries for evaluation and feature extraction, suggesting dictionary coverage matters ([11]).\n\n- **Word-definition ambiguity in Vietnamese:** Vietnamese “tu” are often separated by spaces but are “not a word in linguistic term,” which complicates segmentation and means naive tokenization is unsuitable ([9]). The paper also notes that Vietnamese is isolating and morphemes are the smallest meaningful unit, adding",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 15,
+      "ga_tokens": 1984,
+      "greedy_chunks": 12,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 17,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.7112787365913391,
+      "fitness_end": 0.7165541142225266,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 171,
+    "question": "By how much is performance improved with multimodality?",
+    "ground_truth": "F1 score increased from 0.89 to 0.92",
+    "paper_title": "Towards Multimodal Understanding of Passenger-Vehicle Interactions in Autonomous Vehicles: Intent/Slot Recognition Utilizing Audio-Visual Data",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to determine **by how much performance is improved with multimodality** in general, because the question does not specify which paper/task or which metric to compare.\n\nThe only explicit multimodality improvement stated in the provided evidence is in **[15]**, where the authors say multimodality achieved improved overall F1-scores of **0.92** for utterance-level intent detection and **0.97** for word-level slot filling, but they do **not** provide the unimodal baseline values needed to compute the amount of improvement. Evidence **[1]** and **[2]** also say multimodal models outperform baselines or reach state of the art, but again give no exact improvement amount.",
+      "answer_b": "The evidence says multimodality improved performance, but the amount depends on the task and model, and the paper does not give one single universal improvement figure.\n\nSpecific examples:\n- In multimodal speech emotion recognition, the proposed multimodal model achieved a WAP of 0.718 and “substantial performance gain,” but no exact gain over a specific baseline is given in the cited chunk [16].\n- In autonomous vehicle intent/slot recognition, multimodality improved overall F1-scores to 0.92 for intent detection and 0.97 for slot filling, but again no exact improvement over a baseline is quantified in the chunk [11].\n- In multimodal inflection, encoding full context improved performance by 11.15 percentage points on average, and monolingual finetuning added another 2.72% on average, but this is context/multilingual training rather than a general multimodality effect [5][6].\n\nSo, based on the provided evidence, the exact amount performance is improved with multimodality is **insufficiently specified** as a single number.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence says multimodality improved performance in one study by achieving “improved overall F1-scores of **0.92** for utterance-level intent detection and **0.97** for word-level slot filling” ([17]). However, the evidence does **not** provide a direct before/after comparison or a single numeric amount of improvement attributable to multimodality, so the exact improvement **by how much** cannot be determined from the provided chunks alone.",
+      "answer_b": "The evidence is insufficient to determine **by how much performance is improved with multimodality** in general, because the question does not specify which paper/task or which metric to compare.\n\nThe only explicit multimodality improvement stated in the provided evidence is in **[15]**, where the authors say multimodality achieved improved overall F1-scores of **0.92** for utterance-level intent detection and **0.97** for word-level slot filling, but they do **not** provide the unimodal baseline values needed to compute the amount of improvement. Evidence **[1]** and **[2]** also say multimodal models outperform baselines or reach state of the art, but again give no exact improvement amount.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 16,
+      "ga_tokens": 1992,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.540630179643631,
+      "fitness_end": 0.5489456042647362,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 172,
+    "question": "What end tasks do they evaluate on?",
+    "ground_truth": "Sentiment analysis and paraphrase detection under adversarial attacks",
+    "paper_title": "Combating Adversarial Misspellings with Robust Word Recognition",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify the specific end tasks they evaluate on. The only relevant evidence says, “For the experiments, we defined two tasks” ([1]), but it does not name those tasks.",
+      "answer_b": "The evidence is insufficient to identify a single specific set of “end tasks” they evaluate on. The closest relevant evidence says that models can be evaluated in “task-based settings using human experts” and that one can focus on “improving explanatory power” rather than predictive performance ([1]), but it does not name the end tasks. Evidence [13] says the model may be evaluated on the validation and/or test sets of the target tasks, but again does not specify which tasks.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence does not specify the exact end tasks they evaluate on. It only says, “For the experiments, we defined two tasks” in the paper on multipurpose intelligent process automation via a conversational assistant, but the tasks themselves are not named in the provided evidence [1].",
+      "answer_b": "The evidence is insufficient to identify a single specific set of “end tasks” they evaluate on. The closest relevant evidence says that models can be evaluated in “task-based settings using human experts” and that one can focus on “improving explanatory power” rather than predictive performance ([1]), but it does not name the end tasks. Evidence [13] says the model may be evaluated on the validation and/or test sets of the target tasks, but again does not specify which tasks.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1999,
+      "greedy_chunks": 26,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 28,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5353048160672187,
+      "fitness_end": 0.5642497777938843,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 173,
+    "question": "How do they match words before reordering them?",
+    "ground_truth": "CFILT-preorder system",
+    "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+    "ga_vs_greedy": {
+      "answer_a": "They match words using **dependency parse relations**, not by comparing every possible word pair.\n\n- The paper says the method uses the source dependency parse tree and is interested only in relations between a word and its related words: its **head, sibling, and child words** ([12]).\n- It also states that the approach **does not capture all pairwise relations**; instead, features are induced only when words are used in the **two adjacent translation phrases** ([1]).\n- More specifically, the paper says the approach “detects and exploits the reordering of each dependency word pair in the source sentence during phrase-based decoding” ([15]).\n\nSo, based on the evidence, words are matched for reordering through **dependency word pairs / dependency relations during phrase-based decoding**, rather than exhaustive word-to-word matching.",
+      "answer_b": "They match words using **dependency parse–guided word pairs**, but only for words that appear in **two adjacent translation phrases**. The paper says the reordering model uses the **orientation of two phrases** as either **“in_order” or “swapped”** ([19]), and that the features are induced only when the words are used in the two adjacent translation phrases, so they do **not** capture every word-to-related-word pair globally ([1]). It also states that the model focuses on relations between a word and its related words—its **head, sibling, and child words** in the dependency parse tree ([15]).\n\nSo, based on the evidence, words are matched **via dependency relations between adjacent phrases**, not by a full sentence-wide word matching procedure ([1], [15], [19]).",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They match words using **dependency parse–guided word pairs**, but only for words that appear in **two adjacent translation phrases**. The paper says the reordering model uses the **orientation of two phrases** as either **“in_order” or “swapped”** ([19]), and that the features are induced only when the words are used in the two adjacent translation phrases, so they do **not** capture every word-to-related-word pair globally ([1]). It also states that the model focuses on relations between a word and its related words—its **head, sibling, and child words** in the dependency parse tree ([15]).\n\nSo, based on the evidence, words are matched **via dependency relations between adjacent phrases**, not by a full sentence-wide word matching procedure ([1], [15], [19]).",
+      "answer_b": "They match words using **dependency parse–guided features for adjacent phrases**, but the evidence says these features **do not capture pairwise ordering for every word with its related word**; they are induced **only when the words are used in the two adjacent translation phrases** [1].  \n\nIf you mean the actual matching procedure before reordering, the provided evidence is **insufficient** to describe it in more detail.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "evidence_precision": {
+      "ga": 1.0,
+      "greedy": 1.0,
+      "mmr": 0.0,
+      "n_gold": 1
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1995,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 23,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6431763485074043,
+      "fitness_end": 0.6492125436663627,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 174,
+    "question": "What labels for antisocial events are available in datasets?",
+    "ground_truth": "The Conversations Gone Awry dataset is labelled as either containing a personal attack from withint (i.e. hostile behavior by one user in the conversation directed towards another) or remaining civil throughout. The Reddit Change My View dataset is labelled with whether or not a coversation eventually had a comment removed by a moderator for violation of Rule 2: \"Don't be rude or hostile to others users.\"",
+    "paper_title": "Trouble on the Horizon: Forecasting the Derailment of Online Conversations as they Develop",
+    "ga_vs_greedy": {
+      "answer_a": "The evidence says that the datasets used for antisocial-event forecasting have “labels for antisocial events,” but it does **not specify the exact label names** in the provided chunks ([7]). It also mentions related antisocial behavior categories such as **hate speech, harassment, personal attacks, and general toxicity** in prior work ([10]), and broader forms like **harassment, cyberbullying, and general aggression** ([12]). However, these are described as kinds of antisocial behavior, not as the exact dataset labels.\n\nSo, **the specific labels available in the datasets are insufficiently detailed in the provided evidence**.",
+      "answer_b": "The evidence does not provide a complete list of labels specifically for **antisocial events** datasets. It only states that prior work on antisocial behavior has focused on categories such as **hate speech, harassment, personal attacks, and general toxicity** ([5]), and that antisocial behavior online includes **harassment, cyberbullying, and general aggression** ([11]). However, these are described as kinds of antisocial behavior, not as a standardized set of dataset labels. Evidence is insufficient to identify all available labels for antisocial events.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The provided evidence is insufficient to identify a specific dataset of “antisocial events” and its labels. However, the evidence does show labels for related antisocial-language datasets:\n\n- Offensive language categorization uses **targeted (TIN)** and **untargeted (INT)** labels for insults and threats ([2]).\n- The paper on forecasting derailment of online conversations discusses antisocial behavior broadly, including **hate speech, harassment, personal attacks, and general toxicity**, but does **not** provide a label set for “antisocial events” ([6], [3]).\n\nSo, based only on the evidence, I can say that available labels mentioned are **TIN/INT** for offensive language ([2]), but evidence is insufficient to state a complete label set for antisocial events.",
+      "answer_b": "The evidence says that the datasets used for antisocial-event forecasting have “labels for antisocial events,” but it does **not specify the exact label names** in the provided chunks ([7]). It also mentions related antisocial behavior categories such as **hate speech, harassment, personal attacks, and general toxicity** in prior work ([10]), and broader forms like **harassment, cyberbullying, and general aggression** ([12]). However, these are described as kinds of antisocial behavior, not as the exact dataset labels.\n\nSo, **the specific labels available in the datasets are insufficiently detailed in the provided evidence**.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 3
+    },
+    "meta": {
+      "ga_chunks": 14,
+      "ga_tokens": 1995,
+      "greedy_chunks": 13,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 14,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.5454757884144783,
+      "fitness_end": 0.550015127658844,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 175,
+    "question": "Which languages do they use?",
+    "ground_truth": "English",
+    "paper_title": "A Joint Model for Multimodal Document Quality Assessment",
+    "ga_vs_greedy": {
+      "answer_a": "They use **Hindi and Eastern Armenian** as examples of languages where the sounds contrast and are written differently, unlike English ([18]).",
+      "answer_b": "The paper uses **English and Chinese** in this context. Evidence [6] states: “From a multilingual perspective, **English and Chinese** have an unusually simple inflectional system...” This is the only explicit language pair mentioned in the provided evidence for that statement.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They used **Turkish and English** [25].",
+      "answer_b": "They use **Hindi and Eastern Armenian** as examples of languages where the sounds contrast and are written differently, unlike English ([18]).",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "evidence_precision": {
+      "ga": 0.0,
+      "greedy": 0.0,
+      "mmr": 0.0,
+      "n_gold": 2
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1986,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 25,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5067296758294105,
+      "fitness_end": 0.5243632182478905,
+      "generations": 34
+    }
+  }
+]

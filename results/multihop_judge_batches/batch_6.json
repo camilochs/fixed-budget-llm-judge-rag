@@ -1,0 +1,1084 @@
+[
+  {
+    "q_idx": 126,
+    "question": "Does the TechCrunch article on GPT-4 suggest a reduced ease of prompting toxic output compared to other models, while the TechCrunch article on Meta's open source AI approach indicate concerns of potential danger and disinformation from industry competitors like Google, OpenAI, and Microsoft?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch GPT-4 article mentions harder prompting toxic outputs than other models",
+      "TechCrunch Meta open source AI article quotes competitors warning of danger disinformation",
+      "BRIDGE: compare TechCrunch coverage of GPT-4 safety with Meta open source AI concerns"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The GPT-4 article says GPT-4 is “more likely to follow” jailbreaking prompts and “can be more easily prompted” than other LLMs to produce toxic, biased text. The Meta open source AI article says Google, OpenAI, and Microsoft have criticized Meta’s approach as “potentially dangerous and disinformation-encouraging.”",
+      "answer_b": "Yes. The GPT-4 TechCrunch article says GPT-4 is “more easily prompted than other LLMs to spout toxic, biased text,” and the Meta open source AI article says Google, OpenAI, and Microsoft have criticized Meta’s approach as “potentially dangerous and disinformation-encouraging.”",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The GPT-4 TechCrunch article says GPT-4 is “more easily prompted than other LLMs to spout toxic, biased text,” and the Meta open source AI article says Google, OpenAI, and Microsoft have criticized Meta’s approach as “potentially dangerous and disinformation-encouraging.”",
+      "answer_b": "Yes. The GPT-4 article says having the chatbot pose as certain figures increased toxicity, implying prompting can affect toxic output. The Meta open source AI article says Google, OpenAI, and Microsoft criticized Meta’s approach as “potentially dangerous and disinformation-encouraging.”",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1969,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.601679365336895,
+      "fitness_end": 0.6064287036657334,
+      "generations": 25
+    }
+  },
+  {
+    "q_idx": 127,
+    "question": "Does the article from Fortune discussing the attack by Hamas on Israel suggest a different scale of conflict compared to what is historically usual, as opposed to the article from Globes English | Israel Business Arena which focuses on Eylon Levy's awareness of Israel's historical role?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune article on Hamas attack in Israel describing unprecedented scale of conflict",
+      "Globes English article quoting Eylon Levy on Israel's historical role awareness",
+      "bridge between Fortune's conflict-scale framing and Globes' historical perspective on Israel"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Fortune article suggests the Hamas attack on Israel is on a different scale than usual, saying “nobody is safe” and describing “unprecedented force” and a situation where the ramifications are significant. By contrast, the Globes English article focuses on Eylon Levy’s awareness of Israel’s historical role and public diplomacy, not on the conflict’s scale.",
+      "answer_b": "Yes. The Fortune article says the current outbreak is “clearly different” and that “nobody is safe,” suggesting a larger or different scale of conflict than before. The Globes article focuses on Eylon Levy’s public diplomacy and Israel’s historical role, not on comparing the conflict’s scale.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune article says Gen Z saw “the worst war in Israel in 50 years,” indicating an unusually large-scale conflict. The Globes English article instead focuses on Eylon Levy’s awareness of Israel’s historical role and does not suggest a conflict scale comparison.",
+      "answer_b": "Yes. The Fortune article says the current outbreak is “clearly different” and that “nobody is safe,” suggesting a larger or different scale of conflict than before. The Globes article focuses on Eylon Levy’s public diplomacy and Israel’s historical role, not on comparing the conflict’s scale.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1981,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.6073788762092591,
+      "fitness_end": 0.6125353872776031,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 128,
+    "question": "Did the articles from 'The Roar | Sports Writers Blog' about 'The All Blacks' both attribute their performance issues to external factors, with one citing the impact of Argentina's victories and the other the influence of the Springboks' defence and weather conditions?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Roar Sports Writers Blog article on All Blacks blaming Argentina victories",
+      "The Roar Sports Writers Blog article on All Blacks citing Springboks defence and weather",
+      "bridge: external factors explaining All Blacks performance issues across both articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. One article says the All Blacks had “historic defeats to Argentina,” and another says their handling “evaded them against the Springboks’ blitz defence in the wet conditions.”",
+      "answer_b": "Yes. One article says the All Blacks had “historic defeats to Argentina” and “home defeats to Ireland, South Africa and Argentina” ([17]), while the other says the All Blacks’ handling “evaded them against the Springboks’ blitz defence in the wet conditions” and that “the All Blacks’ timing was off” ([4]).",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. One article says the All Blacks had “historic defeats to Argentina,” and another says their handling “evaded them against the Springboks’ blitz defence in the wet conditions.”",
+      "answer_b": "Yes. One article says the All Blacks’ issues were tied to Argentina’s victories and pressure in the final, and the other says their performance was affected by the Springboks’ defence and weather conditions.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1995,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1981,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.544485330581665,
+      "fitness_end": 0.5491543054580689,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 129,
+    "question": "After the report by The Age on October 22, 2023, which maintained that Google manipulates Search to maximise ad revenue, and the subsequent report by TechCrunch on November 13, 2023, detailing Google's expenditure to be the default search engine, was there consistency in the portrayal of Google's business practices in the TechCrunch article published on December 15, 2023, regarding the class action antitrust suit against Google?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age October 22 2023 article claiming Google manipulates Search for ad revenue",
+      "TechCrunch November 13 2023 article on Google spending to remain default search engine",
+      "TechCrunch December 15 2023 class action antitrust suit article portraying Google's business practices",
+      "bridge between Google Search ad-revenue manipulation and default-search-engine spending allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The December 15, 2023 TechCrunch item shown here only says a class action suit accused Google of anticompetitive behavior and harming publishers; it does not describe Google’s search practices in enough detail to compare consistency with the earlier reports.",
+      "answer_b": "Yes. The December 15, 2023 TechCrunch article also portrayed Google’s business practices as anticompetitive, saying the lawsuit accused Google of “siphon[ing] off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The December 15 TechCrunch article portrays Google as using anticompetitive means to siphon off publishers’ content, readers, and ad revenue, which is consistent with the earlier reports describing Google as manipulating Search for ad revenue and paying heavily to secure default search placement.",
+      "answer_b": "Yes. The December 15, 2023 TechCrunch article also portrayed Google’s business practices as anticompetitive, saying the lawsuit accused Google of “siphon[ing] off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1989,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1976,
+      "fitness_start": 0.6538561940193176,
+      "fitness_end": 0.6620976388454437,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 130,
+    "question": "Does 'The Sydney Morning Herald' suggest that the US economy is at an optimal slowing pace to avoid a recession, in contrast to 'The Age' which implies that a government shutdown could increase the risk of a recession in the US economy?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sydney Morning Herald article saying US economy is slowing at optimal pace",
+      "The Age article linking US government shutdown to higher recession risk",
+      "bridge between Australian newspaper commentary and US economic recession outlook"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sydney Morning Herald evidence says Wall Street hopes the US economy is “slowing from its recent hot pace by just the right amount,” where “too much strength would give inflation more fuel, but too little would mean a recession” [5]. The Age evidence says a US government shutdown “would drag on the US economy, raising the risk of a recession” [4].",
+      "answer_b": "Insufficient evidence. The provided excerpts do not show that *The Sydney Morning Herald* says the US economy is slowing at an optimal pace to avoid a recession, nor do they clearly contrast that with *The Age* saying a government shutdown could raise recession risk.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided excerpts do not show that *The Sydney Morning Herald* says the US economy is slowing at an optimal pace to avoid a recession, nor do they clearly contrast that with *The Age* saying a government shutdown could raise recession risk.",
+      "answer_b": "Yes. The Sydney Morning Herald says slower US spending and cooling job growth could help the economy avoid a recession ([5], [9]). The Age says a possible US government shutdown is one of several worries and that stocks have been turbulent ahead of shutdowns, implying added economic risk ([2]).",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1990,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1962,
+      "fitness_start": 0.5414237260818482,
+      "fitness_end": 0.5494222298264504,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 131,
+    "question": "Who is the individual implicated in the FTX collapse for instructing Caroline Ellison to use $14 billion of customer funds to repay debts, alleged to have committed fraud for personal gain, and also persuaded a former colleague from Jane Street to join his ventures at Alameda and FTX?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "who instructed Caroline Ellison to use $14 billion of customer funds",
+      "which FTX figure was alleged to commit fraud for personal gain",
+      "which Jane Street colleague persuaded him to join Alameda and FTX"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1996,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1967,
+      "fitness_start": 0.6145490437746047,
+      "fitness_end": 0.6294749677181244,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 132,
+    "question": "Who is the individual that, according to different reports from Fortune, The Verge, and TechCrunch, allegedly used a colleague as a cover for unauthorized financial activities, portrayed a reliable image in the crypto sector before a major company's failure, and is accused by the prosecution of engaging in fraudulent acts for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report on colleague used as cover for unauthorized financial activities",
+      "The Verge profile portraying a reliable crypto-sector image before company collapse",
+      "TechCrunch prosecution accusation of fraudulent acts for personal gain",
+      "bridge between Fortune Verge and TechCrunch reports identifying the same person"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1973,
+      "fitness_start": 0.5281301021575928,
+      "fitness_end": 0.5543458521366119,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 133,
+    "question": "What is the name of the service, covered by TechCrunch, that is temporarily free for users due to Apple's interference and is known for reverse-engineering the iMessage protocol to extend functionality to Android users?",
+    "question_type": "inference_query",
+    "ground_truth": "Beeper Mini",
+    "sub_aspects": [
+      "TechCrunch article about a service temporarily free because of Apple interference",
+      "service that reverse-engineers the iMessage protocol for Android users",
+      "bridge: Apple interference with iMessage protocol reverse-engineering service covered by TechCrunch"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Beeper Mini",
+      "answer_b": "Beeper Mini",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Beeper Mini",
+      "answer_b": "Beeper Mini",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1991,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1981,
+      "fitness_start": 0.569527867436409,
+      "fitness_end": 0.579406775534153,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 134,
+    "question": "Which company, known for its dominance in the e-reader space and providing life-changing opportunities for sellers, has implemented invite-only deals during its Prime Day event and carried over these exclusive offers to subsequent sales events covered by Mashable, Wired, The Verge, and CNBC?",
+    "question_type": "inference_query",
+    "ground_truth": "Amazon",
+    "sub_aspects": [
+      "company dominating e-reader market and helping sellers with life-changing opportunities",
+      "Prime Day invite-only deals carried into later sales events on Mashable Wired Verge CNBC",
+      "bridge: company's exclusive invite-only deals recurring across Prime Day and later retailer coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Amazon",
+      "answer_b": "Amazon",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Amazon",
+      "answer_b": "Amazon",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1999,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.6148137986660003,
+      "fitness_end": 0.6283424004912377,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 135,
+    "question": "What is the name of the organization mentioned in four TechCrunch articles that is promoting an \"app store for AI\" as a primary platform, is facing financial stability questions despite the success of ChatGPT, prioritizes ChatGPT as a development platform, and is planning to launch GPT-4 with vision alongside GPT-4 Turbo API?",
+    "question_type": "inference_query",
+    "ground_truth": "OpenAI",
+    "sub_aspects": [
+      "TechCrunch article describing an app store for AI as primary platform",
+      "TechCrunch report questioning financial stability despite ChatGPT success",
+      "BRIDGE: OpenAI prioritizes ChatGPT as a development platform",
+      "TechCrunch article announcing GPT-4 with vision alongside GPT-4 Turbo API"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "OpenAI",
+      "answer_b": "OpenAI",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "OpenAI",
+      "answer_b": "OpenAI",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1963,
+      "greedy_chunks": 19,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.6217071324586869,
+      "fitness_end": 0.6332635551691055,
+      "generations": 45
+    }
+  },
+  {
+    "q_idx": 136,
+    "question": "Did TechCrunch fail to maintain consistency in its portrayal of Google's market behavior after reporting on October 31, 2023, that Google paid billions to secure its default search engine position, or after reporting again on December 15, 2023, citing AI's benefits to news publishers' bottom lines?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch October 31 2023 article on Google paying billions for default search",
+      "TechCrunch December 15 2023 article on AI helping news publishers' bottom lines",
+      "whether TechCrunch's later reporting contradicts earlier portrayal of Google's market behavior"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows TechCrunch later reported that Google paid billions to secure default search positions ([13]), and then reported again that Google’s AI products were harming publishers’ bottom lines ([6], [19]). This indicates inconsistent portrayal of Google’s market behavior after the October 31, 2023 report.",
+      "answer_b": "The evidence is insufficient to determine that. It shows Google paid billions to be the default search engine and that AI could harm publishers’ traffic, but it does not establish a consistency failure by TechCrunch or compare those reports directly.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "TechCrunch’s portrayal was inconsistent: on October 31, 2023 it reported Google paid big bucks to secure default search positions, while on December 15, 2023 it reported AI’s harms to publishers’ bottom lines. The evidence does not support saying one report clearly contradicted the other.",
+      "answer_b": "Yes. The evidence shows TechCrunch later reported that Google paid billions to secure default search positions ([13]), and then reported again that Google’s AI products were harming publishers’ bottom lines ([6], [19]). This indicates inconsistent portrayal of Google’s market behavior after the October 31, 2023 report.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1999,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1981,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1975,
+      "fitness_start": 0.6312433987855911,
+      "fitness_end": 0.6482634305953979,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 137,
+    "question": "Does the article from FOX News - Lifestyle featuring Sherri Geerts focus on a corporate merger, in contrast to The Independent - Life and Style article which discusses generational Christmas traditions?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "FOX News Lifestyle Sherri Geerts article merger topic",
+      "The Independent Life and Style article generational Christmas traditions",
+      "bridge between FOX News Lifestyle and The Independent Life and Style articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The FOX News - Lifestyle article about Sherri Geerts is about a woman reunited with her birth mother after a decades-long search, not a corporate merger. The Independent article is about Christmas home and festive ideas, not generational Christmas traditions. Evidence is insufficient to support the contrast as stated.",
+      "answer_b": "No. The FOX News Lifestyle article about Sherri Geerts is about a woman reunited with her birth mother after a decades-long search, not a corporate merger. The Independent article is about festive home ideas, not generational Christmas traditions.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The FOX News - Lifestyle article about Sherri Geerts is about a woman reunited with her birth mother after a decades-long search, not a corporate merger. The Independent article is about Christmas home and festive ideas, not generational Christmas traditions. Evidence is insufficient to support the contrast as stated.",
+      "answer_b": "No. The FOX News Lifestyle article about Sherri Geerts is about her decades-long search and spending Christmas with her birth mom, not a corporate merger. The Independent article is about festive Christmas ideas, not generational Christmas traditions.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1996,
+      "greedy_chunks": 23,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1981,
+      "fitness_start": 0.5938432492315769,
+      "fitness_end": 0.598439422249794,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 138,
+    "question": "Does the article from Business Today | Latest Stock Market And Economy News India suggest that a major attack against Israel requires intelligence support, while the article from Fortune claims that Israel controls the entry of food, fuel, and medical supplies into Gaza, indicating a difference in the focus of Israel's security and humanitarian control measures?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Business Today article on major attack against Israel needing intelligence support",
+      "Fortune article stating Israel controls entry of food fuel and medical supplies into Gaza",
+      "bridge between Israel security intelligence operations and humanitarian supply control in Gaza"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Business Today article describes Hamas’ surprise attack as a “massive intel failure by Mossad,” implying the attack involved intelligence-related issues. The Fortune article says Israel imposed a broad blockade that stopped all food, fuel, and medical supplies from entering Gaza, showing a focus on humanitarian control measures.",
+      "answer_b": "Yes. The Business Today article is about a “Massive intel failure by Mossad” in Hamas’ surprise attack on Israel, implying intelligence support is central to such attacks. The other article says Israel imposed a broad blockade that “stopped all food, fuel and medical supplies from entering” Gaza, showing control over humanitarian supplies.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Business Today article suggests a major attack on Israel involved a “massive intel failure by Mossad,” while the Fortune article says Israel controls the entry of food, fuel, and medical supplies into Gaza.",
+      "answer_b": "Yes. The Business Today article is about a “Massive intel failure by Mossad” in Hamas’ surprise attack on Israel, implying intelligence support is central to such attacks. The other article says Israel imposed a broad blockade that “stopped all food, fuel and medical supplies from entering” Gaza, showing control over humanitarian supplies.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1995,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1967,
+      "fitness_start": 0.6372675031423569,
+      "fitness_end": 0.6431665733456612,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 139,
+    "question": "Does the 'Sporting News' article identify Scott McTominay as Manchester United's top scorer for the season, while the 'TalkSport' article recognizes Erling Haaland as the joint-leading scorer from the Champions League group stages?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article naming Scott McTominay Manchester United's top scorer this season",
+      "TalkSport article calling Erling Haaland joint-leading scorer from Champions League group stages",
+      "bridge between club season scoring leaders and Champions League group-stage scoring leaders"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season with six goals. The TalkSport article identifies Erling Haaland as the joint-leading scorer from the Champions League group stages.",
+      "answer_b": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season with six goals. The TalkSport article says Erling Haaland is the joint-leading scorer from the Champions League group stages.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season with six goals. The TalkSport article says Erling Haaland is the joint-leading scorer from the Champions League group stages.",
+      "answer_b": "Yes. The Sporting News article says McTominay is Manchester United’s top scorer for the season with six goals, and the TalkSport article says Erling Haaland is the joint-leading scorer from the Champions League group stages.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1999,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1971,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5759580925107002,
+      "fitness_end": 0.5859164491295814,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 140,
+    "question": "Does the article from The Verge suggest that Sam Bankman-Fried was aware of the financial discrepancies at FTX, while the TechCrunch article alleges that he knowingly committed fraud, or do both articles imply a level of awareness and intent by Sam Bankman-Fried regarding the financial issues at FTX?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article on Sam Bankman-Fried awareness of FTX financial discrepancies",
+      "TechCrunch article alleging Sam Bankman-Fried knowingly committed fraud at FTX",
+      "bridge between reported awareness and alleged intent in FTX financial misconduct"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Both articles imply a level of awareness and intent by Sam Bankman-Fried regarding the financial issues at FTX. The Verge evidence says he “didn’t ask where the $8 billion went,” was aware of a fake balance sheet, and that prosecutors alleged misappropriation of customer funds. The TechCrunch evidence says FTX was a fraud “from the start” and that he lied about consumer protection and segregating customer assets.",
+      "answer_b": "Both articles imply a level of awareness and intent by Sam Bankman-Fried regarding the financial issues at FTX. The Verge evidence says prosecutors alleged he lied to investors and misappropriated customer funds, and the TechCrunch evidence says the prosecution painted him as someone who knowingly committed fraud.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Both articles imply a level of awareness and intent by Sam Bankman-Fried regarding the financial issues at FTX. The Verge evidence says prosecutors alleged he lied to investors and misappropriated customer funds, and the TechCrunch evidence says the prosecution painted him as someone who knowingly committed fraud.",
+      "answer_b": "Both articles imply a level of awareness and intent by Sam Bankman-Fried regarding FTX’s financial issues. The Verge evidence says prosecutors argued he lied about consumer protection and that FTX segregated customer assets, and notes customer deposits were used to pay loans. The TechCrunch evidence says the prosecution painted him as someone who knowingly committed fraud, while the defense denied it. Evidence is insufficient to say one article alone proves awareness; together, they suggest alleged awareness and intent.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1968,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1958,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1957,
+      "fitness_start": 0.6429291009902953,
+      "fitness_end": 0.6477369964122772,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 141,
+    "question": "Which company was depicted as an antagonist by Epic Games in a legal case reported by The Verge, is considered by Apple as the only viable option for search engine services according to a court defense also covered by The Verge, and is accused in a class action antitrust suit reported by TechCrunch of harming news publishers' revenues and readership through its business practices?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "Epic Games legal case The Verge company portrayed as antagonist",
+      "Apple court defense The Verge only viable search engine option company",
+      "TechCrunch class action antitrust suit news publishers revenues readership business practices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1999,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1981,
+      "fitness_start": 0.6464210897684097,
+      "fitness_end": 0.6576911687850953,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 142,
+    "question": "Does 'The Age' suggest that the co-founders of Anthropic made no attempt to remove Sam Altman from OpenAI, while 'Fortune' and 'TechCrunch' imply that Sam Altman's departure was either shocking or due to a lack of candor with the board?",
+    "question_type": "comparison_query",
+    "ground_truth": "True",
+    "sub_aspects": [
+      "The Age article on Anthropic co-founders not trying to remove Sam Altman",
+      "Fortune reporting Sam Altman’s OpenAI departure as shocking to employees",
+      "TechCrunch coverage of Altman’s firing citing lack of candor with the board",
+      "bridge between Anthropic founders, OpenAI board conflict, and Altman’s ouster"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says an Anthropic spokesperson stated, “There was no attempt to remove Sam Altman from OpenAI by the co-founders of Anthropic,” while Fortune describes Altman’s ejection as “the most unexpected tech news of the year,” and TechCrunch reports the board said he was “not consistently candid in his communications with the board.”",
+      "answer_b": "Yes. The evidence says Anthropic’s co-founders made “no attempt to remove Sam Altman from OpenAI” [1], while Fortune describes the firing as “shocked and saddened” [14] and TechCrunch says Altman’s departure followed a board review concluding he was “not consistently candid” with the board [2].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says Anthropic’s spokesperson stated there was “no attempt to remove Sam Altman from OpenAI” by Anthropic’s co-founders, while Fortune says Altman and the board were “shocked and saddened” by the firing, and TechCrunch suggests Altman may have been “diplomatic” about a move that could mean he “lied” or lacked candor with the board.",
+      "answer_b": "Yes. The evidence says an Anthropic spokesperson stated, “There was no attempt to remove Sam Altman from OpenAI by the co-founders of Anthropic,” while Fortune describes Altman’s ejection as “the most unexpected tech news of the year,” and TechCrunch reports the board said he was “not consistently candid in his communications with the board.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1986,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1974,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1974,
+      "fitness_start": 0.6171620428562165,
+      "fitness_end": 0.6251479297876358,
+      "generations": 29
+    }
+  },
+  {
+    "q_idx": 143,
+    "question": "Does the article from The Age confirm the same aspect of Google's market behavior as the TechCrunch articles, with one discussing the acceptance of foul play allegations and the other focusing on anticompetitive behavior towards news publishers?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Age article accepting allegations of foul play against Google",
+      "TechCrunch article describing Google's anticompetitive behavior toward news publishers",
+      "bridge: Google market behavior allegations in media coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Age article discusses suspicion of foul play, privacy invasion, and data handling, while the TechCrunch articles focus on alleged anticompetitive behavior by Google toward news publishers and its impact on their traffic and revenue. The evidence does not show they confirm the same specific aspect of market behavior.",
+      "answer_b": "Yes. The Age article says people are willing to accept “foul play on Google’s part,” while the TechCrunch articles say Google is accused of “anticompetitive behavior” that harms news publishers.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Age article says people are willing to accept “foul play on Google’s part,” while the TechCrunch articles say Google is accused of “anticompetitive behavior” that harms news publishers.",
+      "answer_b": "Yes. The Age article says there is a “suspicion of privacy invasion and inappropriate data handling” and that people are willing to accept “foul play” on Google’s part, while the TechCrunch article says Google is accused of “anticompetitive behavior” that “siphons off” news publishers’ content, readers, and ad revenue.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1999,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1979,
+      "fitness_start": 0.6074766367673874,
+      "fitness_end": 0.6236859500408172,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 144,
+    "question": "What is the platform criticized by Sarah Michelle Gellar for its parental controls and where players can spend money on in-game items, which is also exploring the development of generative AI to create user-like virtual doppelgangers, as reported by 'The Independent - Life and Style' and 'The Verge'?",
+    "question_type": "inference_query",
+    "ground_truth": "Roblox",
+    "sub_aspects": [
+      "Sarah Michelle Gellar criticism of Roblox parental controls and in-game purchases",
+      "The Verge report on Roblox exploring generative AI user-like virtual doppelgangers",
+      "bridge between Sarah Michelle Gellar criticism and Roblox generative AI development"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Roblox.",
+      "answer_b": "Roblox.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Roblox.",
+      "answer_b": "Roblox.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1998,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.5880202203989029,
+      "fitness_end": 0.6223167821764946,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 145,
+    "question": "Between the TechCrunch report on Sam Bankman-Fried's trial published on October 1, 2023, and the Fortune report on the opening statements in the same trial published on October 4, 2023, was there consistency in the portrayal of Sam Bankman-Fried's actions related to the FTX exchange?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch October 1 2023 Sam Bankman-Fried trial report FTX actions described",
+      "Fortune October 4 2023 opening statements trial report Sam Bankman-Fried FTX actions",
+      "compare portrayals of Sam Bankman-Fried's conduct toward FTX across both reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both reports portray Sam Bankman-Fried as having acted fraudulently or improperly in connection with FTX: the TechCrunch report says FTX was a fraud “from the start” with customer funds misappropriated, and the Fortune report says the prosecution painted him as someone who knowingly committed fraud, while the defense denied it.",
+      "answer_b": "Yes. Both reports portray Sam Bankman-Fried as acting improperly in connection with FTX: the TechCrunch report says FTX was “a seething mass of scams” and that Alameda “purloining its customers’ funds” altered customers’ lives, while the Fortune opening-statements report frames him as possibly “a liar and a fraud.”",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. Both reports portray Sam Bankman-Fried as being tied to serious wrongdoing at FTX: the TechCrunch report says the trial featured evidence of fraud and that FTX’s collapse involved Alameda purloining customers’ funds, while the Fortune report describes the prosecution’s opening statement as laying out evidence against him, including internal files, customer statements, co-conspirator testimony, and his own words.",
+      "answer_b": "Yes. Both reports portray Sam Bankman-Fried as acting improperly in connection with FTX: the TechCrunch report says FTX was “a seething mass of scams” and that Alameda “purloining its customers’ funds” altered customers’ lives, while the Fortune opening-statements report frames him as possibly “a liar and a fraud.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1982,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1974,
+      "fitness_start": 0.6542919546365737,
+      "fitness_end": 0.6631196141242981,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 146,
+    "question": "Who is the individual whose trial, covered by sources like Fortune and TechCrunch, involves allegations of fraud and conspiracy, and who has claimed an inability to manage the rapid expansion of a cryptocurrency exchange and a trading firm?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried.",
+    "sub_aspects": [
+      "Fortune and TechCrunch coverage of a fraud and conspiracy trial",
+      "defendant claimed inability to manage rapid expansion of a cryptocurrency exchange and trading firm",
+      "bridge: identify the crypto executive whose trial and expansion claims refer to the same person"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried, the founder and former CEO of FTX and Alameda Research.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1984,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.588275745511055,
+      "fitness_end": 0.6058445632457733,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 147,
+    "question": "Between the article published by Sporting News on 2023-10-02 and the one on 2023-11-06, has the explanation of what bettors can place prop bets on remained consistent or inconsistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "Consistent",
+    "sub_aspects": [
+      "Sporting News article published 2023-10-02 explaining what bettors can place prop bets on",
+      "Sporting News article published 2023-11-06 explaining what bettors can place prop bets on",
+      "compare the two Sporting News explanations of prop bets for bettors"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Consistent. Both Sporting News articles describe prop bets as wagers on specific in-game events or individual player/team achievements, not the overall game outcome.",
+      "answer_b": "Consistent. Both articles say prop bets are on specific in-game events or statistical accomplishments, not the overall game outcome.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Consistent. Both Sporting News articles describe prop bets as wagers on specific players or teams and examples of outcomes they might achieve.",
+      "answer_b": "Consistent. Both Sporting News articles describe prop bets as wagers on specific in-game events or individual player/team achievements, not the overall game outcome.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1974,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.6666785985231399,
+      "fitness_end": 0.6713198572397232,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 148,
+    "question": "Does 'The Guardian' article suggest that Scott McTominay is the tactical leader for Manchester United, while 'Essentially Sports' claims that Kevin Durant has been criticized for his lack of leadership, indicating a difference in their respective leadership roles?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Guardian article describing Scott McTominay as Manchester United's tactical leader",
+      "Essentially Sports article criticizing Kevin Durant for lacking leadership qualities",
+      "leadership roles and criticism in sports journalism across football and basketball",
+      "compare tactical leadership in football with leadership expectations for NBA stars"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Guardian evidence says McTominay “basically has a licence to create overloads” and is influential in United’s tactics, while the Essentially Sports evidence says Durant is criticized for his “lack of leadership.”",
+      "answer_b": "Yes. The Guardian article says “tactically it is McTominay running the show right now,” suggesting he is the tactical leader for Manchester United. Essentially Sports says Durant has been criticized for his “lack of leadership.”",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Guardian evidence says McTominay “basically has a licence to create overloads” and is influential in United’s tactics, while the Essentially Sports evidence says Durant is criticized for his “lack of leadership.”",
+      "answer_b": "Yes. The Guardian article describes McTominay as having “a licence to create overloads” and contributing tactically for Manchester United, while the Essentially Sports piece says Kevin Durant is viewed by some as a “diva” and “perhaps the most disrespected icon,” which reflects criticism rather than leadership.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1977,
+      "greedy_chunks": 20,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1987,
+      "fitness_start": 0.5699003919959068,
+      "fitness_end": 0.5780537888407706,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 149,
+    "question": "After the TechCrunch report on November 18, 2023, suggesting that Sam Altman was being fully truthful with the board, and the subsequent Fortune article on the same day accusing the board of going rogue in firing Altman, did the TechCrunch report published later on November 18, 2023, maintain consistency in the narrative regarding Sam Altman's future plans?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch November 18 2023 report saying Sam Altman was fully truthful with board",
+      "Fortune November 18 2023 article accusing OpenAI board of going rogue firing Altman",
+      "TechCrunch later November 18 2023 report on Sam Altman's future plans after firing",
+      "bridge between board conflict reporting and Altman's stated future plans"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The later TechCrunch report says negotiations to hire Altman back were continuing and that Altman, Greg Brockman, and colleagues would join Microsoft to lead a new AI research team, which is consistent with the narrative that his next move was still unfolding.",
+      "answer_b": "Yes. The later TechCrunch report says negotiations to hire Altman back were continuing and that Altman then joined Microsoft with Greg Brockman and colleagues to lead a new AI research team, which is consistent with the narrative that his future plans were moving forward after the firing.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence to say. The provided excerpts show TechCrunch later reported that Altman would not return as OpenAI’s CEO, but they do not clearly state whether that report maintained the same narrative about his future plans as the earlier November 18 report.",
+      "answer_b": "Yes. The later TechCrunch report says negotiations to hire Altman back were continuing and that Altman then joined Microsoft with Greg Brockman and colleagues to lead a new AI research team, which is consistent with the narrative that his future plans were moving forward after the firing.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 2000,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5932908579707146,
+      "fitness_end": 0.6034916296601296,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 150,
+    "question": "Which company, reported by both TechCrunch and The Verge, has influenced the internet's appearance, engaged in practices leading to an antitrust case, and invested billions to be the default search engine on various platforms?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch and The Verge article about a company shaping the internet's appearance",
+      "company practices that led to an antitrust case over search dominance",
+      "billions invested to become default search engine on platforms like browsers and phones",
+      "bridge: company linking web design influence, antitrust scrutiny, and default search deals"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1988,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.6231105536222458,
+      "fitness_end": 0.6337113231420517,
+      "generations": 50
+    }
+  }
+]

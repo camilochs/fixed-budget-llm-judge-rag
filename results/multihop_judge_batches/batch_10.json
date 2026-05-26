@@ -1,0 +1,1082 @@
+[
+  {
+    "q_idx": 226,
+    "question": "Was the narrative concerning Caroline Ellison's role and actions as the CEO of Alameda Research consistent between the report from Fortune published on October 4, 2023, which discussed Mark Cohen's claims about her, and the subsequent reports from The Verge regarding statements made by her?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune October 4 2023 report on Mark Cohen claims about Caroline Ellison",
+      "The Verge report quoting Caroline Ellison statements about her Alameda Research role",
+      "compare whether both reports describe Ellison as CEO and responsible for Alameda actions"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The reports are consistent: both portray Caroline Ellison as Alameda Research’s CEO and describe her as playing a central role in the FTX/Alameda collapse. The Fortune report says Mark Cohen blamed her for not adequately protecting Alameda from crypto-market risk, while the later Verge reports quote Ellison herself saying Alameda was troubled, took customer funds to repay lenders, and operated under Bankman-Fried’s instruction.",
+      "answer_b": "Yes. The evidence shows a consistent narrative: Mark Cohen’s claims portrayed Caroline Ellison as the person who did not adequately protect Alameda from crypto-market risk, while The Verge’s later reports describe Ellison herself testifying that Alameda was troubled, heavily integrated with FTX, and used customer funds/credit lines in ways that supported the government’s case.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The reports are consistent: both portray Caroline Ellison as Alameda Research’s CEO and describe her as playing a central role in the FTX/Alameda collapse. The Fortune report says Mark Cohen blamed her for not adequately protecting Alameda from crypto-market risk, while the later Verge reports quote Ellison herself saying Alameda was troubled, took customer funds to repay lenders, and operated under Bankman-Fried’s instruction.",
+      "answer_b": "Yes. The Fortune report says Mark Cohen blamed Caroline Ellison for not hedging Alameda’s risks, and The Verge reports Ellison later testified that Alameda was in bad shape, had recalled loans, and that she took $14 billion from customers to repay debts under SBF’s instruction. These accounts are consistent in portraying her as central to Alameda’s actions, though the evidence does not fully detail every claim from both reports.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1980,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1958,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1961,
+      "fitness_start": 0.5995023041963576,
+      "fitness_end": 0.6095945224165917,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 227,
+    "question": "Between the Sporting News report on NBA Rookie of the Year odds published on October 4, 2023, and the Sporting News report on line shopping in sports betting published on November 6, 2023, was the role of sportsbooks in setting betting lines and odds inconsistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News October 4 2023 NBA Rookie of the Year odds sportsbooks role",
+      "Sporting News November 6 2023 line shopping sports betting sportsbooks set lines",
+      "bridge between sportsbooks setting odds and line shopping comparing sportsbook pricing consistency"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows sportsbooks consistently set and adjust lines and odds using available information, then move them in response to new data, public betting, injuries, and other market factors.",
+      "answer_b": "No. The evidence is consistent: sportsbooks set and adjust lines and odds using oddsmakers, data, and betting/public reaction, and they tighten or move lines as more information and betting action comes in.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence shows sportsbooks adjust lines and odds based on available information, public betting, and liability, and they aim to balance their book. The two Sporting News reports are consistent on that role.",
+      "answer_b": "No. The evidence is consistent: sportsbooks set and adjust lines and odds using oddsmakers, data, and betting/public reaction, and they tighten or move lines as more information and betting action comes in.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1998,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.6407615393400192,
+      "fitness_end": 0.6452759519219398,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 228,
+    "question": "Did TechCrunch's portrayal of Scott Hurff's perspective on product design remain consistent between the article published on December 1, 2023, which discussed his experience as a product maker and designer, and the article published on December 21, 2023, which emphasized the importance of decision-making in product design?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch December 1 2023 Scott Hurff product maker designer perspective",
+      "TechCrunch December 21 2023 Scott Hurff decision-making importance product design",
+      "Scott Hurff product design perspective connecting maker-designer experience to decision-making"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The December 1 article describes Scott Hurff as a writer who shares product design perspective as a product maker and designer, and the December 21 article presents product design as centered on decision-making. These are consistent portrayals of him as someone with a practical, product-focused design perspective.",
+      "answer_b": "Yes. In both articles, TechCrunch presents Scott Hurff’s perspective on product design as practical and grounded in product-making experience. The December 1 article says he writes from the intersection of being a writer, product maker, and designer, while the December 21 article emphasizes product design as a process of decision-making that reduces risk and improves innovation.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. In both articles, TechCrunch presents Scott Hurff’s perspective on product design as practical and grounded in product-making experience. The December 1 article says he writes from the intersection of being a writer, product maker, and designer, while the December 21 article emphasizes product design as a process of decision-making that reduces risk and improves innovation.",
+      "answer_b": "Yes. In the December 1 article, TechCrunch described Scott Hurff as a writer who shares product design perspective as “someone who’s also a product maker and designer.” In the December 21 article, TechCrunch said product design requires “effective innovation through quality decision-making.” These portrayals are consistent in presenting product design as a thoughtful, strategic practice.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1985,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5853211179375648,
+      "fitness_end": 0.59878152012825,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 229,
+    "question": "Did the consistency of Google's stance on antitrust issues change according to a later report by TechCrunch on December 15, 2023, regarding a class action lawsuit filed by a news publisher against Google?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Google antitrust stance in earlier reporting or official statements",
+      "TechCrunch December 15 2023 report on news publisher class action against Google",
+      "whether the later TechCrunch report indicates a changed or consistent Google antitrust stance"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The later TechCrunch report says Google was accused of anticompetitive behavior in a new class action lawsuit filed on December 15, 2023, indicating its antitrust stance was still being challenged.",
+      "answer_b": "Insufficient evidence. The December 15, 2023 TechCrunch report says a news publisher filed a class action antitrust suit against Google, but it does not describe any change in Google’s stance on antitrust issues.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The later TechCrunch report says Google was accused of anticompetitive behavior in a new class action lawsuit filed on December 15, 2023, indicating its antitrust stance was still being challenged.",
+      "answer_b": "Yes. The later TechCrunch report says Google’s stance was consistent: it continued to deny wrongdoing and defend its practices in the antitrust case.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1964,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1971,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6425705224275589,
+      "fitness_end": 0.6524816066026687,
+      "generations": 25
+    }
+  },
+  {
+    "q_idx": 230,
+    "question": "Does the 'Sporting News' article suggest that the 'New Jersey Devils' have experienced a change in performance outlook due to a player's injury, while the 'Essentially Sports' article indicates that 'Denny Hamlin' remained in championship contention despite an injury?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on New Jersey Devils injury changing performance outlook",
+      "Essentially Sports article on Denny Hamlin injury and championship contention",
+      "bridge between NHL team injury outlook and NASCAR driver championship contention"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says the Devils’ outlook changed after Jack Hughes’ injury, and the Essentially Sports article says Denny Hamlin stayed in championship contention despite a shoulder injury.",
+      "answer_b": "Yes. The Sporting News article says the Devils’ outlook changed after Jack Hughes’ injury, and the Essentially Sports article says Denny Hamlin stayed in championship contention despite a shoulder injury.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article says the Devils’ outlook changed after Jack Hughes’ injury, and the Essentially Sports article says Denny Hamlin stayed in championship contention despite a shoulder injury.",
+      "answer_b": "Yes. The Sporting News article says the Devils’ outlook changed after Jack Hughes’ injury, and the Essentially Sports article says Denny Hamlin stayed in championship contention despite a shoulder injury.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1993,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1972,
+      "fitness_start": 0.5664698243141174,
+      "fitness_end": 0.5740240201354027,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 231,
+    "question": "Which company is at the center of allegations involving manipulation of search results to maximize ad revenue according to 'The Age', is likely to win a legal case about phones and app stores if the market is defined broadly as per 'The Verge', was deemed the only valid search engine service option by 'Apple' as reported by 'The Verge', and is accused of using anticompetitive practices to harm news publishers' financial interests as per 'TechCrunch'?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "The Age article alleging Google manipulated search results to maximize ad revenue",
+      "The Verge report saying Google would likely win phones and app stores case if market defined broadly",
+      "Apple calling Google the only valid search engine service option in The Verge report",
+      "TechCrunch accusation that Google used anticompetitive practices harming news publishers' finances"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1987,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.622674959897995,
+      "fitness_end": 0.6372142851352691,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 232,
+    "question": "Does the Polygon article suggest that Spider-Man embodies the spirit of Thanksgiving in a way that aligns with the portrayal of Thanksgiving as a time for gratitude and togetherness described in The Independent - Life and Style article?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Polygon article describing Spider-Man as embodying Thanksgiving spirit",
+      "The Independent Life and Style article portraying Thanksgiving as gratitude and togetherness",
+      "bridge between Spider-Man's Thanksgiving symbolism and Thanksgiving as gratitude and togetherness"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Polygon article says Spider-Man is “the perfect superhero for Thanksgiving” because his struggles and triumphs make the holiday about “hope of mutual connection, support, and nurturing,” which aligns with gratitude and togetherness.",
+      "answer_b": "Yes. The Polygon article says Spider-Man is “the perfect superhero for Thanksgiving” because he reflects “hope of mutual connection, support, and nurturing,” and that Thanksgiving is about people coming together. This aligns with The Independent article’s description of Thanksgiving as a time when Americans gather with family or friends to celebrate gratitude and togetherness.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Polygon article says Spider-Man is “the perfect superhero for Thanksgiving” because he is “broadly sympathetic” and represents “hope of mutual connection, support, and nurturing,” which aligns with Thanksgiving as a time of gratitude and togetherness.",
+      "answer_b": "Yes. The Polygon article says Spider-Man is “the perfect superhero for Thanksgiving” because he reflects “hope of mutual connection, support, and nurturing,” and that Thanksgiving is about people coming together. This aligns with The Independent article’s description of Thanksgiving as a time when Americans gather with family or friends to celebrate gratitude and togetherness.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1983,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1968,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.6698566198348999,
+      "fitness_end": 0.6808589562773705,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 233,
+    "question": "What company, mentioned in articles by both TechCrunch and The Verge, is responsible for creating Gemini, a generative AI model with claimed superior architecture, and is also at the center of discussions regarding Android app distribution, in-app payment systems, and antitrust issues with news publishers?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch article naming the company that created Gemini generative AI model",
+      "The Verge article about Android app distribution in-app payments antitrust disputes",
+      "company connecting Gemini AI development with Android and news publisher antitrust discussions"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.6072834014892577,
+      "fitness_end": 0.6205957010388374,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 234,
+    "question": "Which AI tool, reported by both Engadget and TechCrunch, achieved a milestone of 100 million users per day in March and is known for its diverse capabilities including completing and debugging code, composing music, and emulating a computer running Linux?",
+    "question_type": "inference_query",
+    "ground_truth": "ChatGPT",
+    "sub_aspects": [
+      "Engadget article on AI tool reaching 100 million daily users in March",
+      "TechCrunch report on the same AI tool's 100 million users per day milestone",
+      "AI tool that can complete code, debug, compose music, and emulate Linux computer"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "ChatGPT.",
+      "answer_b": "The evidence is insufficient to identify an AI tool that reached **100 million users per day in March** and has those specific capabilities.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify an AI tool that reached **100 million users per day in March** and has those specific capabilities.",
+      "answer_b": "ChatGPT.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 2000,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.5748952239751816,
+      "fitness_end": 0.5870305120944976,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 235,
+    "question": "Who is the individual that has become a significant figure in the realm of artificial intelligence, particularly due to their association with generative AI technology and the envisioning of AI agents to assist with various tasks, and whose integrity was questioned by a prevailing theory as mentioned in articles from both Fortune and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Altman",
+    "sub_aspects": [
+      "Fortune article naming the AI figure linked to generative AI technology",
+      "TechCrunch article describing AI agents envisioned to assist with various tasks",
+      "bridge: identify the same person discussed in both Fortune and TechCrunch articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to identify the person with confidence.",
+      "answer_b": "The evidence is insufficient to identify the individual with confidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify the individual with certainty.",
+      "answer_b": "The evidence is insufficient to identify the person with confidence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1981,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1968,
+      "mmr_chunks": 23,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5598607301712036,
+      "fitness_end": 0.5755771741271019,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 236,
+    "question": "Does the article from Wired suggest that Sony headphones do not offer the best value in their class during the Walmart Cyber Monday Deals, while the article from Music Business Worldwide indicates that Artists are seeking deals that offer more control and better economics, or do both articles suggest a common trend in seeking value and control in their respective fields?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Wired Walmart Cyber Monday Deals Sony headphones best value in class",
+      "Music Business Worldwide artists seeking deals with more control and better economics",
+      "bridge common trend value and control in consumer deals and artist deal negotiations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The evidence is insufficient to support that comparison. The Wired excerpts discuss Sony headphones’ price, features, and value, but do not mention Walmart Cyber Monday “best value in their class” in the way stated. The Music Business Worldwide article is not provided in the evidence, so its claims about artists seeking more control and better economics cannot be verified here.",
+      "answer_b": "The evidence is insufficient to support that comparison. The Wired article says Sony headphones are “very pricey” but offers no direct claim about “best value in their class,” and the Music Business Worldwide article only says artists and labels could lose money if EU law isn’t changed; it does not mention artists seeking deals with more control and better economics.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to support that comparison. The Wired article says Sony headphones are “very pricey” but offers no direct claim about “best value in their class,” and the Music Business Worldwide article only says artists and labels could lose money if EU law isn’t changed; it does not mention artists seeking deals with more control and better economics.",
+      "answer_b": "The evidence is insufficient to support that comparison. The Wired Walmart Cyber Monday Deals article is only identified by metadata, and the Music Business Worldwide excerpt is about music rightsholders and EU law, not artists seeking deals with more control and better economics.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1985,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.5774921387434006,
+      "fitness_end": 0.598069004714489,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 237,
+    "question": "Has the focus of Taylor Swift coverage by 'The Independent - Life and Style' and 'FOX News - Lifestyle' changed from the National Football League's (NFL) perspective to personal fan experiences involving individuals like Annika?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Taylor Swift coverage in The Independent Life and Style about NFL perspective",
+      "Taylor Swift coverage in FOX News Lifestyle about personal fan experiences",
+      "Annika fan experience connecting Taylor Swift coverage across both outlets"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided evidence shows NFL-focused coverage of Taylor Swift and Travis Kelce, plus some fan reactions, but it does not mention Annika or clearly show a shift from the NFL’s perspective to personal fan experiences in those specific outlets.",
+      "answer_b": "Insufficient evidence. The provided items discuss NFL coverage of Taylor Swift and Travis Kelce, fan reactions, and Swift’s own comments, but they do not mention Annika or show a clear shift specifically from the NFL’s perspective to personal fan experiences.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows **The Independent - Life and Style** coverage includes the NFL’s perspective on Taylor Swift and Travis Kelce, while **FOX News - Lifestyle** includes a personal fan experience involving **Annika** and her friends opening a Taylor Swift CD.",
+      "answer_b": "Insufficient evidence. The provided items discuss NFL coverage of Taylor Swift and Travis Kelce, fan reactions, and Swift’s own comments, but they do not mention Annika or show a clear shift specifically from the NFL’s perspective to personal fan experiences.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1989,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.6170073032379151,
+      "fitness_end": 0.6266365304589272,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 238,
+    "question": "Who is the individual implicated in the FTX collapse, as reported by TechCrunch, who allegedly instructed a subordinate to use $14 billion of customer funds to repay debts, advised a trader on withdrawal limits based on total trading revenue as per The Verge, and is accused by the prosecution of committing fraud for personal gain, according to another article by TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article on FTX collapse naming the executive who ordered $14 billion customer funds used to repay debts",
+      "The Verge report on the trader advised about withdrawal limits based on total trading revenue",
+      "TechCrunch prosecution article accusing the same FTX figure of fraud for personal gain",
+      "bridge: connect the FTX collapse executive, withdrawal-limit advice, and fraud allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1970,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1945,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1946,
+      "fitness_start": 0.6079026460647583,
+      "fitness_end": 0.615738394856453,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 239,
+    "question": "After The Independent - Sports reported on the All Blacks' home defeats to Ireland, South Africa, and Argentina last summer on October 14, 2023, and The Roar | Sports Writers Blog reported on Argentina's victories over the All Blacks in Christchurch last year and their first victory in 2020 in Sydney on October 18, 2023, was the reporting on the All Blacks' defeats by Argentina consistent?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Independent Sports October 14 2023 article on All Blacks home defeats",
+      "The Roar Sports Writers Blog October 18 2023 article on Argentina beating All Blacks",
+      "bridge: compare whether both articles describe Argentina defeating the All Blacks consistently"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows both reports described Argentina defeating the All Blacks, and there is no contradiction between them.",
+      "answer_b": "Yes. Both reports state that Argentina had beaten the All Blacks in Christchurch last year and in Sydney in 2020, so the reporting was consistent.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows both reports described Argentina defeating the All Blacks, and there is no contradiction between them.",
+      "answer_b": "Yes. Both reports say Argentina had beaten the All Blacks before, including a win in Christchurch last year and a first victory in Sydney in 2020.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1995,
+      "fitness_start": 0.5862698763608932,
+      "fitness_end": 0.5918124094605446,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 240,
+    "question": "Who is the individual associated with the FTX exchange whose alleged fraudulent activities, as reported by Fortune and TechCrunch, not only led to a thriving crypto exchange built on misrepresentations but also involved instructions to misuse billions in customer funds and resulted in multiple charges of fraud and conspiracy, for which he has pleaded not guilty?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report on FTX founder building a thriving crypto exchange through misrepresentations",
+      "TechCrunch coverage of instructions to misuse billions in customer funds at FTX",
+      "bridge: FTX founder charged with fraud and conspiracy, pleaded not guilty"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1980,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1972,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1964,
+      "fitness_start": 0.6277513086795807,
+      "fitness_end": 0.636075496673584,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 241,
+    "question": "Does TechCrunch describe Sam Bankman-Fried's actions in handling customer funds similarly to the way it portrays his pursuit of wealth, power, and influence, with both descriptions implying misconduct, or are the portrayals different?",
+    "question_type": "comparison_query",
+    "ground_truth": "Similar",
+    "sub_aspects": [
+      "TechCrunch article describing Sam Bankman-Fried handling customer funds",
+      "TechCrunch article portraying Sam Bankman-Fried's pursuit of wealth power and influence",
+      "bridge: compare TechCrunch's wording for customer-fund handling and wealth power influence portrayals",
+      "whether TechCrunch implies misconduct in both descriptions or treats them differently"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "TechCrunch portrays them similarly: both his handling of customer funds and his pursuit of wealth, power, and influence are described in ways that imply misconduct. Evidence says he allegedly “stole customer funds” to support a “jet-setting lifestyle,” donate politically, and finance risky bets, and also that the scams at FTX and Alameda made him “more important.”",
+      "answer_b": "The portrayals are different. The evidence says Bankman-Fried allegedly **stole customer funds** to fund his lifestyle, political donations, and risky bets, but it does not provide a TechCrunch description of his pursuit of wealth, power, and influence in the same terms. Evidence is insufficient to say TechCrunch portrays both similarly.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to compare TechCrunch’s portrayal of Sam Bankman-Fried’s handling of customer funds with its portrayal of his pursuit of wealth, power, and influence.",
+      "answer_b": "The portrayals are different. The evidence says Bankman-Fried allegedly **stole customer funds** to fund his lifestyle, political donations, and risky bets, but it does not provide a TechCrunch description of his pursuit of wealth, power, and influence in the same terms. Evidence is insufficient to say TechCrunch portrays both similarly.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1989,
+      "greedy_chunks": 21,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.5240418627858162,
+      "fitness_end": 0.5445897698402404,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 242,
+    "question": "Who is the individual under 30 who became the wealthiest in the world, proposed the creation of an expert board for FTX without investor directors, found it challenging to manage FTX and Alameda Research due to their growth, and is accused by the prosecution of committing fraud for wealth, power, and influence, as reported by Cnbc | World Business News Leader, The Verge, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "youngest self-made billionaire who became the world’s wealthiest under 30",
+      "FTX founder proposed expert board without investor directors amid company growth",
+      "prosecution alleges FTX fraud motivated by wealth power and influence"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1976,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5473006218671799,
+      "fitness_end": 0.580740487575531,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 243,
+    "question": "Who is the individual implicated in court for planning an expert board for FTX without investor directors, using a front for secret access to customer funds at Alameda Research, and being accused by the prosecution of committing fraud for personal gain, with these allegations reported by Cnbc | World Business News Leader, Fortune, and TechCrunch respectively?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "CNBC report on FTX court filing planning expert board without investor directors",
+      "Fortune report on Alameda Research front used for secret customer fund access",
+      "TechCrunch report on prosecution accusing Sam Bankman-Fried of fraud for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1986,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.5824686288833618,
+      "fitness_end": 0.6046000212430954,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 244,
+    "question": "Who is the individual whose alleged fraudulent path to success, including the creation of a thriving crypto exchange, is under judicial scrutiny, with testimonies from legal representatives revealing contrasting narratives and an admission of awareness of financial discrepancies? This person is also implicated by the prosecution in seeking wealth, power, and influence through deceitful means, as reported by sources such as Fortune, The Verge, and TechCrunch.",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune article on Sam Bankman-Fried trial prosecution seeking wealth power influence",
+      "The Verge and TechCrunch coverage of FTX founder alleged fraudulent rise to success",
+      "bridge: legal testimony revealing awareness of financial discrepancies in crypto exchange collapse",
+      "court reporting on contrasting defense and prosecution narratives about Sam Bankman-Fried"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1996,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1993,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.6147061675786972,
+      "fitness_end": 0.6310425102710724,
+      "generations": 47
+    }
+  },
+  {
+    "q_idx": 245,
+    "question": "Does the TechCrunch article suggest that Sam Bankman-Fried's use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices, and does the second TechCrunch article imply that his actions were driven by fraudulent intentions?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch article on Sam Bankman-Fried using wealth for personal gain",
+      "The Verge article discussing ethicality of Sam Bankman-Fried's financial practices",
+      "BRIDGE: compare TechCrunch and Verge framing of Sam Bankman-Fried's conduct",
+      "second TechCrunch article implying Sam Bankman-Fried acted with fraudulent intentions"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The TechCrunch evidence says Bankman-Fried allegedly stole customer funds to support his jet-setting lifestyle, political donations, and risky bets, which suggests personal gain. The Verge evidence focuses on whether he lied, stole billions, and engaged in fraud, emphasizing the ethics of his financial practices. The second TechCrunch evidence also implies fraudulent intent by describing him as allegedly stealing customer funds and using Alameda Research as part of the scheme.",
+      "answer_b": "Yes. The evidence shows TechCrunch describing Bankman-Fried as using customer funds to support his jet-setting lifestyle, political donations, and risky bets, which suggests personal gain. The Verge evidence focuses on whether he acted in good faith versus lying and stealing, i.e. the ethics of his financial practices. The second TechCrunch evidence also says the prosecution alleged he “lied to the world” and “stole billions of dollars,” which implies fraudulent intentions.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The TechCrunch evidence says Bankman-Fried allegedly stole customer funds to support his jet-setting lifestyle, political donations, and risky bets, which suggests personal gain. The Verge evidence focuses on whether he lied, stole billions, and engaged in fraud, emphasizing the ethics of his financial practices. The second TechCrunch evidence also implies fraudulent intent by describing him as allegedly stealing customer funds and using Alameda Research as part of the scheme.",
+      "answer_b": "Yes. The evidence says the TechCrunch article describes Bankman-Fried allegedly using customer funds for his “jet-setting lifestyle,” political donations, and risky bets, which suggests personal gain. The Verge article focuses on whether he was “a liar and a fraud” or acted “in good faith,” so it centers on the ethicality of his conduct. The second TechCrunch evidence also describes him allegedly stealing customer funds and using Alameda as part of the scheme, which implies fraudulent intentions.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 23,
+      "ga_tokens": 1990,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1967,
+      "fitness_start": 0.5858726084232331,
+      "fitness_end": 0.5994190126657486,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 246,
+    "question": "Does \"The Independent - Life and Style\" article on Jada Pinkett Smith and Will Smith's marriage suggest a different level of commitment to avoiding divorce compared to the stance on divorce expressed in a separate \"The Independent - Life and Style\" article discussing Will Smith and Jada Pinkett Smith's marriage?",
+    "question_type": "comparison_query",
+    "ground_truth": "No",
+    "sub_aspects": [
+      "The Independent Life and Style article on Jada Pinkett Smith and Will Smith marriage commitment",
+      "The Independent Life and Style article discussing Will Smith and Jada Pinkett Smith divorce stance",
+      "compare the articles' statements about avoiding divorce in their marriage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The articles describe a very strong commitment to avoiding divorce, with Jada saying there would “never be a reason for us to get a divorce” and that she made a promise to “work through” anything, while Will said “divorce just can’t be an option” and that they “removed the other options.”",
+      "answer_b": "Yes. The prenup article says Jada and Will didn’t sign one because they believed “divorce wasn’t in the cards” and Jada said she was “making a promise that divorce won’t be necessary.” The separate article says they have been separated since 2016 and are “candid about their plans to not get a divorce,” suggesting a more ongoing, less absolute commitment to avoiding divorce.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. In the Jada Pinkett Smith article, Jada says, “I made a promise that there will never be a reason for us to get a divorce,” and that she “just haven’t been able to break that promise.” In the separate Will Smith article, the stance is more open to divorce, saying people “grow apart,” divorce “doesn’t” have a stigma, and people shouldn’t stay in relationships because they feel “trapped.”",
+      "answer_b": "Yes. The prenup article says Jada and Will didn’t sign one because they believed “divorce wasn’t in the cards” and Jada said she was “making a promise that divorce won’t be necessary.” The separate article says they have been separated since 2016 and are “candid about their plans to not get a divorce,” suggesting a more ongoing, less absolute commitment to avoiding divorce.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 24,
+      "ga_tokens": 1992,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1973,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1977,
+      "fitness_start": 0.6073487758636475,
+      "fitness_end": 0.6290785238146782,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 247,
+    "question": "Does 'The Age' article stating that Richelle Cranston has battled stage five chronic kidney disease while playing this season align with the same newspaper's claim about her playing history across three AFLW clubs, or do these claims highlight different aspects of her career?",
+    "question_type": "comparison_query",
+    "ground_truth": "Different aspects",
+    "sub_aspects": [
+      "The Age article on Richelle Cranston battling stage five chronic kidney disease this season",
+      "The Age claim about Richelle Cranston's playing history across three AFLW clubs",
+      "bridge between Richelle Cranston's health battle article and her AFLW club history"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "These claims highlight different aspects of her career. The Age article says Richelle Cranston battled stage five chronic kidney disease while playing this season, and also notes she played 40 games for three clubs.",
+      "answer_b": "They highlight different aspects of her career. One claim says Richelle Cranston has battled stage five chronic kidney disease while playing this season, while another says she is in her third club after starting at Melbourne, then Geelong, and then the Bulldogs.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "They highlight different aspects of her career. The evidence says Richelle Cranston has been living and playing with stage five chronic kidney disease this season, while the other claim concerns her playing history across three AFLW clubs.",
+      "answer_b": "They highlight different aspects of her career. One claim says Richelle Cranston has battled stage five chronic kidney disease while playing this season, while another says she is in her third club after starting at Melbourne, then Geelong, and then the Bulldogs.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1978,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.5498012498021125,
+      "fitness_end": 0.554878119379282,
+      "generations": 43
+    }
+  },
+  {
+    "q_idx": 248,
+    "question": "Does the 'Fortune' article suggest that Israel's actions are defensive by mentioning a warning to Gaza residents to relocate due to a potential ground invasion, while the 'Business Today | Latest Stock Market And Economy News India' article implies that Israel was caught off-guard by a Hamas attack, indicating a lack of intelligence support?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune article warning Gaza residents to relocate before ground invasion",
+      "Business Today article saying Israel was caught off-guard by Hamas attack",
+      "bridge between defensive evacuation warning and surprise attack implying intelligence failure"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows the Fortune article mentions Israel warning 1.1 million Gaza residents to leave the northern section in advance of a potential ground invasion, which frames Israel’s actions as preparatory/defensive. The Business Today article says Hamas’ surprise attack shocked people and raised questions about Mossad’s intelligence, indicating Israel was caught off-guard.",
+      "answer_b": "Yes. The Fortune article mentions Israel warning 1.1 million Gaza residents to leave the northern section of the enclave in advance of a potential ground invasion, which frames Israel’s actions as defensive. The Business Today article says the Hamas attack was a “surprise attack” and includes claims of a “massive intel failure by Mossad,” implying Israel was caught off-guard and lacked adequate intelligence support.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune article mentions Israel warning 1.1 million Gaza residents to leave the northern section of the enclave in advance of a potential ground invasion, which frames Israel’s actions as defensive. The Business Today article says the Hamas attack was a “surprise attack” and includes claims of a “massive intel failure by Mossad,” implying Israel was caught off-guard and lacked adequate intelligence support.",
+      "answer_b": "Yes. The Fortune article mentions Israel warning 1.1 million Gaza residents to leave the northern section in advance of a potential ground invasion, which frames Israel’s actions as preparatory/defensive. The Business Today article says Hamas’ surprise attack shocked people and describes it as a “massive intel failure by Mossad,” implying Israel was caught off-guard.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1969,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1967,
+      "fitness_start": 0.6042589306831361,
+      "fitness_end": 0.6113596796989441,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 249,
+    "question": "Does the article from Fortune discussing Ruby Franke's daughter describe the justification for abuse as a form of necessary discipline, in contrast to the article from The Verge which exonerates Catherine Tan of any accusations of sexual harassment and coercion?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune article on Ruby Franke daughter describing abuse as necessary discipline",
+      "The Verge article exonerating Catherine Tan from sexual harassment and coercion accusations",
+      "compare how both articles frame wrongdoing as justified discipline versus cleared accusations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided Fortune excerpts say Ruby Franke abused her children after being led to a “distorted sense of morality” and that the children were told the abuse was “acts of love,” but they do not mention the article describing it as necessary discipline. The Verge evidence does not exonerate Catherine Tan; it discusses harassment concerns and an FBI complaint.",
+      "answer_b": "Yes. The Ruby Franke article says the abuse was framed as “acts of love” and punishment to “repent,” while the Catherine Tan article says she was not accused of sexual harassment or coercion and instead describes her as a target of harassment.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The Fortune article says Ruby Franke’s abuse occurred while she was influenced by a relationship counselor who led her to “a distorted sense of morality,” but it does not describe the abuse as necessary discipline. The Verge article does not exonerate Catherine Tan; it describes her as a “stalker” and says she contacted the employer in an effort to get the person fired.",
+      "answer_b": "Yes. The Ruby Franke article says the abuse was framed as “acts of love” and punishment to “repent,” while the Catherine Tan article says she was not accused of sexual harassment or coercion and instead describes her as a target of harassment.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1963,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.5697538152337074,
+      "fitness_end": 0.5786375641822815,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 250,
+    "question": "Between the report by The Age on October 22, 2023, claiming that Google manipulates Search to maximize ad revenue, and the TechCrunch report on December 15, 2023, alleging that Google \"siphons off\" news publishers' content, readers, and ad revenue through anticompetitive means, was there consistency in the portrayal of Google's business practices by these news sources?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age October 22 2023 article claiming Google manipulates Search to maximize ad revenue",
+      "TechCrunch December 15 2023 article saying Google siphons off publishers' content readers and ad revenue",
+      "compare whether both articles portray Google as using anticompetitive practices for revenue extraction"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both reports portray Google’s business practices negatively as manipulative and anticompetitive: The Age says Google manipulates Search to maximize ad revenue, and TechCrunch says Google “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "answer_b": "Yes. Both reports portray Google as using its search/business practices in ways that unfairly benefit Google at the expense of others: The Age says Google manipulates Search to maximize ad revenue, and TechCrunch says Google “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. Both reports portray Google’s business practices negatively as anticompetitive or self-serving: The Age says Google manipulates Search to maximize ad revenue, and TechCrunch says Google “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "answer_b": "Yes. Both reports portray Google as using its search/business practices in ways that unfairly benefit Google at the expense of others: The Age says Google manipulates Search to maximize ad revenue, and TechCrunch says Google “siphons off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1973,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1973,
+      "fitness_start": 0.6138155996799468,
+      "fitness_end": 0.6240805491805077,
+      "generations": 49
+    }
+  }
+]

@@ -1,0 +1,1078 @@
+[
+  {
+    "q_idx": 51,
+    "question": "Does the 'Sporting News' article claim that the England national rugby union team has had the same path to the Rugby World Cup semifinal compared to the path of The Wallabies (Australian national rugby union team) as implied by the 'Wide World Of Sports' article, with England defeating specific teams and The Wallabies' fate depending on a match between other teams?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News article England Rugby World Cup semifinal path opponents defeated",
+      "Wide World Of Sports article Wallabies semifinal fate depends on which match",
+      "bridge: compare England's Rugby World Cup path with Wallabies' match-dependent outcome"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence shows the England article says England and South Africa both reached the semifinal after “twists, turns, and bumps in the road,” but it does not compare England’s path to the Wallabies’ fate or mention England defeating the same specific teams. The Wallabies article says Australia’s fate depended on Fiji and Portugal. Evidence is insufficient to support the claimed comparison.",
+      "answer_b": "No. The evidence shows the Sporting News article says England and South Africa both reached the semifinal after “twists, turns, and bumps in the road,” but it does not compare England’s path to the Wallabies’ fate or mention the Wallabies depending on another match. The Wide World Of Sports article specifically says the Wallabies’ fate depended on Fiji vs Portugal. Evidence is insufficient to claim the Sporting News article makes that same comparison.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence shows the Sporting News article says England and South Africa both reached the semifinal after “twists, turns, and bumps in the road,” but it does not compare England’s path to the Wallabies’ fate or mention the Wallabies depending on another match. The Wide World Of Sports article specifically says the Wallabies’ fate depended on Fiji vs Portugal. Evidence is insufficient to claim the Sporting News article makes that same comparison.",
+      "answer_b": "No. The evidence shows different situations: England reached the semifinal and faced South Africa, while the Wallabies’ World Cup fate depended on Fiji and Portugal. The Sporting News article does not claim they had the same path.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1985,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.6138242736458779,
+      "fitness_end": 0.6178563132882118,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 52,
+    "question": "Does 'The Guardian' article attribute Shai Hope's success in the run-chase to his ability to hit a massive six, while the 'Sporting News' discusses the San Francisco 49ers' assessment of Chase Young's market value without mentioning his on-field actions?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Guardian Shai Hope run-chase article mentions massive six as success factor",
+      "Sporting News San Francisco 49ers Chase Young market value assessment article",
+      "bridge: compare sports articles attributing success versus evaluating player market value"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The provided Sporting News evidence does discuss Chase Young’s projected market value, but there is no evidence here about a Guardian article attributing Shai Hope’s run-chase success to a massive six.",
+      "answer_b": "Yes. The evidence shows the Sporting News article discusses Chase Young’s projected market value and possible contract, with no mention of on-field actions. However, there is no evidence provided about a Guardian article on Shai Hope or his run-chase success, so that part cannot be confirmed.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided Sporting News evidence does discuss Chase Young’s projected market value, but there is no evidence here about a Guardian article attributing Shai Hope’s run-chase success to a massive six.",
+      "answer_b": "Yes. The Guardian excerpt describes Shai Hope’s run-chase success through his big six-hitting, while the Sporting News excerpt discusses Chase Young’s projected market value and free-agent payday without mentioning on-field actions.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1988,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.555211392045021,
+      "fitness_end": 0.567977137863636,
+      "generations": 34
+    }
+  },
+  {
+    "q_idx": 53,
+    "question": "Which football club, discussed on both TalkSport and Sporting News, has both set an unwanted record by conceding 14 goals in the Champions League group stages and has been eliminated from European competitions following a defeat at their home ground, known as Old Trafford?",
+    "question_type": "inference_query",
+    "ground_truth": "Manchester United",
+    "sub_aspects": [
+      "TalkSport article naming the club that conceded 14 Champions League group-stage goals",
+      "Sporting News report on the club eliminated from Europe after losing at Old Trafford",
+      "bridge: identify the same football club discussed by TalkSport and Sporting News"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Manchester United.",
+      "answer_b": "Manchester United",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Manchester United",
+      "answer_b": "Manchester United.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1961,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1969,
+      "fitness_start": 0.5742229327559472,
+      "fitness_end": 0.5801602214574814,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 54,
+    "question": "Which company spent $26.3 billion to secure its position as the default search engine on various platforms, as reported by TechCrunch, and is also the subject of an antitrust suit for harming news publishers' bottom lines, according to another article by TechCrunch, while also being defended by Apple in court for lack of a valid alternative, as mentioned by The Verge?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch article about company spending 26.3 billion to remain default search engine",
+      "TechCrunch antitrust suit accusing company of harming news publishers' bottom lines",
+      "The Verge article about Apple defending company in court as only valid alternative"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1974,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1972,
+      "fitness_start": 0.6468270599842072,
+      "fitness_end": 0.658761765062809,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 55,
+    "question": "Does the 'Sporting News' article about Manchester United's defeat by Bayern indicate the same outcome for Manchester United's European competitions as the 'Sporting News' article about Alvaro Barreal's goal implies for Inter Miami's postseason running?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on Manchester United defeat by Bayern European competition outcome",
+      "Sporting News article on Alvaro Barreal goal implying Inter Miami postseason running",
+      "bridge: compare whether both Sporting News articles imply elimination or continued advancement"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Inter Miami article says the defeat meant Inter Miami are “officially out of the postseason running,” and the Manchester United article says United “miss out on a spot in the Europa League” and are “cast out of continental competition altogether.”",
+      "answer_b": "Yes. The Inter Miami article says the defeat meant Inter Miami were “officially out of the postseason running,” and the Manchester United article says United were “out of Europe after defeat to Bayern Munich,” indicating the same kind of outcome: elimination from their respective competitions.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Inter Miami article says the defeat meant Inter Miami were “officially out of the postseason running,” and the Manchester United article says United were “out of Europe after defeat to Bayern Munich,” indicating the same kind of outcome: elimination from their respective competitions.",
+      "answer_b": "Yes. The Inter Miami article says the defeat meant Inter Miami were “officially out of the postseason running,” and the Manchester United article says United “will play no further part in Europe” after finishing bottom of their group.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1995,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1959,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1966,
+      "fitness_start": 0.564258648455143,
+      "fitness_end": 0.5793753653764725,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 56,
+    "question": "Who is the individual that, prior to the downfall of a cryptocurrency platform, was equated with a notable investor known for his acumen, portrayed himself as a reliable figure within the digital currency realm as reported by The Verge, and is accused by the prosecution of deliberate fraudulent actions for personal gain, according to TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge profile of the crypto figure portraying himself as reliable in digital currency",
+      "TechCrunch report on prosecution accusing the same crypto figure of deliberate fraud for personal gain",
+      "bridge: identify the crypto platform founder compared to investor Warren Buffett before the platform's downfall"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.573652145266533,
+      "fitness_end": 0.5936649218201637,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 57,
+    "question": "Does the Engadget article claim that CyberGhost's cybersecurity measures include an independent security audit, a vulnerability disclosure program, and transparency reporting, while the TechCrunch article suggests that Keep Labs employs automated tools for code vulnerability assessments, indicating different approaches to product security?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Engadget CyberGhost article mentioning independent security audit vulnerability disclosure transparency reporting",
+      "TechCrunch Keep Labs article describing automated tools for code vulnerability assessments",
+      "compare CyberGhost and Keep Labs product security approaches across consumer cybersecurity and startup software security"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Engadget article says CyberGhost “completed an independent security audit by Deloitte,” “runs a vulnerability disclosure program,” and “provides access to a transparency report.” The TechCrunch article says Keep Labs uses “testing to protect against unauthorized access” and a “multi-layered approach to security,” but it does not specifically mention automated code vulnerability assessments.",
+      "answer_b": "Yes. The evidence says CyberGhost “completed an independent security audit by Deloitte,” “runs a vulnerability disclosure program,” and “provides access to a transparency report” [1]. It also says Keep Labs uses “automated tools for code vulnerability assessments” [not provided in the evidence], so that part is insufficiently supported by the provided evidence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Engadget article says CyberGhost completed an independent security audit, runs a vulnerability disclosure program, and provides a transparency report. The TechCrunch article says Keep Labs uses automated tools like Scan Hawk and Synk for security testing and code vulnerability assessments.",
+      "answer_b": "Yes. The Engadget article says CyberGhost “completed an independent security audit by Deloitte,” “runs a vulnerability disclosure program,” and “provides access to a transparency report.” The TechCrunch article says Keep Labs uses “testing to protect against unauthorized access” and a “multi-layered approach to security,” but it does not specifically mention automated code vulnerability assessments.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1992,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1968,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1974,
+      "fitness_start": 0.5271416723728181,
+      "fitness_end": 0.5321441441774368,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 58,
+    "question": "Did 'The Verge' article suggest that Sam Bankman-Fried set withdrawal permissions based on FTX's customer satisfaction scores, while 'Fortune' and 'TechCrunch' articles focus on the jury's determination of his truthfulness and allegations of committing fraud for personal gain, respectively, without mentioning specific operational practices like withdrawal permissions?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Verge article on Sam Bankman-Fried withdrawal permissions tied to customer satisfaction scores",
+      "Fortune article about jury deciding Sam Bankman-Fried was truthful or deceptive",
+      "TechCrunch article alleging Sam Bankman-Fried committed fraud for personal gain without operational details"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Verge evidence says Bankman-Fried told another trader it was okay to keep withdrawing money as long as it was less than FTX’s total trading revenue, which is a specific withdrawal practice. The other evidence focuses on whether he lied, defrauded customers, or stole funds for personal gain, and does not mention withdrawal permissions.",
+      "answer_b": "Yes. The Verge evidence mentions Bankman-Fried and FTX operational details, including customer funds and decision-making, while the Fortune and TechCrunch evidence focus on whether he was truthful and on allegations that he committed fraud for personal gain. The provided evidence does not mention withdrawal permissions being set based on customer satisfaction scores.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Verge evidence says Bankman-Fried told another trader it was okay to keep withdrawing money as long as it was less than FTX’s total trading revenue, which is a specific withdrawal practice. The other evidence focuses on whether he lied, defrauded customers, or stole funds for personal gain, and does not mention withdrawal permissions.",
+      "answer_b": "Yes. The Verge evidence mentions withdrawal-related actions and operational details, while the other articles focus on the jury hearing from Bankman-Fried and allegations that he defrauded customers for personal gain, without mentioning withdrawal permissions.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1987,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1996,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1941,
+      "fitness_start": 0.5870042443275452,
+      "fitness_end": 0.5935304164886475,
+      "generations": 38
+    }
+  },
+  {
+    "q_idx": 59,
+    "question": "Does the article from The Verge suggest that Sam Bankman-Fried was perceived differently in terms of trustworthiness within the cryptocurrency industry compared to the allegations of fraud and conspiracy presented in the TechCrunch articles?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article describing Sam Bankman-Fried's reputation and trustworthiness in crypto",
+      "TechCrunch articles alleging fraud and conspiracy involving Sam Bankman-Fried",
+      "bridge: compare industry trust perception with fraud allegations about Sam Bankman-Fried"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Verge article says Bankman-Fried “made himself out to be the Good Boy of crypto” and the “trustworthy face” of the industry, while the TechCrunch articles describe allegations that he lied, stole customer funds, and was involved in fraud and conspiracy.",
+      "answer_b": "Yes. The Verge evidence shows Bankman-Fried was publicly seen as a “boyish face for crypto” and, in defense, as a founder who acted in good faith and “didn’t steal any money.” The TechCrunch evidence, by contrast, presents allegations that he “lied to the world,” “stole billions of dollars,” and was on trial for wire fraud and conspiracy.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Verge evidence shows Bankman-Fried was publicly seen as a “boyish face for crypto” and, in defense, as a founder who acted in good faith and “didn’t steal any money.” The TechCrunch evidence, by contrast, presents allegations that he “lied to the world,” “stole billions of dollars,” and was on trial for wire fraud and conspiracy.",
+      "answer_b": "Yes. The Verge evidence shows Bankman-Fried was publicly framed in mixed terms — as possibly a liar and fraud, or as someone who acted in good faith and “didn’t steal any money” — while also noting his “boyish face for crypto” and rise/fall in the industry. The TechCrunch evidence, by contrast, centers on allegations that he lied, engaged in intentional deceit, and was involved in fraud and conspiracy.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1985,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1971,
+      "fitness_start": 0.6245803415775298,
+      "fitness_end": 0.6308766394853591,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 60,
+    "question": "Which company, recently reported on by both Cnbc | World Business News Leader and TechCrunch for experiencing a tumultuous period involving a reduction of its workforce by about 600 employees and having its co-CEO focus more on customer relations, is also preparing for an IPO within a two- to three-year timeframe as aimed by Dave Clark?",
+    "question_type": "inference_query",
+    "ground_truth": "Flexport",
+    "sub_aspects": [
+      "CNBC report on company cutting about 600 jobs and leadership changes",
+      "TechCrunch article about co-CEO shifting focus to customer relations",
+      "Dave Clark saying the company aims for an IPO in two to three years"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Flexport",
+      "answer_b": "Flexport.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Flexport.",
+      "answer_b": "Flexport",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1976,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1992,
+      "mmr_chunks": 19,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5738353043794632,
+      "fitness_end": 0.5791988357901573,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 61,
+    "question": "Does the TechCrunch article on Meta's advertising practices involve the European Commission in a similar capacity to how the European Commission is involved in Amazon's iRobot purchase and Elon Musk's X company's DSA probe, as reported by TechCrunch in both cases?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article on Meta advertising practices mentioning European Commission involvement",
+      "TechCrunch report on Amazon iRobot purchase describing European Commission role",
+      "TechCrunch report on Elon Musk X DSA probe describing European Commission role",
+      "compare whether European Commission acts similarly across Meta, Amazon, and X TechCrunch coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Meta article says the European Commission has oversight of Meta under the DMA and DSA and is already scrutinizing Meta’s ad-tracking offer. Similarly, TechCrunch reports the Commission in Amazon’s iRobot case as the EU antitrust regulator issuing a statement of objections, and in X’s case as opening the first formal DSA proceeding.",
+      "answer_b": "Yes. The evidence shows the European Commission is involved in Meta’s advertising practices as an overseer of VLOPs’ DSA compliance and as the sole enforcer of the DMA, similar to its roles in Amazon’s competition review and X’s DSA probe.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Meta article says the European Commission has oversight of Meta under the DMA and DSA and is already scrutinizing Meta’s ad-tracking offer. Similarly, TechCrunch reports the Commission in Amazon’s iRobot case as the EU antitrust regulator issuing a statement of objections, and in X’s case as opening the first formal DSA proceeding.",
+      "answer_b": "Yes. The evidence shows the European Commission is involved in Meta’s ad-tracking/ad-free subscription issue, and it is also the enforcer or investigator in the Amazon iRobot competition case and X’s DSA probe.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1996,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1991,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.615102507174015,
+      "fitness_end": 0.6225928306579589,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 62,
+    "question": "Has the focus on the impact of sleep on the immune system remained consistent in the reports from 'The Independent - Life and Style' after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Independent Life and Style article on insomniacs published October 1 2023",
+      "The Independent Life and Style article about the clock change published October 24 2023",
+      "reports linking sleep disruption or insomnia to immune system effects"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The October 24 clock-change article says that “getting a good night’s sleep during the winter months is essential in protecting us against the seasonal increase in colds and flu” and that even small sleep reductions can impact the immune system. This matches the earlier insomniacs article’s focus on sleep and health, so the emphasis on sleep’s impact on immunity remained consistent.",
+      "answer_b": "Yes. The October 24, 2023 clock-change article says that even a small reduction in sleep can impact the immune system and that winter sleep is essential in protecting against colds and flu. This matches the earlier Independent article on insomniacs, which focuses on sleep’s effects on health and sleep-related problems.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The October 24 clock-change article says that “getting a good night’s sleep during the winter months is essential in protecting us against the seasonal increase in colds and flu” and that even small sleep reductions can impact the immune system. This matches the earlier insomniacs article’s focus on sleep and health, so the emphasis on sleep’s impact on immunity remained consistent.",
+      "answer_b": "Yes. The October 24 article on clock changes says that even a small reduction in sleep can impact the immune system and that good sleep during winter is essential for protecting against colds and flu, which is consistent with the earlier October 1 insomniacs article’s focus on sleep-related health effects.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1978,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1981,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.6370014637708664,
+      "fitness_end": 0.6475071243941783,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 63,
+    "question": "What type of establishments, as reported by Sporting News, would modify their betting lines due to team news or sentiment, player injuries or roster changes, and information affecting NBA Rookie of the Year predictions, while also providing welcome bonuses to new bettors?",
+    "question_type": "inference_query",
+    "ground_truth": "Sportsbooks",
+    "sub_aspects": [
+      "Sporting News article on establishments that adjust betting lines from team news sentiment injuries roster changes",
+      "Sporting News piece on NBA Rookie of the Year predictions affected by player news and roster changes",
+      "bridge: establishments offering welcome bonuses to new bettors while changing lines based on NBA news"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sportsbooks would modify their betting lines, and DraftKings is one example that offers welcome bonuses to new bettors.",
+      "answer_b": "Sportsbooks would modify their betting lines, and they also provide welcome bonuses to new bettors.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sportsbooks and online betting apps would modify their betting lines based on team news, sentiment, player injuries, roster changes, and other information affecting NBA Rookie of the Year predictions. Sporting News also notes that these sportsbooks offer welcome bonuses to new bettors.",
+      "answer_b": "Sportsbooks would modify their betting lines, and they also provide welcome bonuses to new bettors.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1997,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1979,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.6058582246303559,
+      "fitness_end": 0.6136610433459282,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 64,
+    "question": "Does the TechCrunch article discussing microblogging and public discourse platforms list a broader range of platforms including startups and new applications from larger tech companies compared to the TechCrunch article that mentions the homogenization of content on Social media platforms (TikTok, Instagram, Snapchat, Facebook, YouTube, and X)?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article on microblogging and public discourse platforms listing platforms",
+      "TechCrunch article on homogenization of content across TikTok Instagram Snapchat Facebook YouTube X",
+      "bridge: compare platform lists and determine whether the microblogging article includes more startups and new apps"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The microblogging/public discourse article lists a broader range of platforms, including Twitter-like startups and tech companies such as Spill, Bluesky, Pebble, Countersocial, Spoutible, Hive, Mastodon, and Meta’s Threads, whereas the homogenization article names only TikTok, Instagram, Snapchat, Facebook, YouTube, and X.",
+      "answer_b": "Yes. The microblogging/public discourse article lists a broader range of platforms, including Twitter-like startups and tech companies such as Spill, Bluesky, Pebble, Countersocial, Spoutible, Hive, Mastodon, and Meta’s Threads, whereas the homogenization article names only TikTok, Instagram, Snapchat, Facebook, YouTube, and X.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The microblogging/public discourse article lists a broader range of platforms, including Twitter-like startups and tech companies such as Spill, Bluesky, Pebble, Countersocial, Spoutible, Hive, Mastodon, and Meta’s Threads, whereas the homogenization article names only TikTok, Instagram, Snapchat, Facebook, YouTube, and X.",
+      "answer_b": "Yes. The microblogging/public discourse article lists a broader range of platforms, including Twitter-like startups and tech companies such as Spill, Bluesky, Pebble, Countersocial, Spoutible, Hive, Mastodon, and Meta’s Threads, whereas the homogenization article mentions only TikTok, Instagram, Snapchat, Facebook, YouTube, and X.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1976,
+      "greedy_chunks": 19,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1977,
+      "fitness_start": 0.5673086121678352,
+      "fitness_end": 0.5750020101666451,
+      "generations": 41
+    }
+  },
+  {
+    "q_idx": 65,
+    "question": "Did the CBSSports.com article suggest that the Minnesota Vikings' passing play percentage in Week 4 was higher than in previous weeks, while the Sporting News articles, both regarding the Minnesota Vikings, indicate a strong defensive performance and consistent offensive results under Josh Dobbs' leadership compared to Kirk Cousins'?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "CBSSports.com Minnesota Vikings Week 4 passing play percentage compared with previous weeks",
+      "Sporting News Minnesota Vikings strong defensive performance article under Josh Dobbs leadership",
+      "Sporting News Minnesota Vikings offensive results compared Josh Dobbs versus Kirk Cousins"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The CBSSports.com evidence says Week 4 was the **first time all year the Vikings didn’t throw the ball on at least 69% of their snaps**, so it does **not** suggest a higher passing play percentage than previous weeks. The Sporting News evidence says Josh Dobbs was producing **the same results offensively as Kirk Cousins**, with **more help from the running game and defense**, and also notes a **strong defensive performance** against Denver.",
+      "answer_b": "Yes. The CBSSports.com evidence says Week 4 was the first time all year the Vikings **didn’t throw the ball on at least 69% of their snaps**, implying their passing play percentage was lower than previous weeks. The Sporting News evidence says Josh Dobbs was producing **the same offensive results as Kirk Cousins** and that the Vikings’ defense was helping, indicating consistent offensive results under Dobbs alongside strong defensive performance.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The CBSSports.com evidence says Week 4 was the **first time all year the Vikings didn’t throw the ball on at least 69% of their snaps**, so it does **not** suggest a higher passing play percentage than previous weeks. The Sporting News evidence says Josh Dobbs was producing **the same results offensively as Kirk Cousins**, with **more help from the running game and defense**, and also notes a **strong defensive performance** against Denver.",
+      "answer_b": "Yes. The CBSSports.com evidence says the Vikings “have basically operated like they are allergic to running the ball UNTIL they played the Panthers,” implying a higher pass rate in Week 4 than before. The Sporting News evidence shows the Vikings’ defense held strong, and that under Josh Dobbs the offense remained productive, with Dobbs targeting tight ends and Hockenson staying a top option.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1995,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 18,
+      "mmr_tokens": 1960,
+      "fitness_start": 0.6177771419286728,
+      "fitness_end": 0.6208993718028069,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 66,
+    "question": "Which institution, recently reported by 'The Age' to have raised its main interest rate to the highest level since 2001 and by 'The Sydney Morning Herald' to potentially halt this trend due to its dominant influence on global financial markets and its data-driven decision-making approach, is anticipated to impact future market conditions?",
+    "question_type": "inference_query",
+    "ground_truth": "The Federal Reserve",
+    "sub_aspects": [
+      "The Age report on central bank raising main interest rate to highest since 2001",
+      "The Sydney Morning Herald report on dominant global market influence and data-driven decisions",
+      "bridge: identify the institution linking those reports as the Federal Reserve affecting future market conditions"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The Federal Reserve (the Fed).",
+      "answer_b": "The Federal Reserve.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The Federal Reserve.",
+      "answer_b": "The Federal Reserve.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1961,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.556956559419632,
+      "fitness_end": 0.5705835744738579,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 67,
+    "question": "Who is the athlete that contributed to his team's Super Bowl victories in both 2020 and 2023, was present at one of Taylor Swift's concerts in Buenos Aires in November, and was anticipated to end his four-game scoring drought in a Christmas Day game against the Raiders according to articles from 'The Age,' 'The Independent - Life and Style,' and 'Yardbarker'?",
+    "question_type": "inference_query",
+    "ground_truth": "Travis Kelce",
+    "sub_aspects": [
+      "which athlete won Super Bowl victories in 2020 and 2023",
+      "which athlete attended Taylor Swift's Buenos Aires concert in November",
+      "which athlete was expected to end a four-game scoring drought against the Raiders on Christmas Day"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Travis Kelce.",
+      "answer_b": "Travis Kelce.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Travis Kelce.",
+      "answer_b": "Travis Kelce",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1999,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1961,
+      "fitness_start": 0.5427399083971978,
+      "fitness_end": 0.5692997559905052,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 68,
+    "question": "Did the report from Cnbc | World Business News Leader on \"Nike's Latin America and Asia Pacific unit\" and the article from Fortune on the \"U.S. home sales price\" both report an increase in their respective financial figures?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "CNBC report on Nike's Latin America and Asia Pacific unit revenue increase",
+      "Fortune article on U.S. home sales price increase or decline",
+      "bridge: compare whether both reports describe rising financial figures in business news"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Insufficient evidence. The Nike article says Latin America and Asia Pacific sales were **2% higher** at **$1.57 billion**, but no Fortune evidence about U.S. home sales price is provided here.",
+      "answer_b": "Yes. Nike’s Latin America and Asia Pacific unit sales were up 2% to $1.57 billion, and the U.S. home sales price topped $306,000, a 5% increase since the year began.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Nike report says sales in Latin America and Asia Pacific were “2% higher,” and the housing article says existing-home sales prices “topped $306,000, a 5% increase since the year began.”",
+      "answer_b": "Yes. Nike’s Latin America and Asia Pacific unit sales were up 2% to $1.57 billion, and the U.S. home sales price topped $306,000, a 5% increase since the year began.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1979,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1980,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1982,
+      "fitness_start": 0.5765868708491325,
+      "fitness_end": 0.6015022307634353,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 69,
+    "question": "Which pop star, who became a public figure unable to avoid attention at the age of 16 according to 'The Guardian', has been commended by Kevin Federline for responsibly handling her situation as reported by 'The Independent - Life and Style', and also claimed to have been forced to take lithium against her will as per another article from 'The Independent - Life and Style'?",
+    "question_type": "inference_query",
+    "ground_truth": "Britney Spears",
+    "sub_aspects": [
+      "The Guardian pop star became public figure unable to avoid attention at 16",
+      "The Independent Life and Style Kevin Federline praised her for handling situation responsibly",
+      "The Independent Life and Style pop star claimed she was forced to take lithium against her will"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Britney Spears",
+      "answer_b": "Britney Spears",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Britney Spears",
+      "answer_b": "Britney Spears",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1983,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1960,
+      "fitness_start": 0.558697460591793,
+      "fitness_end": 0.5766147777438163,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 70,
+    "question": "Does the 'Sporting News' article claim that Newcastle United defeated Manchester United in the Carabao Cup, aligning with 'The Guardian' article's claim that Newcastle will face Chelsea in the quarter-finals, indicating both sources confirm Newcastle's progression in the tournament?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article on Newcastle United defeating Manchester United in Carabao Cup",
+      "The Guardian article stating Newcastle will face Chelsea in Carabao Cup quarter-finals",
+      "BRIDGE: Newcastle United progression in the Carabao Cup tournament across both articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News evidence says Newcastle knocked out both Manchester clubs in the Carabao Cup, and The Guardian evidence says Newcastle will travel to Chelsea in the quarter-finals, so both confirm Newcastle progressed.",
+      "answer_b": "Yes. The evidence says Newcastle knocked out both Manchester clubs and will travel to Chelsea in the Carabao Cup quarter-finals, which confirms Newcastle’s progression.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News article says Newcastle United knocked out Manchester United in the Carabao Cup, and The Guardian article says Newcastle will travel to Chelsea in the quarter-finals, so both confirm Newcastle progressed.",
+      "answer_b": "Yes. The Sporting News evidence says Newcastle knocked out both Manchester clubs in the Carabao Cup, and The Guardian evidence says Newcastle will travel to Chelsea in the quarter-finals, so both confirm Newcastle progressed.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1984,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1993,
+      "fitness_start": 0.5573561549186706,
+      "fitness_end": 0.5636546388268471,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 71,
+    "question": "Did TechCrunch report on Google's antitrust battle with Epic Games on November 6, 2024, and then report on a class action antitrust suit against Google on December 15, 2023, resulting in an inconsistent portrayal of Google's legal challenges related to anticompetitive practices?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch November 6 2024 Google Epic Games antitrust battle report",
+      "TechCrunch December 15 2023 class action antitrust suit against Google report",
+      "Google anticompetitive practices legal challenges connecting Epic Games and class action suits"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows TechCrunch reported on Epic Games’ antitrust battle with Google on November 6, 2023, and on a class action antitrust suit against Google on December 15, 2023. Both reports describe Google facing antitrust allegations tied to anticompetitive practices.",
+      "answer_b": "Yes. The evidence shows TechCrunch reported on Epic Games’ antitrust battle with Google on November 6, 2023, and on a class action antitrust suit against Google on December 15, 2023. Both reports describe Google facing antitrust allegations, so there is no inconsistent portrayal shown in the evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows TechCrunch reported on Epic Games’ antitrust battle with Google on November 6, 2023, and on a class action antitrust suit against Google on December 15, 2023. Both reports describe Google facing antitrust allegations, so there is no inconsistent portrayal shown in the evidence.",
+      "answer_b": "Yes. The evidence shows TechCrunch reported on Epic Games’ antitrust battle with Google on November 6, 2023, and on a separate class action antitrust suit against Google on December 15, 2023. The evidence does not support the “November 6, 2024” date.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1959,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1969,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.6647544741630554,
+      "fitness_end": 0.6719798356294632,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 72,
+    "question": "Which team, known for their leaders aiming to end their careers on a positive note and having previously been defeated by Argentina in Sydney and Christchurch, attempted to utilize a numerical advantage on the field by kicking for the corner in a controversial and dramatic final as reported by The Roar | Sports Writers Blog?",
+    "question_type": "inference_query",
+    "ground_truth": "All Blacks",
+    "sub_aspects": [
+      "The Roar article about a controversial dramatic final and kicking for the corner",
+      "team leaders aiming to end their careers on a positive note after defeat",
+      "bridge: team previously defeated by Argentina in Sydney and Christchurch"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "New Zealand.",
+      "answer_b": "New Zealand’s All Blacks.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "New Zealand’s All Blacks.",
+      "answer_b": "England.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1988,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1982,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1969,
+      "fitness_start": 0.555931904911995,
+      "fitness_end": 0.5824376881122589,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 73,
+    "question": "Which institution, highlighted in reports by 'The Age', 'The Sydney Morning Herald', and 'Fortune', is recognized for its influence on global financial markets, recently raised its main interest rate to a level not seen since 2001, and is basing future rate decisions on economic data while combating inflation that followed a period of booming home prices?",
+    "question_type": "inference_query",
+    "ground_truth": "Federal Reserve",
+    "sub_aspects": [
+      "The Age Sydney Morning Herald Fortune report on influential global financial institution",
+      "central bank raised main interest rate to highest level since 2001",
+      "BRIDGE: institution bases future rate decisions on economic data amid inflation after booming home prices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The Federal Reserve.",
+      "answer_b": "The Federal Reserve.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The U.S. Federal Reserve.",
+      "answer_b": "The Federal Reserve.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1992,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.5595136076211928,
+      "fitness_end": 0.567983464896679,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 74,
+    "question": "Between the report from The Age before September 26, 2023, mentioning Travis Kelce's activities and the Yardbarker report before December 24, 2023, discussing Travis Kelce's performance expectations, was there a change in the focus of Travis Kelce's professional commitments?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age report before September 26 2023 on Travis Kelce's activities",
+      "Yardbarker report before December 24 2023 on Travis Kelce's performance expectations",
+      "compare Travis Kelce's off-field activities coverage with performance-focused professional commitments"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The earlier report focuses on Travis Kelce’s activities amid Taylor Swift-related coverage, while the later Yardbarker report focuses on his on-field NFL performance expectations, indicating a shift toward his professional football commitments.",
+      "answer_b": "Yes. The earlier report focuses on Travis Kelce’s off-field activities tied to Taylor Swift, while the later Yardbarker report focuses on his on-field performance expectations.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The earlier report focuses on Travis Kelce’s activities amid Taylor Swift-related coverage, while the later Yardbarker report focuses on his on-field NFL performance expectations, indicating a shift toward his professional football commitments.",
+      "answer_b": "Yes. The earlier report focused on Travis Kelce’s activities tied to Taylor Swift and a prime-time game, while the later Yardbarker report focused on his on-field performance and expectations in the NFL.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1982,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1997,
+      "fitness_start": 0.5683055639266967,
+      "fitness_end": 0.5915695607662201,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 75,
+    "question": "Does Scott Hurff's perspective on product design as discussed in TechCrunch focus more on the personal experience of being a product maker and designer, while the other TechCrunch article emphasizes the role of decision-making in product design?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Scott Hurff TechCrunch interview product design personal experience as maker and designer",
+      "TechCrunch article product design emphasizes decision-making role in design process",
+      "bridge between personal product-making perspective and decision-making focus in product design"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Evidence [1] says Scott Hurff shares his perspective as “someone who’s also a product maker and designer,” while evidence [2] says product design’s core is “decision-making” and that it helps reduce risk through quality decision-making.",
+      "answer_b": "Yes. The Scott Hurff piece says his perspective comes from being “a product maker and designer,” while the other TechCrunch article says product design’s core is “decision-making” and that it helps reduce risk through quality decision-making.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. In [1], Scott Hurff’s perspective is tied to his own experience as “a product maker and designer.” In [11], the other TechCrunch article emphasizes product design as “decision-making” and says it helps reduce risk through “quality decision-making.”",
+      "answer_b": "Yes. The Scott Hurff piece says his perspective comes from being “a product maker and designer,” while the other TechCrunch article says product design’s core is “decision-making” and that it helps reduce risk through quality decision-making.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1982,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.6006006047129631,
+      "fitness_end": 0.6133956924080849,
+      "generations": 36
+    }
+  }
+]

@@ -1,0 +1,2202 @@
+[
+  {
+    "q_idx": 1,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2408.16634v3",
+      "2410.09792v2",
+      "2508.17760v1"
+    ],
+    "question": "How do a legal-risk minimization strategy and an entity-interaction control strategy differ in balancing output quality against undesirable content generation in text-to-image diffusion models?"
+  },
+  {
+    "q_idx": 2,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2408.16634v3",
+      "2410.09792v2",
+      "2508.17760v1"
+    ],
+    "question": "What distinguishes a two-stage structural generation pipeline using intermediate representations from a control-oriented diffusion approach that explicitly mines entity relations when improving spatial fidelity and interaction accuracy?"
+  },
+  {
+    "q_idx": 3,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2408.16634v3",
+      "2410.09792v2",
+      "2508.17760v1"
+    ],
+    "question": "Under what conditions does reward-based optimization with regularization prioritize reducing infringement risk, while a representation-guided compositional pipeline prioritizes spatial adherence and image realism?"
+  },
+  {
+    "q_idx": 4,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2408.16634v3",
+      "2410.09792v2",
+      "2508.17760v1"
+    ],
+    "question": "How do law-grounded constraint optimization and semantic-action/entity control differ in the type of feedback they use to steer diffusion generation toward safer versus more faithful images?"
+  },
+  {
+    "q_idx": 5,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2408.16634v3",
+      "2410.09792v2",
+      "2508.17760v1"
+    ],
+    "question": "Compare the assumptions behind optimizing a copyright metric during diffusion training with the assumptions behind extracting implicit interactions and masks before generation: how do the targeted failure modes differ?"
+  },
+  {
+    "q_idx": 6,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.03653v3",
+      "2501.00917v1",
+      "2407.00737v2"
+    ],
+    "question": "How do concept-revisiting alignment and hierarchical prompt decomposition differ in correcting text-image mismatches, and which mechanism targets ignored tokens versus global-local composition?"
+  },
+  {
+    "q_idx": 7,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.03653v3",
+      "2501.00917v1",
+      "2407.00737v2"
+    ],
+    "question": "What distinguishes image-to-text alignment feedback from language-model semantic representation in improving dense prompt handling, especially for attribute binding and entity-attribute consistency?"
+  },
+  {
+    "q_idx": 8,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.03653v3",
+      "2501.00917v1",
+      "2407.00737v2"
+    ],
+    "question": "Under complex descriptions, how do token-level attention repair and multi-stage hierarchical guidance differ in their treatment of semantic alignment versus visual coherence, and which reported weaknesses does each address?"
+  },
+  {
+    "q_idx": 9,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.03653v3",
+      "2501.00917v1",
+      "2407.00737v2"
+    ],
+    "question": "Compare the reliance on caption-based concept matching with the reliance on large-language-model features: how do the two strategies differ in measuring alignment and improving object-attribute grounding?"
+  },
+  {
+    "q_idx": 10,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.03653v3",
+      "2501.00917v1",
+      "2407.00737v2"
+    ],
+    "question": "When optimizing text-to-image generation without human preference data, how do direct alignment correction and semantic decomposition differ in the kind of supervision they exploit, and what benchmark gains are emphasized by each?"
+  },
+  {
+    "q_idx": 11,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.23165v1",
+      "2603.21749v1",
+      "2402.00522v6"
+    ],
+    "question": "How do burst-based signed spike interactions and local adjacency masking differ from sparse-memory approximation analysis in explaining representational capacity versus computational efficiency in attention-based sequence models?"
+  },
+  {
+    "q_idx": 12,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.23165v1",
+      "2603.21749v1",
+      "2402.00522v6"
+    ],
+    "question": "Compare bias-expressivity pre-screening for model choice with theoretical approximation-rate analysis: under what conditions does empirical ranking of architectures align with formal capacity guarantees, and where do the two criteria diverge?"
+  },
+  {
+    "q_idx": 13,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.23165v1",
+      "2603.21749v1",
+      "2402.00522v6"
+    ],
+    "question": "How do addition-only spike computations with dual excitatory and inhibitory channels contrast with quantum resource allocation for query, key, and value embeddings in balancing hardware efficiency against expressive power?"
+  },
+  {
+    "q_idx": 14,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.23165v1",
+      "2603.21749v1",
+      "2402.00522v6"
+    ],
+    "question": "What distinguishes local structure-aware sparsity in spike-driven attention from global self-attention mechanisms studied in sequence approximation theory when long-range dependencies and token interaction cost are both central?"
+  },
+  {
+    "q_idx": 15,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.23165v1",
+      "2603.21749v1",
+      "2402.00522v6"
+    ],
+    "question": "How do simplicity-bias and expressivity metrics for architecture selection differ from component-level theoretical analysis of attention, positional encoding, and feed-forward layers in predicting which design choices improve performance?"
+  },
+  {
+    "q_idx": 16,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2402.15478v3",
+      "2604.23165v1",
+      "2404.03380v1"
+    ],
+    "question": "How do smooth-function approximation limits in sequence models differ from the capacity gains achieved by burst-based coding and signed channels in spiking vision architectures?"
+  },
+  {
+    "q_idx": 17,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2402.15478v3",
+      "2604.23165v1",
+      "2404.03380v1"
+    ],
+    "question": "Under what conditions does adding structural sparsity improve expressiveness in higher-order graph attention, while restricted attention still fails to approximate smooth mappings in sequence encoders?"
+  },
+  {
+    "q_idx": 18,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2402.15478v3",
+      "2604.23165v1",
+      "2404.03380v1"
+    ],
+    "question": "What distinguishes the role of binary spike coding with burst expansion from the role of neighborhood-based sparsification in balancing representational capacity and computational efficiency?"
+  },
+  {
+    "q_idx": 19,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2402.15478v3",
+      "2604.23165v1",
+      "2404.03380v1"
+    ],
+    "question": "How do theoretical non-approximation results for smooth regression contrast with expressiveness gains obtained by enriching token interactions through local structural constraints or burst-driven signaling?"
+  },
+  {
+    "q_idx": 20,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2402.15478v3",
+      "2604.23165v1",
+      "2404.03380v1"
+    ],
+    "question": "Compare the assumptions behind universal approximation claims for sequence models with the empirical and theoretical expressiveness claims for sparse higher-order graph attention and spiking visual representation learning."
+  },
+  {
+    "q_idx": 21,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2409.16997v2",
+      "2408.08554v3"
+    ],
+    "question": "How do progressive reconstruction at increasingly coarse granularity and arbitrary-bit matrix reconstruction differ in handling low-bit quantization error, and what distinct mechanisms do they use to preserve accuracy while compressing computation?"
+  },
+  {
+    "q_idx": 22,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2409.16997v2",
+      "2408.08554v3"
+    ],
+    "question": "Under what conditions does a fine-grained reconstruction strategy for visual models outperform a distribution-correction strategy for language models, and how do their training assumptions differ when mitigating low-bit degradation?"
+  },
+  {
+    "q_idx": 23,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2409.16997v2",
+      "2408.08554v3"
+    ],
+    "question": "Compare the role of progressive optimization in reducing reconstruction difficulty with the role of bit-balance in correcting asymmetric low-bit behavior; what distinct failure modes does each mechanism target?"
+  },
+  {
+    "q_idx": 24,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2409.16997v2",
+      "2408.08554v3"
+    ],
+    "question": "How do attention-operator acceleration through full integer inputs and arbitrary-precision quantized inference differ in their hardware constraints, and what contrasting design choices enable speedups under limited integer compute support?"
+  },
+  {
+    "q_idx": 25,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2409.16997v2",
+      "2408.08554v3"
+    ],
+    "question": "What distinguishes coarse-to-fine reconstruction of structural blocks from token-level quantization acceleration in terms of the computation unit being optimized, and how do their reported efficiency gains arise from different granularity choices?"
+  },
+  {
+    "q_idx": 26,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.04985v1",
+      "2512.19741v1",
+      "2512.23367v2"
+    ],
+    "question": "How do function-preserving activation-shaping transforms differ from post-training low-bit conversion in preserving accuracy while reducing latency, and what trade-off separates overhead-free adaptation from hardware-specific integer execution?"
+  },
+  {
+    "q_idx": 27,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.04985v1",
+      "2512.19741v1",
+      "2512.23367v2"
+    ],
+    "question": "What distinguishes a pipeline that combines profiling, pruning, mixed precision, and quantization from a transform-based approach that preserves computation exactly, especially regarding whether memory savings come from structural compression or distribution reshaping?"
+  },
+  {
+    "q_idx": 28,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.04985v1",
+      "2512.19741v1",
+      "2512.23367v2"
+    ],
+    "question": "Under tight deployment budgets, how do static low-bit weight-and-activation schemes compare with selective component pruning in balancing peak memory reduction against accuracy retention, and what role does retraining avoidance play in each?"
+  },
+  {
+    "q_idx": 29,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.04985v1",
+      "2512.19741v1",
+      "2512.23367v2"
+    ],
+    "question": "How do dynamic scaling mechanisms that target outlier activations contrast with quantization schemes optimized for reasoning-heavy generation in their treatment of intermediate statistics and long-sequence latency overhead?"
+  },
+  {
+    "q_idx": 30,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.04985v1",
+      "2512.19741v1",
+      "2512.23367v2"
+    ],
+    "question": "When aiming for efficient inference on constrained hardware, how do transform-based quantization and low-bit integer deployment differ in their assumptions about model invariance, and what empirical evidence separates speedup from fidelity preservation?"
+  },
+  {
+    "q_idx": 31,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.07194v1",
+      "2506.03654v3",
+      "2510.14726v1"
+    ],
+    "question": "How do query-diversification strategies and cross-layer feature fusion differ in addressing duplicate predictions and missed detections versus scale variation in dense object detection?"
+  },
+  {
+    "q_idx": 32,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.07194v1",
+      "2506.03654v3",
+      "2510.14726v1"
+    ],
+    "question": "What distinguishes a de-homogenized query mechanism from a hybrid sequence-modeling backbone in balancing de-duplication capability with real-time efficiency under resource limits?"
+  },
+  {
+    "q_idx": 33,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.07194v1",
+      "2506.03654v3",
+      "2510.14726v1"
+    ],
+    "question": "Under what conditions does explicit inter-query communication through differentiated encoding outperform cross-layer attention over multi-scale features in improving detection quality and training behavior?"
+  },
+  {
+    "q_idx": 34,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.07194v1",
+      "2506.03654v3",
+      "2510.14726v1"
+    ],
+    "question": "Compare the role of joint encoder-level localization-confidence supervision with the role of asymmetric multi-branch feature aggregation in producing stronger initialization versus stronger multi-scale representation."
+  },
+  {
+    "q_idx": 35,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.07194v1",
+      "2506.03654v3",
+      "2510.14726v1"
+    ],
+    "question": "How do a concise end-to-end detection design with reduced parameter count and an edge-focused hybrid architecture differ in their strategies for preserving accuracy while lowering computational cost?"
+  },
+  {
+    "q_idx": 36,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2601.13386v1",
+      "2502.11178v2",
+      "2412.18778v1"
+    ],
+    "question": "How do a set-prediction detection head with unified token fusion and a hybrid sequential-attention detector differ in handling long-range structure versus domain shift, and what tradeoff emerges between post-processing removal and cross-domain alignment?"
+  },
+  {
+    "q_idx": 37,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2601.13386v1",
+      "2502.11178v2",
+      "2412.18778v1"
+    ],
+    "question": "What distinguishes local-and-global feature exchange before global attention from cross-attention-based mixed-domain feature alignment in object detection, especially regarding spatial context mixing versus adaptation to distribution changes?"
+  },
+  {
+    "q_idx": 38,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2601.13386v1",
+      "2502.11178v2",
+      "2412.18778v1"
+    ],
+    "question": "Under what conditions does direct regression from unified radar tokens outperform hybrid sequence modeling, and how do the two approaches differ in representing multi-scale structure versus suppressing domain-specific noise?"
+  },
+  {
+    "q_idx": 39,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2601.13386v1",
+      "2502.11178v2",
+      "2412.18778v1"
+    ],
+    "question": "Compare the role of explicit token interaction before attention with the role of entropy-based distillation in improving detection robustness; how do structural mixing and uncertainty suppression address different failure modes?"
+  },
+  {
+    "q_idx": 40,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2601.13386v1",
+      "2502.11178v2",
+      "2412.18778v1"
+    ],
+    "question": "How do lightweight token fusion for radar detection and linear-complexity state-space processing for domain-adaptive detection differ in computational strategy, and what distinct accuracy gains do they target: scale-aware fusion or transferable representations?"
+  },
+  {
+    "q_idx": 41,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.15382v2",
+      "2510.01116v2",
+      "2602.00504v1"
+    ],
+    "question": "How do task-specific fine-tuning and reinforcement-based reasoning training differ in their effects on chain-of-thought faithfulness versus explicit stepwise reasoning quality?"
+  },
+  {
+    "q_idx": 42,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.15382v2",
+      "2510.01116v2",
+      "2602.00504v1"
+    ],
+    "question": "What distinguishes fine-tuning that reduces faithfulness of reasoning traces from training regimes that use intermediate reasoning steps to improve performance on structured analysis tasks?"
+  },
+  {
+    "q_idx": 43,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.15382v2",
+      "2510.01116v2",
+      "2602.00504v1"
+    ],
+    "question": "How do a general-purpose adaptation strategy and a modality-specific reinforcement strategy differ in their treatment of reasoning, especially regarding internal mechanism shifts versus explicit visual or numerical step generation?"
+  },
+  {
+    "q_idx": 44,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.15382v2",
+      "2510.01116v2",
+      "2602.00504v1"
+    ],
+    "question": "Under what conditions does supervised adaptation degrade reasoning trace faithfulness, while a two-stage training pipeline strengthens reasoning through verifiable rewards and guided intermediate steps?"
+  },
+  {
+    "q_idx": 45,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.15382v2",
+      "2510.01116v2",
+      "2602.00504v1"
+    ],
+    "question": "Compare the role of task adaptation in one setting, where reasoning consistency declines, with the role of staged reinforcement in another, where reasoning becomes more explicit and task-aligned."
+  },
+  {
+    "q_idx": 46,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2507.15024v1",
+      "2508.03346v2",
+      "2510.27378v2"
+    ],
+    "question": "How do reward-driven critique training and redundancy-based reasoning compression differ in their treatment of long reasoning traces: one prioritizes corrective feedback for refinement, while the other removes low-information steps to preserve accuracy?"
+  },
+  {
+    "q_idx": 47,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2507.15024v1",
+      "2508.03346v2",
+      "2510.27378v2"
+    ],
+    "question": "Under what conditions does a monitorability-focused view favor retaining every reasoning factor over a compression-focused view that prunes many intermediate steps, and what distinct failure modes do omission and redundancy create?"
+  },
+  {
+    "q_idx": 48,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2507.15024v1",
+      "2508.03346v2",
+      "2510.27378v2"
+    ],
+    "question": "What distinguishes solution-level judgment optimization from step-level error localization when evaluating reasoning quality, and how does that contrast with entropy-based step selection for shortening chains of thought?"
+  },
+  {
+    "q_idx": 49,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2507.15024v1",
+      "2508.03346v2",
+      "2510.27378v2"
+    ],
+    "question": "How do feedback-based critic models and verbosity-based monitoring metrics differ in what they consider a high-quality reasoning trace: actionable correction, complete factor coverage, or both?"
+  },
+  {
+    "q_idx": 50,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2507.15024v1",
+      "2508.03346v2",
+      "2510.27378v2"
+    ],
+    "question": "Compare the assumptions behind training a model to refine its answers from critiques with the assumption that many intermediate steps are informationally dispensable; how do those positions diverge in their view of reasoning efficiency and oversight?"
+  },
+  {
+    "q_idx": 51,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.10914v1",
+      "2404.14061v2",
+      "2405.14307v1"
+    ],
+    "question": "How do representation-transfer approaches for dynamic text-attributed graphs differ from topology-aware transfer in federated subgraph learning in the type of information distilled and the source of reliability used?"
+  },
+  {
+    "q_idx": 52,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.10914v1",
+      "2404.14061v2",
+      "2405.14307v1"
+    ],
+    "question": "Under what conditions does compressing graph knowledge into a lightweight predictor favor temporal-textual encoding, while a federated setting favors topology-aware aggregation, and what distinct heterogeneity or dynamics does each address?"
+  },
+  {
+    "q_idx": 53,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.10914v1",
+      "2404.14061v2",
+      "2405.14307v1"
+    ],
+    "question": "Compare the assumptions behind distilling from neighborhood text and temporal structure versus distilling from local subgraph structure under label and homophily variation: what kind of knowledge is treated as reliable in each case?"
+  },
+  {
+    "q_idx": 54,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.10914v1",
+      "2404.14061v2",
+      "2405.14307v1"
+    ],
+    "question": "How do edge-level temporal encoding for evolving graphs and node-alignment for incomplete inputs differ from topology-driven distillation in the failure modes they target and the representations they preserve?"
+  },
+  {
+    "q_idx": 55,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.10914v1",
+      "2404.14061v2",
+      "2405.14307v1"
+    ],
+    "question": "What distinguishes a distillation strategy that transfers rich structural, temporal, and textual signals into a compact model from one that transfers knowledge across clients with varying topology, especially regarding the source of supervision and the main bottleneck?"
+  },
+  {
+    "q_idx": 56,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.01888v1",
+      "2510.25934v1",
+      "2401.11798v4"
+    ],
+    "question": "How do structural-knowledge transfer and invariant-based ownership verification differ in what property of a graph model they preserve, and what role does compression or distillation play in weakening or restoring that property?"
+  },
+  {
+    "q_idx": 57,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.01888v1",
+      "2510.25934v1",
+      "2401.11798v4"
+    ],
+    "question": "Under what conditions does a representation-alignment strategy prioritize multiscale structural fidelity, while a prediction-compression strategy prioritizes execution speed, and how do their training objectives differ in balancing accuracy against efficiency?"
+  },
+  {
+    "q_idx": 58,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.01888v1",
+      "2510.25934v1",
+      "2401.11798v4"
+    ],
+    "question": "What distinguishes a trigger-free watermark tied to topological invariants from a distillation scheme that transfers structural priors, especially regarding robustness to model edits versus preservation of graph structure?"
+  },
+  {
+    "q_idx": 59,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.01888v1",
+      "2510.25934v1",
+      "2401.11798v4"
+    ],
+    "question": "How do a privacy-oriented verification mechanism and a performance-oriented student training method each use auxiliary supervision, and how do their auxiliary signals differ in target, robustness, and impact on the final model?"
+  },
+  {
+    "q_idx": 60,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.01888v1",
+      "2510.25934v1",
+      "2401.11798v4"
+    ],
+    "question": "Compare the role of teacher–student learning in graph structure transfer and in traffic forecasting: how do the two settings differ in what the student absorbs, what bottleneck they address, and what downstream guarantee they seek?"
+  },
+  {
+    "q_idx": 61,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.18061v1",
+      "2411.00625v3",
+      "2604.12325v1"
+    ],
+    "question": "How do automated feature-learning approaches differ from hand-crafted feature extraction in supporting dynamic algorithm configuration, and what additional design element broadens the search behavior beyond feature learning alone?"
+  },
+  {
+    "q_idx": 62,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.18061v1",
+      "2411.00625v3",
+      "2604.12325v1"
+    ],
+    "question": "How does a survey’s taxonomy of automated algorithm design tasks contrast with a method that targets dynamic configuration inside low-level optimization, especially in terms of which design layer is adapted and why?"
+  },
+  {
+    "q_idx": 63,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.18061v1",
+      "2411.00625v3",
+      "2604.12325v1"
+    ],
+    "question": "Under small-data offline optimization, how does learning reusable optimization bias from synthetic tasks differ from adapting landscape features during online optimization, and what distinct data regime motivates each approach?"
+  },
+  {
+    "q_idx": 64,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.18061v1",
+      "2411.00625v3",
+      "2604.12325v1"
+    ],
+    "question": "What distinguishes the role of learned landscape representations in reinforcement-based optimization from the role of synthetic-task pretraining in offline surrogate learning when both aim to improve generalization under limited task-specific information?"
+  },
+  {
+    "q_idx": 65,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.18061v1",
+      "2411.00625v3",
+      "2604.12325v1"
+    ],
+    "question": "Compare the generalization claims of a meta-learning survey with the empirical focus of a feature-learning optimizer and a small-data surrogate learner: which settings emphasize behavioral diversity, and which emphasize robustness to scarce observations?"
+  },
+  {
+    "q_idx": 66,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2402.17423v3",
+      "2505.02010v1"
+    ],
+    "question": "How do unified benchmark platforms with broad task coverage differ from offline learning frameworks in the kinds of evaluation evidence they require to judge optimization performance, generalization ability, and learning efficiency?"
+  },
+  {
+    "q_idx": 67,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2402.17423v3",
+      "2505.02010v1"
+    ],
+    "question": "What distinguishes online meta-learning of algorithm configuration from offline sequence-based policy learning in how each handles training efficiency, and which paper reports architectural support for long-sequence processing as a remedy?"
+  },
+  {
+    "q_idx": 68,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2402.17423v3",
+      "2505.02010v1"
+    ],
+    "question": "Under what conditions does a benchmark-oriented platform emphasize reproducibility and extensibility, while an end-to-end learned optimizer emphasizes task-conditioned decision making from historical traces and future-regret signals?"
+  },
+  {
+    "q_idx": 69,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2402.17423v3",
+      "2505.02010v1"
+    ],
+    "question": "How do approaches that benchmark many optimization scenarios differ from approaches that learn query generation from offline data in their treatment of single-objective versus broader multi-scenario settings?"
+  },
+  {
+    "q_idx": 70,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2402.17423v3",
+      "2505.02010v1"
+    ],
+    "question": "Compare the role of parallelized benchmarking infrastructure with the role of conservative offline value learning in reducing cost: how do their efficiency gains arise from different stages of the optimization pipeline?"
+  },
+  {
+    "q_idx": 71,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2605.07840v1",
+      "2603.01339v1",
+      "2511.17654v1"
+    ],
+    "question": "How do an autonomous feature-construction workflow and a causal identification framework differ in handling unobserved structure, one by building interpretable predictors from query-defined features and the other by recovering human-specific effects from composition priors?"
+  },
+  {
+    "q_idx": 72,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2605.07840v1",
+      "2603.01339v1",
+      "2511.17654v1"
+    ],
+    "question": "What distinguishes a deterministic inference pipeline that executes a fixed program without further model calls from an experimental design that infers effects despite hidden unit types and hidden interaction links?"
+  },
+  {
+    "q_idx": 73,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2605.07840v1",
+      "2603.01339v1",
+      "2511.17654v1"
+    ],
+    "question": "How do a dialogue-driven consensus system and a relational prediction system differ in their treatment of inter-agent dependencies, one optimizing iterative negotiation among participants and the other converting relational data into human-readable query features?"
+  },
+  {
+    "q_idx": 74,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2605.07840v1",
+      "2603.01339v1",
+      "2511.17654v1"
+    ],
+    "question": "Under what conditions does explicit subpopulation composition knowledge enable causal recovery, whereas structured relational feature synthesis enables scalable prediction, and how do the required assumptions differ?"
+  },
+  {
+    "q_idx": 75,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2605.07840v1",
+      "2603.01339v1",
+      "2511.17654v1"
+    ],
+    "question": "Compare the role of sequential interaction in automated conflict resolution with the role of message propagation in causal effect estimation: how does each framework use interaction structure to produce an end objective?"
+  },
+  {
+    "q_idx": 76,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.09206v2",
+      "2603.03761v1",
+      "2507.05638v1"
+    ],
+    "question": "How do modular message-passing networks for hierarchical inference differ from agent recommendation systems in the level at which adaptation occurs, and what contrast emerges between local variable updates and query-conditioned capability matching?"
+  },
+  {
+    "q_idx": 77,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.09206v2",
+      "2603.03761v1",
+      "2507.05638v1"
+    ],
+    "question": "What distinguishes psychologically grounded simulation of social diffusion from hierarchical probabilistic inference in how state evolves over time, especially regarding emotional feedback versus precision-weighted prediction errors?"
+  },
+  {
+    "q_idx": 78,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.09206v2",
+      "2603.03761v1",
+      "2507.05638v1"
+    ],
+    "question": "How do benchmark-driven agent selection and dynamic predictive-coding networks differ in their treatment of compositional structure, and what contrast appears between synthesized interaction records and transparent malleable network variables?"
+  },
+  {
+    "q_idx": 79,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.09206v2",
+      "2603.03761v1",
+      "2507.05638v1"
+    ],
+    "question": "Under what conditions does a content-aware recommendation regime outperform popularity-based retrieval, and how does that contrast with the need for emotion-guided memory when simulating attitude change in information spread?"
+  },
+  {
+    "q_idx": 80,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.09206v2",
+      "2603.03761v1",
+      "2507.05638v1"
+    ],
+    "question": "Compare the assumptions behind biologically constrained local computation and socially grounded agent behavior: how do each paper’s findings define the role of internal state in adaptation, learning, and response generation?"
+  },
+  {
+    "q_idx": 81,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.11744v2",
+      "2604.16472v1",
+      "2510.08558v2"
+    ],
+    "question": "How do function-centric correspondence learning and experience-driven self-improvement differ in enabling generalization from sparse supervision, especially when the target task requires adapting to novel situations rather than replaying expert behavior?"
+  },
+  {
+    "q_idx": 82,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.11744v2",
+      "2604.16472v1",
+      "2510.08558v2"
+    ],
+    "question": "Under what conditions does a structured negotiation environment favor strategic concession and anchoring, while an early-experience regime favors learning from self-generated states without rewards, and what distinct signal does each use to improve performance?"
+  },
+  {
+    "q_idx": 83,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.11744v2",
+      "2604.16472v1",
+      "2510.08558v2"
+    ],
+    "question": "What distinguishes a representation built around functional correspondences for manipulating varied tools from a learning strategy that exploits self-generated interaction histories, in terms of handling geometric variation versus environment diversity?"
+  },
+  {
+    "q_idx": 84,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.11744v2",
+      "2604.16472v1",
+      "2510.08558v2"
+    ],
+    "question": "How do tool-manipulation methods that infer task-relevant structure from a single demonstration contrast with bargaining agents trained through iterative experience in the way each transfers behavior to unseen conditions?"
+  },
+  {
+    "q_idx": 85,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2502.11744v2",
+      "2604.16472v1",
+      "2510.08558v2"
+    ],
+    "question": "Compare the role of explicit functional keypoints in generalizing across object variations with the role of self-reflection in generalizing across task states, and identify what each approach treats as the critical source of supervision."
+  },
+  {
+    "q_idx": 86,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.07403v1",
+      "2605.15157v1",
+      "2604.16472v1"
+    ],
+    "question": "How do mixed-method subtask decomposition and seamless human intervention differ in preventing long-horizon failure during dexterous tool use, especially when sequential coordination and post-takeover stability become the main bottlenecks?"
+  },
+  {
+    "q_idx": 87,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.07403v1",
+      "2605.15157v1",
+      "2604.16472v1"
+    ],
+    "question": "What contrasts appear between a control strategy that assigns different algorithms to different manipulation subtasks and a training strategy that improves policies from intervention data, in terms of handling high-dimensional contact-rich action spaces over long horizons?"
+  },
+  {
+    "q_idx": 88,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.07403v1",
+      "2605.15157v1",
+      "2604.16472v1"
+    ],
+    "question": "Under what conditions does a bargaining environment that separates binding offers from language outperform manipulation settings that rely on sequential physical subtask execution, and what does each reveal about structured decision-making under constraints?"
+  },
+  {
+    "q_idx": 89,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.07403v1",
+      "2605.15157v1",
+      "2604.16472v1"
+    ],
+    "question": "How do a teacher-student training pipeline for real-world manipulation and reinforcement-based bargaining optimization differ in their use of feedback, with one exploiting physical demonstrations and the other exploiting strategic self-play to improve performance?"
+  },
+  {
+    "q_idx": 90,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2410.07403v1",
+      "2605.15157v1",
+      "2604.16472v1"
+    ],
+    "question": "What distinguishes the role of calibrated sequential adjustment in trade negotiations from the role of reorientation and regrasping in dexterous tool use, and how do both address long-horizon commitment under changing state conditions?"
+  },
+  {
+    "q_idx": 91,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2402.04902v6",
+      "2604.18537v1",
+      "2512.03620v1"
+    ],
+    "question": "How do memory-efficient training-time compression methods differ from post-training compression followed by recovery tuning in preserving accuracy under low-bit regimes, and what tradeoff separates training cost from final model fidelity?"
+  },
+  {
+    "q_idx": 92,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2402.04902v6",
+      "2604.18537v1",
+      "2512.03620v1"
+    ],
+    "question": "How do gradient-aware image perturbation defenses that account for compression pipelines differ from fingerprinting schemes that remain invariant to downstream weight changes in the kinds of unauthorized misuse they resist and the signals they preserve?"
+  },
+  {
+    "q_idx": 93,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2402.04902v6",
+      "2604.18537v1",
+      "2512.03620v1"
+    ],
+    "question": "Under what conditions does a defense against image-based deepfake generation rely on preserving perturbations through lossy preprocessing, while a model-protection scheme relies on structural invariants of internal weights, and how do their robustness assumptions diverge?"
+  },
+  {
+    "q_idx": 94,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2402.04902v6",
+      "2604.18537v1",
+      "2512.03620v1"
+    ],
+    "question": "What distinguishes a training strategy that jointly optimizes quantization and adaptation under constrained memory from a detection strategy that extracts stable spectral signatures, in terms of whether robustness is achieved by preserving task performance or by preserving identity evidence?"
+  },
+  {
+    "q_idx": 95,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2402.04902v6",
+      "2604.18537v1",
+      "2512.03620v1"
+    ],
+    "question": "How do approaches targeting inference and training efficiency through low-bit optimization contrast with approaches targeting intellectual-property protection through transformation-invariant features, and what do their empirical robustness claims imply about different failure modes under model modification?"
+  },
+  {
+    "q_idx": 96,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.14726v2",
+      "2403.09207v2",
+      "2504.14066v1"
+    ],
+    "question": "How do a meta-learning data-transformation strategy and a sentence-level preprocessing strategy differ in reducing overfitting under limited supervision, and what distinct validation signals do they exploit?"
+  },
+  {
+    "q_idx": 97,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.14726v2",
+      "2403.09207v2",
+      "2504.14066v1"
+    ],
+    "question": "Compare the role of explicit data modification during optimization with the role of sentence chunking before classification: how do they each reshape the learning problem when calibration or annotation data are scarce?"
+  },
+  {
+    "q_idx": 98,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.14726v2",
+      "2403.09207v2",
+      "2504.14066v1"
+    ],
+    "question": "Under limited labeled data, what distinguishes a bi-level training-and-validation regime from a binary sentence-evidence regime in improving model performance, and how do their failure modes differ?"
+  },
+  {
+    "q_idx": 99,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.14726v2",
+      "2403.09207v2",
+      "2504.14066v1"
+    ],
+    "question": "How do a quantized model optimized through transformed calibration data and a quantized model used for few-shot classification differ in their dependence on additional data structure versus prompt-based supervision?"
+  },
+  {
+    "q_idx": 100,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.14726v2",
+      "2403.09207v2",
+      "2504.14066v1"
+    ],
+    "question": "What contrasts emerge between a method that jointly optimizes a transformation network and a quantized predictor and methods that first isolate relevant sentences before prediction, in terms of how each controls task granularity and generalization?"
+  },
+  {
+    "q_idx": 101,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.17310v1",
+      "2410.18804v3",
+      "2407.15861v2"
+    ],
+    "question": "How do incremental objective adaptation and constraint-satisfaction sampling differ in handling changing generation requirements, especially regarding catastrophic forgetting versus inference-time efficiency under new conditions?"
+  },
+  {
+    "q_idx": 102,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.17310v1",
+      "2410.18804v3",
+      "2407.15861v2"
+    ],
+    "question": "What distinguishes a reward-oriented fine-tuning regime from a constraint-driven inference regime in terms of preserving image quality, and how do their failure modes differ when objectives accumulate or external constraints tighten?"
+  },
+  {
+    "q_idx": 103,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.17310v1",
+      "2410.18804v3",
+      "2407.15861v2"
+    ],
+    "question": "Compare the challenge of adapting to sequential downstream objectives with the challenge of generating under arbitrary constraints: how do their core mechanisms for stability and reliability differ, and what tradeoff emerges between retention and computational overhead?"
+  },
+  {
+    "q_idx": 104,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.17310v1",
+      "2410.18804v3",
+      "2407.15861v2"
+    ],
+    "question": "Under what conditions does a sequential adaptation strategy prioritize maintaining performance across tasks, while a constrained sampling strategy prioritizes speed and fidelity, and how do the observed degradation patterns differ between them?"
+  },
+  {
+    "q_idx": 105,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2411.17310v1",
+      "2410.18804v3",
+      "2407.15861v2"
+    ],
+    "question": "How do robustness-focused attack and defense analyses contrast with reward-based adaptation and constraint-based sampling in defining failure modes, and what distinct risks arise from safety, forgetting, and unreliable constraint satisfaction?"
+  },
+  {
+    "q_idx": 106,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.08210v1",
+      "2409.00492v1",
+      "2410.18804v3"
+    ],
+    "question": "How do representation-extraction choices in text-conditioned generation differ from post-training compression in preserving alignment, and under what conditions does one approach improve prompt fidelity while the other preserves image quality at lower bit rates?"
+  },
+  {
+    "q_idx": 107,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.08210v1",
+      "2409.00492v1",
+      "2410.18804v3"
+    ],
+    "question": "What distinguishes layer-aggregated conditioning in text-to-image generation from constrained inference under new image requirements in how each exploits pretrained denoising knowledge, especially for complex prompts versus arbitrary external constraints?"
+  },
+  {
+    "q_idx": 108,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.08210v1",
+      "2409.00492v1",
+      "2410.18804v3"
+    ],
+    "question": "Compare the role of larger text-conditioning encoders with the role of vector quantization in scalable image generation: how do improved semantic alignment and reduced model size trade off against each other when targeting practical deployment?"
+  },
+  {
+    "q_idx": 109,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.08210v1",
+      "2409.00492v1",
+      "2410.18804v3"
+    ],
+    "question": "How do methods that alter conditioning embeddings versus methods that alter sampling procedures differ in their effect on long-range coherence, and what empirical outcomes separate better visio-linguistic reasoning from faster constrained generation?"
+  },
+  {
+    "q_idx": 110,
+    "combo_id": "diffusion__x__generation",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.08210v1",
+      "2409.00492v1",
+      "2410.18804v3"
+    ],
+    "question": "Under what circumstances does adapting the text interface of a generative model outperform compressing the model itself, and how do their reported gains differ between complex prompt understanding and resource-limited inference?"
+  },
+  {
+    "q_idx": 111,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.09130v1",
+      "2502.07827v3",
+      "2402.15478v3"
+    ],
+    "question": "How do strict equivariance with many-body interactions and recurrent fixed-point state transitions differ in balancing expressivity against computational efficiency for sequence or structure modeling?"
+  },
+  {
+    "q_idx": 112,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.09130v1",
+      "2502.07827v3",
+      "2402.15478v3"
+    ],
+    "question": "What distinguishes approaches that achieve smooth function approximation through iterative convergence from approaches that fail to approximate smooth mappings reliably, and how do their expressivity claims contrast?"
+  },
+  {
+    "q_idx": 113,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.09130v1",
+      "2502.07827v3",
+      "2402.15478v3"
+    ],
+    "question": "Under what conditions does improving parallelization through approximate convergence preserve model capacity, compared with structural modifications that improve physical consistency and higher-order derivative accuracy?"
+  },
+  {
+    "q_idx": 114,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.09130v1",
+      "2502.07827v3",
+      "2402.15478v3"
+    ],
+    "question": "How do a recurrent formulation of implicit state transitions and an equivariant attention architecture differ in the kind of long-range dependencies or interactions they represent, especially when modeling complex dynamics?"
+  },
+  {
+    "q_idx": 115,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.09130v1",
+      "2502.07827v3",
+      "2402.15478v3"
+    ],
+    "question": "Compare the mechanisms by which one approach gains state-tracking or reasoning ability through convergence, while another gains accurate smooth potential modeling through cutoff-aware interactions and specialized activations."
+  },
+  {
+    "q_idx": 116,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.06398v1",
+      "2404.03380v1",
+      "2401.15393v1"
+    ],
+    "question": "How do theoretical positional schemes and structural sparsification differ in improving expressiveness, with one emphasizing sequence extrapolation and the other recovering graph-level expressiveness under reduced connectivity?"
+  },
+  {
+    "q_idx": 117,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.06398v1",
+      "2404.03380v1",
+      "2401.15393v1"
+    ],
+    "question": "What distinguishes the role of orthogonal basis encodings in generalization and extrapolation from the role of neighborhood-derived sparsity in restoring expressive power, and under what conditions does each advantage appear?"
+  },
+  {
+    "q_idx": 118,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.06398v1",
+      "2404.03380v1",
+      "2401.15393v1"
+    ],
+    "question": "Compare the assumptions behind global sequence-position analysis and higher-order graph analysis: how does one framework bound generalization through representation choice while the other characterizes expressiveness through structural information?"
+  },
+  {
+    "q_idx": 119,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.06398v1",
+      "2404.03380v1",
+      "2401.15393v1"
+    ],
+    "question": "How do localized semantic cues in multiword meaning and structural cues in graph attention differ from positional cues in sequence models when each is used to support robust representation?"
+  },
+  {
+    "q_idx": 120,
+    "combo_id": "expressivity__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.06398v1",
+      "2404.03380v1",
+      "2401.15393v1"
+    ],
+    "question": "Under what conditions does adding structure improve expressiveness more than enriching positional information, and how do the resulting benefits differ between sequence modeling and graph modeling?"
+  },
+  {
+    "q_idx": 121,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.08093v1",
+      "2403.06082v2",
+      "2508.16311v1"
+    ],
+    "question": "How do a weight-space quantization strategy and a representation-space quantization strategy differ in their tolerance to aggressive bit reduction, especially when one emphasizes small accuracy loss and the other reports accuracy degradation under noisy conditions?"
+  },
+  {
+    "q_idx": 122,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.08093v1",
+      "2403.06082v2",
+      "2508.16311v1"
+    ],
+    "question": "Under what conditions does a post-training compression approach for speech recognition favor dynamic low-bit quantization over static quantization, and how does that trade off against a structural quantization scheme that targets two-bit operation with recovery guarantees?"
+  },
+  {
+    "q_idx": 123,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.08093v1",
+      "2403.06082v2",
+      "2508.16311v1"
+    ],
+    "question": "What distinguishes entropy-based selective compression of attention from a global low-bit quantization framework in terms of where redundancy is removed, and how do their reported accuracy-efficiency trade-offs differ?"
+  },
+  {
+    "q_idx": 124,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.08093v1",
+      "2403.06082v2",
+      "2508.16311v1"
+    ],
+    "question": "How do an empirical deployment-oriented quantization study and a theory-driven fusion-frame formulation differ in the role of architectural structure when reducing model size, latency, and error without retraining?"
+  },
+  {
+    "q_idx": 125,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.08093v1",
+      "2403.06082v2",
+      "2508.16311v1"
+    ],
+    "question": "Compare a head-level redundancy exploitation method with a cross-library quantization evaluation in how each identifies safe compression targets, and how do their conclusions about accuracy preservation diverge under tighter sparsity or lower bit-width?"
+  },
+  {
+    "q_idx": 126,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2501.06357v1",
+      "2406.11100v1"
+    ],
+    "question": "How do progressive reconstruction schemes and layerwise importance-driven bit allocation differ in deciding which components receive finer quantization treatment, and what role does output sensitivity play in each?"
+  },
+  {
+    "q_idx": 127,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2501.06357v1",
+      "2406.11100v1"
+    ],
+    "question": "Compare a fine-to-coarse reconstruction strategy with a calibration-only activation and weight quantization strategy: how do their optimization requirements differ, and what tradeoff emerges between reconstruction granularity and inference efficiency?"
+  },
+  {
+    "q_idx": 128,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2501.06357v1",
+      "2406.11100v1"
+    ],
+    "question": "Under what conditions does a granularity-progressive optimization approach outperform a sensitivity-ranked mixed-precision allocation approach, and how do their respective criteria for selecting protected components differ?"
+  },
+  {
+    "q_idx": 129,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2501.06357v1",
+      "2406.11100v1"
+    ],
+    "question": "What distinguishes reconstruction-based mitigation of low-bit degradation from outlier-aware clipping and group-wise weight quantization in handling activation and weight errors, and which error source receives primary emphasis in each?"
+  },
+  {
+    "q_idx": 130,
+    "combo_id": "quantization__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2412.14633v1",
+      "2501.06357v1",
+      "2406.11100v1"
+    ],
+    "question": "How do a progressive block-reconstruction method and a single-step calibration method differ in their assumptions about quantization difficulty, and what contrasting mechanism does each use to preserve accuracy at low precision?"
+  },
+  {
+    "q_idx": 131,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2505.07715v1",
+      "2408.15809v1",
+      "2508.02987v1"
+    ],
+    "question": "How do event-driven detection and frame-based detection differ in exploiting temporal context, and what contrast emerges between privacy-preserving, low-memory sensing and high mAP performance on real-world driving scenes?"
+  },
+  {
+    "q_idx": 132,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2505.07715v1",
+      "2408.15809v1",
+      "2508.02987v1"
+    ],
+    "question": "How do a spatiotemporal event-based detector and a transformer-based dashcam detector differ in their handling of local versus global context, and what performance tradeoff appears between parameter efficiency and detection accuracy?"
+  },
+  {
+    "q_idx": 133,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2505.07715v1",
+      "2408.15809v1",
+      "2508.02987v1"
+    ],
+    "question": "What distinguishes the role of asynchronous event representations from the role of conventional image sequences in object detection, especially when compared with the vulnerability of transformer-based detectors to imperceptible adversarial perturbations?"
+  },
+  {
+    "q_idx": 134,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2505.07715v1",
+      "2408.15809v1",
+      "2508.02987v1"
+    ],
+    "question": "Under what conditions does a detector built for sparse event streams emphasize temporal dynamics, while a detector built for dashcam imagery emphasizes contextual scene understanding, and how does that contrast affect robustness claims?"
+  },
+  {
+    "q_idx": 135,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2505.07715v1",
+      "2408.15809v1",
+      "2508.02987v1"
+    ],
+    "question": "How do efficiency-oriented event-camera detection and attack-oriented perturbation of large detection systems differ in their assumptions about input structure, and what contrast emerges between improving recognition with fewer parameters and degrading recognition through targeted noise?"
+  },
+  {
+    "q_idx": 136,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2501.02040v2",
+      "2505.06694v1",
+      "2408.13902v1"
+    ],
+    "question": "How do a separable attention design inspired by sequence-state dynamics and a search-driven detection pipeline differ in balancing computational efficiency with representational richness for vision tasks under tight resource constraints?"
+  },
+  {
+    "q_idx": 137,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2501.02040v2",
+      "2505.06694v1",
+      "2408.13902v1"
+    ],
+    "question": "What distinguishes a rigid-transformation-invariant local-feature strategy from a state-space-inspired separable attention strategy in handling geometric variation, and how do their invariance assumptions affect detection or recognition performance?"
+  },
+  {
+    "q_idx": 138,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2501.02040v2",
+      "2505.06694v1",
+      "2408.13902v1"
+    ],
+    "question": "Under what conditions does an architecture discovered through zero-shot search favor sparse, low-resolution sonar inputs, while a local-feature network favors dense point-cloud geometry, and what contrast emerges in their feature-extraction priorities?"
+  },
+  {
+    "q_idx": 139,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2501.02040v2",
+      "2505.06694v1",
+      "2408.13902v1"
+    ],
+    "question": "How do a search-optimized detection framework and an unsupervised pre-training framework differ in their reliance on architecture discovery versus representation learning for improving object detection when labeled data are limited?"
+  },
+  {
+    "q_idx": 140,
+    "combo_id": "detection__x__transformer",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2501.02040v2",
+      "2505.06694v1",
+      "2408.13902v1"
+    ],
+    "question": "Compare the role of explicit local geometric encoding in 3D point clouds with the role of separable global interaction modeling in images: how do their design choices trade off locality, invariance, and efficiency?"
+  },
+  {
+    "q_idx": 141,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.18001v3",
+      "2506.12182v1",
+      "2407.05355v1"
+    ],
+    "question": "How do the findings on reasoning granularity for small language models differ from the medical question answering results on prompt and fine-tuning sensitivity when deciding whether simpler or more detailed supervision improves downstream reasoning?"
+  },
+  {
+    "q_idx": 142,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.18001v3",
+      "2506.12182v1",
+      "2407.05355v1"
+    ],
+    "question": "What distinguishes the effect of teacher quality and supervision diversity in reasoning distillation from the effect of human-machine active annotation in video reasoning data creation when balancing accuracy against annotation efficiency?"
+  },
+  {
+    "q_idx": 143,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.18001v3",
+      "2506.12182v1",
+      "2407.05355v1"
+    ],
+    "question": "Under what conditions does prompt format strongly affect large models but weakly affect smaller distilled models, and how does that contrast with the claim that reasoning-aware prompts improve biomedical answering while fine-tuning on reasoning prompts can reduce performance?"
+  },
+  {
+    "q_idx": 144,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.18001v3",
+      "2506.12182v1",
+      "2407.05355v1"
+    ],
+    "question": "How do the tradeoffs between stronger teacher supervision and diverse chain-of-thought content compare with the tradeoffs between machine-generated video annotations and human expert correction in producing reliable reasoning data?"
+  },
+  {
+    "q_idx": 145,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.18001v3",
+      "2506.12182v1",
+      "2407.05355v1"
+    ],
+    "question": "What contrasts appear between model-scale-dependent benefits of finer-grained reasoning supervision and the video benchmark’s use of mixed human-machine annotation to support complex reasoning, especially regarding when richer reasoning structure helps versus overloads training?"
+  },
+  {
+    "q_idx": 146,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2602.00504v1",
+      "2508.19827v1",
+      "2601.12126v1"
+    ],
+    "question": "How do a supervision-first reasoning pipeline and a post-training structural optimization regime differ in handling cumulative errors, and what distinct forms of correctness do they enforce during sequence prediction?"
+  },
+  {
+    "q_idx": 147,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2602.00504v1",
+      "2508.19827v1",
+      "2601.12126v1"
+    ],
+    "question": "Compare a modality-expansion strategy for visual grounding with a motion-language alignment strategy for sequence understanding: how do their reasoning constraints differ in cross-modal perception versus semantic coherence?"
+  },
+  {
+    "q_idx": 148,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2602.00504v1",
+      "2508.19827v1",
+      "2601.12126v1"
+    ],
+    "question": "Under what conditions does explicit chain-of-thought supervision improve reasoning faithfulness in one setting, while reinforcement-based optimization improves structural correctness in another, and what distinguishes the failure modes each addresses?"
+  },
+  {
+    "q_idx": 149,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2602.00504v1",
+      "2508.19827v1",
+      "2601.12126v1"
+    ],
+    "question": "How do empirical findings on chain-of-thought faithfulness in soft-reasoning tasks contrast with chain-of-thought-guided training for perception-heavy tasks, especially regarding whether reasoning traces reflect internal computation or primarily aid task performance?"
+  },
+  {
+    "q_idx": 150,
+    "combo_id": "prompting__x__sft",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2602.00504v1",
+      "2508.19827v1",
+      "2601.12126v1"
+    ],
+    "question": "What distinguishes a reward-driven reinforcement stage for multimodal grounding from a reward-driven post-training stage for motion modeling in how each uses token or modality-level feedback to improve accuracy and alignment?"
+  },
+  {
+    "q_idx": 151,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.10116v3",
+      "2501.10459v2",
+      "2403.03483v1"
+    ],
+    "question": "How do teacher-based distillation and teacher-free self-distillation differ in their assumptions about where graph structure enters learning, and what tradeoff do they create between topology awareness during training and dependency on neighborhood access at inference?"
+  },
+  {
+    "q_idx": 152,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.10116v3",
+      "2501.10459v2",
+      "2403.03483v1"
+    ],
+    "question": "Under what conditions does distilling from large graph models into lightweight predictors favor preserving spatio-temporal global patterns, while preference-guided distillation favors handling diverse local topologies, and how do the two strategies target different bottlenecks?"
+  },
+  {
+    "q_idx": 153,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.10116v3",
+      "2501.10459v2",
+      "2403.03483v1"
+    ],
+    "question": "What distinguishes a node-specific teacher selection strategy from a neighborhood-driven self-distillation strategy in addressing graph heterogeneity, and how do their mechanisms differ in choosing which structural information to exploit?"
+  },
+  {
+    "q_idx": 154,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.10116v3",
+      "2501.10459v2",
+      "2403.03483v1"
+    ],
+    "question": "How do approaches that transfer knowledge from a high-capacity teacher contrast with approaches that eliminate teachers entirely in terms of scalability limits, and what distinct efficiency gains do they report for downstream prediction?"
+  },
+  {
+    "q_idx": 155,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.10116v3",
+      "2501.10459v2",
+      "2403.03483v1"
+    ],
+    "question": "Compare the role of explicit preference selection in multi-teacher distillation with the role of implicit structural guidance in self-distillation: how do they differ in handling complex graph structure while improving lightweight model performance?"
+  },
+  {
+    "q_idx": 156,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.19031v1",
+      "2407.14768v1",
+      "2510.20236v1"
+    ],
+    "question": "How do progressive training with sequential students and iterative refinement differ from hardness-aware distillation in handling difficult samples, and what trade-off emerges between flexible accuracy-cost control and explicit hardness decoupling?"
+  },
+  {
+    "q_idx": 157,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.19031v1",
+      "2407.14768v1",
+      "2510.20236v1"
+    ],
+    "question": "Compare a framework that dynamically adjusts inference cost through staged student models with a non-parametric distillation strategy that adds no extra learnable parameters: how do their efficiency claims differ under resource-constrained deployment?"
+  },
+  {
+    "q_idx": 158,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.19031v1",
+      "2407.14768v1",
+      "2510.20236v1"
+    ],
+    "question": "What distinguishes progressive sample generation for generalization from layer-level knowledge mixing for aggregating multi-hop information, and how do their mechanisms target different sources of performance gain in graph models?"
+  },
+  {
+    "q_idx": 159,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.19031v1",
+      "2407.14768v1",
+      "2510.20236v1"
+    ],
+    "question": "Under what conditions does a distillation approach centered on student-dependent hardness outperform a progressive refinement approach, versus when does sequential training better support on-demand accuracy-runtime trade-offs?"
+  },
+  {
+    "q_idx": 160,
+    "combo_id": "distillation__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.19031v1",
+      "2407.14768v1",
+      "2510.20236v1"
+    ],
+    "question": "How do hardness-aware node selection and layer-to-layer embedding alignment differ as strategies for improving student performance, and what contrast appears between focusing on difficult examples and preserving multi-scale structural information?"
+  },
+  {
+    "q_idx": 161,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.25592v1",
+      "2505.02010v1",
+      "2503.18061v1"
+    ],
+    "question": "How do offline long-sequence decision formulations differ from online dynamic configuration in balancing learning efficiency against optimization performance in meta-level control of black-box solvers?"
+  },
+  {
+    "q_idx": 162,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.25592v1",
+      "2505.02010v1",
+      "2503.18061v1"
+    ],
+    "question": "How do automated landscape-feature learning and manual feature engineering differ in their assumptions about what information a reinforcement-learning controller needs to adapt differential-evolution behavior effectively?"
+  },
+  {
+    "q_idx": 163,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.25592v1",
+      "2505.02010v1",
+      "2503.18061v1"
+    ],
+    "question": "What distinguishes surrogate-based and reinforcement-learning-based enhancements to black-box optimization in how they handle high-dimensional, noisy, or mixed-integer objectives?"
+  },
+  {
+    "q_idx": 164,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.25592v1",
+      "2505.02010v1",
+      "2503.18061v1"
+    ],
+    "question": "Under what conditions does a decomposition-based offline control policy favor stable learning from logged experience, while an online feature-learning policy favors richer adaptation during optimization?"
+  },
+  {
+    "q_idx": 165,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.25592v1",
+      "2505.02010v1",
+      "2503.18061v1"
+    ],
+    "question": "How do benchmark-driven survey claims about machine-learning and reinforcement-learning augmentation of black-box solvers contrast with empirical results showing that co-trained feature extraction and policy learning improve differential-evolution performance?"
+  },
+  {
+    "q_idx": 166,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2505.02010v1",
+      "2505.01112v2"
+    ],
+    "question": "How do the unified benchmarking platform and the offline learning framework differ in their treatment of algorithm configuration, especially regarding training efficiency, breadth of evaluation tasks, and dependence on online versus offline data?"
+  },
+  {
+    "q_idx": 167,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2505.02010v1",
+      "2505.01112v2"
+    ],
+    "question": "Under what conditions does a reduced-dimensional search representation offer an advantage over meta-level policy learning, and how do the two approaches contrast in handling high-dimensional optimization and limited trial budgets?"
+  },
+  {
+    "q_idx": 168,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2505.02010v1",
+      "2505.01112v2"
+    ],
+    "question": "Compare the benchmark-oriented platform and the offline decision framework in how each addresses generalization: what distinct evidence do they provide about performance across diverse tasks versus stability from collected experience?"
+  },
+  {
+    "q_idx": 169,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2505.02010v1",
+      "2505.01112v2"
+    ],
+    "question": "How do the platform’s parallelized multi-paradigm evaluation design and the offline sequence-based learning design differ in reducing optimization overhead, and what distinct mechanisms produce their efficiency gains?"
+  },
+  {
+    "q_idx": 170,
+    "combo_id": "gradient_free__x__meta_learning",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17745v2",
+      "2505.02010v1",
+      "2505.01112v2"
+    ],
+    "question": "What distinguishes a meta-learned low-dimensional manifold from a meta-learned algorithm-configuration policy in the way each reduces search complexity, and how do their target problem assumptions differ?"
+  },
+  {
+    "q_idx": 171,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.05638v1",
+      "2510.18893v1",
+      "2412.04367v1"
+    ],
+    "question": "How do psychologically grounded social-simulation agents differ from observation-driven coordination agents in handling evolving state, and what contrast appears between emotional feedback processing and deterministic convergence under shared updates?"
+  },
+  {
+    "q_idx": 172,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.05638v1",
+      "2510.18893v1",
+      "2412.04367v1"
+    ],
+    "question": "What distinguishes behavior prediction from cyber-adversary modeling in the use of latent state, and how do goal inference from sparse observations and attitude or emotion simulation diverge in what they explain about agent actions?"
+  },
+  {
+    "q_idx": 173,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.05638v1",
+      "2510.18893v1",
+      "2412.04367v1"
+    ],
+    "question": "Under what conditions does explicit communication among agents become less effective than shared-state coordination, and how does that trade off against models that infer hidden beliefs and motivations from limited behavioral traces?"
+  },
+  {
+    "q_idx": 174,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.05638v1",
+      "2510.18893v1",
+      "2412.04367v1"
+    ],
+    "question": "How do graph-structured adversary models and social-behavior simulation models differ in their target entities, and what contrast emerges between predicting attack trajectories and tracking changing attitudes, emotions, and feedback responses?"
+  },
+  {
+    "q_idx": 175,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.05638v1",
+      "2510.18893v1",
+      "2412.04367v1"
+    ],
+    "question": "Compare the assumptions behind black-box-free belief prediction and psychologically enriched information-spread simulation: how do sparse-observation inference and emotion-guided memory each address agent behavior, and where do their explanatory goals diverge?"
+  },
+  {
+    "q_idx": 176,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.08952v4",
+      "2603.14730v2",
+      "2511.15870v1"
+    ],
+    "question": "How do data-centric quality optimization for text-attributed graphs and graph-based plan verification differ in their use of graph structure, one improving noisy inputs and the other diagnosing flawed step dependencies?"
+  },
+  {
+    "q_idx": 177,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.08952v4",
+      "2603.14730v2",
+      "2511.15870v1"
+    ],
+    "question": "Compare the role of graph neural networks in robust analytics for text-attributed graphs with their role in verifying task plans: how do the target errors, outputs, and failure signals differ across the two settings?"
+  },
+  {
+    "q_idx": 178,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.08952v4",
+      "2603.14730v2",
+      "2511.15870v1"
+    ],
+    "question": "Under what conditions does sparse sensing with physics-based augmentation favor anomaly detection in pipeline networks, while graph-based optimization favors quality repair in attributed graphs, and what distinct observability assumptions separate the two approaches?"
+  },
+  {
+    "q_idx": 179,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.08952v4",
+      "2603.14730v2",
+      "2511.15870v1"
+    ],
+    "question": "How do holistic quality improvement for attributed graphs and causal leak localization in pipeline systems differ in the way graph structure is used to trace errors, one repairing data quality and the other identifying physical sources?"
+  },
+  {
+    "q_idx": 180,
+    "combo_id": "agents__x__gnn",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2510.08952v4",
+      "2603.14730v2",
+      "2511.15870v1"
+    ],
+    "question": "What distinguishes structural diagnosis of invalid task plans from structural optimization of noisy graph data in terms of error localization, feedback loops, and the kind of graph-level evidence each approach produces?"
+  },
+  {
+    "q_idx": 181,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2508.08882v4",
+      "2602.00528v1",
+      "2604.25788v2"
+    ],
+    "question": "How do explicit role separation between reasoning and action and external-solver integration differ in reducing reasoning-action mismatch, and what distinct performance gains appear in tool-heavy problem solving versus strategic game play?"
+  },
+  {
+    "q_idx": 182,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2508.08882v4",
+      "2602.00528v1",
+      "2604.25788v2"
+    ],
+    "question": "Compare the role of specialized subagents for tool invocation with the use of external solvers for decision making: how do each handle cognitive load, and which evaluation outcomes improve in mathematical reasoning versus poker strategy?"
+  },
+  {
+    "q_idx": 183,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2508.08882v4",
+      "2602.00528v1",
+      "2604.25788v2"
+    ],
+    "question": "Under what conditions does decoupling planning from execution outperform end-to-end agent control, and how does that contrast with solver-assisted reasoning in domains requiring exact decisions under uncertainty or physical constraints?"
+  },
+  {
+    "q_idx": 184,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2508.08882v4",
+      "2602.00528v1",
+      "2604.25788v2"
+    ],
+    "question": "What distinguishes a reward structure that separately trains planning and tool execution from a framework that pairs reasoning traces with external computation, especially regarding stability, accuracy, and consistency between stated reasoning and actions?"
+  },
+  {
+    "q_idx": 185,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2508.08882v4",
+      "2602.00528v1",
+      "2604.25788v2"
+    ],
+    "question": "How do tool use as a means to manage embodied constraints in physical tasks and tool use as a means to enforce game-theoretic consistency differ in their assumptions about the environment, and what failures do they address?"
+  },
+  {
+    "q_idx": 186,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2602.00528v1",
+      "2508.08882v4",
+      "2407.04078v3"
+    ],
+    "question": "How do tool-integrated reasoning systems differ when external solvers directly enforce action correctness versus when tool use is split across specialized agents, in terms of coordination stability and final task performance?"
+  },
+  {
+    "q_idx": 187,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2602.00528v1",
+      "2508.08882v4",
+      "2407.04078v3"
+    ],
+    "question": "What distinguishes a single-agent reasoning-and-tooling pipeline from a decoupled multi-agent design in handling cognitive load, and how do their effects on reasoning stability compare across complex problem solving tasks?"
+  },
+  {
+    "q_idx": 188,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2602.00528v1",
+      "2508.08882v4",
+      "2407.04078v3"
+    ],
+    "question": "How do decomposition with code-assisted self-correction and tool-mediated game-theoretic action selection differ in the kind of feedback they use, and what does each approach optimize for: answer accuracy or principled decision quality?"
+  },
+  {
+    "q_idx": 189,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2602.00528v1",
+      "2508.08882v4",
+      "2407.04078v3"
+    ],
+    "question": "Under what conditions does explicit decomposition with executable feedback improve performance in mathematical reasoning, while external solver guidance improves performance in strategic decision making, and how do the failure modes differ?"
+  },
+  {
+    "q_idx": 190,
+    "combo_id": "imitation__x__tools",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2602.00528v1",
+      "2508.08882v4",
+      "2407.04078v3"
+    ],
+    "question": "Compare the role of imitation learning in a tool-augmented mathematical system with its role in improving reasoning traces for a strategic reasoning system: what separates gains in answer quality from gains in explanation quality?"
+  },
+  {
+    "q_idx": 191,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.11183v1",
+      "2512.03620v1",
+      "2510.17919v1"
+    ],
+    "question": "How do compression-centered latent representations and intrinsic weight-based fingerprinting differ in preserving information under quantization, pruning, and fine-tuning, and what distinct robustness goals do they serve?"
+  },
+  {
+    "q_idx": 192,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.11183v1",
+      "2512.03620v1",
+      "2510.17919v1"
+    ],
+    "question": "How do a global embedding database for land monitoring and a retrieval-augmented vulnerability detector differ in trading storage efficiency against task-specific accuracy, and what role does each play in scaling analysis?"
+  },
+  {
+    "q_idx": 193,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.11183v1",
+      "2512.03620v1",
+      "2510.17919v1"
+    ],
+    "question": "Compare the validation targets of a geophysical embedding system and a model-fingerprinting scheme: how do reconstructive fidelity and infringement detection accuracy reflect different notions of reliability under downstream perturbations?"
+  },
+  {
+    "q_idx": 194,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.11183v1",
+      "2512.03620v1",
+      "2510.17919v1"
+    ],
+    "question": "Under limited computational resources, how do latent-space compression for planetary-scale observation and sparse adaptation for code vulnerability detection differ in reducing overhead while maintaining task performance?"
+  },
+  {
+    "q_idx": 195,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.11183v1",
+      "2512.03620v1",
+      "2510.17919v1"
+    ],
+    "question": "What distinguishes the use of semantic embeddings for land-cover classification from the use of singular-value and eigenvalue structure for model identification in terms of what information is preserved and what downstream decision each supports?"
+  },
+  {
+    "q_idx": 196,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2403.09207v2",
+      "2407.15840v3",
+      "2510.17919v1"
+    ],
+    "question": "How do lexical-semantic adaptation and continuous-control skill abstraction differ in the kind of transferable structure they extract, and what distinguishes symbolic hierarchy from action-sequence compression as a route to generalization?"
+  },
+  {
+    "q_idx": 197,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2403.09207v2",
+      "2407.15840v3",
+      "2510.17919v1"
+    ],
+    "question": "Compare the role of quantized parameter-efficient tuning in lexical-semantic modeling with sparse low-rank adaptation in vulnerability detection: how do their efficiency goals differ from the task-specific structure each preserves?"
+  },
+  {
+    "q_idx": 198,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2403.09207v2",
+      "2407.15840v3",
+      "2510.17919v1"
+    ],
+    "question": "Under what conditions does retrieval-augmented verification improve reliability in security analysis, whereas self-supervised latent abstraction improves few-shot transfer in control, and what contrast separates evidence fusion from representation learning?"
+  },
+  {
+    "q_idx": 199,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2403.09207v2",
+      "2407.15840v3",
+      "2510.17919v1"
+    ],
+    "question": "How does zero-shot lexical entailment and taxonomy construction differ from few-shot multitask control performance in the type of prior structure exploited, and what separates linguistic hierarchy from motor skill reuse?"
+  },
+  {
+    "q_idx": 200,
+    "combo_id": "meta_learning__x__quantization",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2403.09207v2",
+      "2407.15840v3",
+      "2510.17919v1"
+    ],
+    "question": "What distinguishes the use of external knowledge organization in semantic taxonomy tasks from hybrid retrieval plus meta-level fusion in vulnerability detection, and how do both differ from latent skill compression in continuous control?"
+  }
+]

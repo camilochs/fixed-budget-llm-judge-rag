@@ -1,0 +1,463 @@
+{
+  "corpus": "csml",
+  "n": 50,
+  "flips": {
+    "greedy": 14,
+    "mmr": 11
+  },
+  "flip_rate_greedy": 28.000000000000004,
+  "flip_rate_mmr": 22.0,
+  "parse_errors": 0,
+  "rows": [
+    {
+      "q_idx": 164,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 29,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 7,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 190,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 71,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 63,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 58,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 36,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 189,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 27,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 174,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 247,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 229,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 140,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 23,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 152,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 109,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 9,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 8,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 24,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 56,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 60,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 130,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 155,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 248,
+      "greedy_orig": "B",
+      "greedy_swap": "TIE",
+      "greedy_consistent": false,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 144,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 51,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 184,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 167,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 180,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "A",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 237,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "TIE",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 108,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 57,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 115,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 151,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 72,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 208,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 2,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 195,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 207,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 41,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 179,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 234,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 88,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 215,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "B",
+      "mmr_consistent": false
+    },
+    {
+      "q_idx": 40,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 230,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "A",
+      "mmr_swap": "B",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 196,
+      "greedy_orig": "B",
+      "greedy_swap": "A",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 87,
+      "greedy_orig": "A",
+      "greedy_swap": "B",
+      "greedy_consistent": true,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    },
+    {
+      "q_idx": 241,
+      "greedy_orig": "B",
+      "greedy_swap": "B",
+      "greedy_consistent": false,
+      "mmr_orig": "B",
+      "mmr_swap": "A",
+      "mmr_consistent": true
+    }
+  ]
+}

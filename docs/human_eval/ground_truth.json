@@ -1,0 +1,546 @@
+{
+  "csml": {
+    "5": {
+      "combo_id": "diffusion__x__generation",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "192": {
+      "combo_id": "meta_learning__x__quantization",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "54": {
+      "combo_id": "distillation__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "12": {
+      "combo_id": "expressivity__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "62": {
+      "combo_id": "gradient_free__x__meta_learning",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "178": {
+      "combo_id": "agents__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "78": {
+      "combo_id": "agents__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "18": {
+      "combo_id": "expressivity__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "170": {
+      "combo_id": "gradient_free__x__meta_learning",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "165": {
+      "combo_id": "gradient_free__x__meta_learning",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "137": {
+      "combo_id": "detection__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "126": {
+      "combo_id": "quantization__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "154": {
+      "combo_id": "distillation__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "15": {
+      "combo_id": "expressivity__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "158": {
+      "combo_id": "distillation__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "4": {
+      "combo_id": "diffusion__x__generation",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "145": {
+      "combo_id": "prompting__x__sft",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "172": {
+      "combo_id": "agents__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "29": {
+      "combo_id": "quantization__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "36": {
+      "combo_id": "detection__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "79": {
+      "combo_id": "agents__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "120": {
+      "combo_id": "expressivity__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "105": {
+      "combo_id": "diffusion__x__generation",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "76": {
+      "combo_id": "agents__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "32": {
+      "combo_id": "detection__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "184": {
+      "combo_id": "imitation__x__tools",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "132": {
+      "combo_id": "detection__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "190": {
+      "combo_id": "imitation__x__tools",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "14": {
+      "combo_id": "expressivity__x__transformer",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "80": {
+      "combo_id": "agents__x__gnn",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    }
+  },
+  "matsci": {
+    "5": {
+      "combo_id": "afm__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "192": {
+      "combo_id": "heat_dissipation__x__ml_potentials",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "54": {
+      "combo_id": "nonlinear_optics__x__tmds",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "12": {
+      "combo_id": "dft__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "62": {
+      "combo_id": "magnonics__x__monte_carlo",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "178": {
+      "combo_id": "md__x__phase_transformation",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "78": {
+      "combo_id": "md__x__phase_transformation",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "18": {
+      "combo_id": "dft__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "170": {
+      "combo_id": "magnonics__x__monte_carlo",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "165": {
+      "combo_id": "magnonics__x__monte_carlo",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "137": {
+      "combo_id": "md__x__thermal_cond",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "126": {
+      "combo_id": "photovoltaics__x__solar_cells",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "154": {
+      "combo_id": "nonlinear_optics__x__tmds",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "15": {
+      "combo_id": "dft__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "158": {
+      "combo_id": "nonlinear_optics__x__tmds",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "4": {
+      "combo_id": "afm__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "145": {
+      "combo_id": "color_centers__x__quantum_sensors",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "172": {
+      "combo_id": "md__x__phase_transformation",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "29": {
+      "combo_id": "photovoltaics__x__solar_cells",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "36": {
+      "combo_id": "md__x__thermal_cond",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "79": {
+      "combo_id": "md__x__phase_transformation",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "120": {
+      "combo_id": "dft__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "105": {
+      "combo_id": "afm__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "greedy"
+    },
+    "76": {
+      "combo_id": "md__x__phase_transformation",
+      "regime": "nicho",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "ga"
+    },
+    "32": {
+      "combo_id": "md__x__thermal_cond",
+      "regime": "top",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      },
+      "llm_verdict": "greedy"
+    },
+    "184": {
+      "combo_id": "ferroelectric__x__ml_potentials",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "132": {
+      "combo_id": "md__x__thermal_cond",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "190": {
+      "combo_id": "ferroelectric__x__ml_potentials",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "14": {
+      "combo_id": "dft__x__superconductors",
+      "regime": "top",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    },
+    "80": {
+      "combo_id": "md__x__phase_transformation",
+      "regime": "nicho",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      },
+      "llm_verdict": "ga"
+    }
+  }
+}

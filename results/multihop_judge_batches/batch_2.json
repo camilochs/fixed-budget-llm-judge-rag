@@ -1,0 +1,1085 @@
+[
+  {
+    "q_idx": 26,
+    "question": "Which company, recently compared for its Gemini Pro performance to OpenAI's GPT-3.5 by TechCrunch, is also suggested by The Age to be involved in potential foul play, and has been reported by TechCrunch to have spent billions to maintain its default search engine status and been accused in a class action lawsuit of harming news publishers' revenue through anticompetitive practices?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch article comparing Gemini Pro performance to OpenAI GPT-3.5",
+      "The Age article suggesting the same company was involved in potential foul play",
+      "TechCrunch report on billions spent to keep default search engine status",
+      "class action lawsuit accusing the company of harming news publishers revenue through anticompetitive practices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google.",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1997,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1992,
+      "fitness_start": 0.5800244837999344,
+      "fitness_end": 0.59556974619627,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 27,
+    "question": "Between the report from The Sydney Morning Herald on the Federal Reserve's stance on interest rate decisions published on October 1, 2023, and the report from The Sydney Morning Herald on investors' expectations regarding the Federal Reserve's interest rate policy published on November 5, 2023, was there a change in the sentiment regarding the Federal Reserve's approach to interest rates?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sydney Morning Herald October 1 2023 Federal Reserve stance on interest rate decisions",
+      "Sydney Morning Herald November 5 2023 investors expectations Federal Reserve interest rate policy",
+      "compare sentiment toward Federal Reserve interest rate approach between October 1 and November 5 2023"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. On October 1, the report said the Fed’s next move on November 1 was uncertain and that nothing in the inflation report should sway it one way or the other. By November 5, the report said investors had “interest rate hopes,” and Fed officials were saying the central bank did not need to raise rates any further.",
+      "answer_b": "Yes. On October 1, the report said the Fed had indicated it may cut interest rates next year by less than earlier expected, with uncertainty about whether there would be one more hike. By November 5, the report said traders widely expected the Fed to hold rates steady next week and possibly cut in March, with officials hinting rates may already have peaked.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. On October 1, the report said the Fed had indicated it may cut interest rates next year by less than earlier expected, with uncertainty about whether there would be one more hike. By November 5, the report said traders widely expected the Fed to hold rates steady next week and possibly cut in March, with officials hinting rates may already have peaked.",
+      "answer_b": "Yes. On October 1, the report says rising yields raised worries that the Federal Reserve would keep its main interest rate high for a long time. By November 5, the report says traders widely expected the Fed to hold rates steady next week and that officials had hinted the rate may already be at its peak.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1992,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.5827691242098808,
+      "fitness_end": 0.595897799730301,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 28,
+    "question": "Which company, recently involved in an antitrust battle where it provided extensive evidence against claims of hiding discovery items, is the same entity that spent billions to be the default search engine and has faced allegations of both releasing only a \"lite\" version of an AI model and harming news publishers' revenues, as reported by TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch report alleging Google released only a lite AI model",
+      "TechCrunch report alleging Google harmed news publishers' revenues",
+      "Google antitrust trial evidence against claims of hiding discovery items",
+      "Google spent billions to become default search engine on devices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google.",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google.",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1966,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1989,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.61335069835186,
+      "fitness_end": 0.6311289891600609,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 29,
+    "question": "Has the Sporting News' approach to reporting on opportunities for bettors before the Chiefs-Jets Week 4 game on September 28, 2023, remained consistent with their coverage of bonus offers for bettors before the NFL Monday Night Football Eagles vs. Seahawks game?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News Chiefs Jets Week 4 September 28 2023 bettor opportunities article",
+      "Sporting News Monday Night Football Eagles Seahawks bonus offers bettors article",
+      "compare Sporting News betting coverage style and promotional offers across NFL games"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. In both cases, Sporting News presents betting-related opportunities for bettors before the game, including promotional offers and ways to potentially make money.",
+      "answer_b": "Yes. In both cases, Sporting News presents betting opportunities for bettors before an NFL game: before Chiefs-Jets Week 4, it highlighted special prop bets and picks, and before Eagles vs. Seahawks, it promoted sportsbook bonus offers worth over $5,000.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. In both cases, Sporting News presents betting opportunities for bettors before an NFL game: before Chiefs-Jets Week 4, it highlighted special prop bets and picks, and before Eagles vs. Seahawks, it promoted sportsbook bonus offers worth over $5,000.",
+      "answer_b": "Yes. The Sporting News covered both as betting opportunities for bettors before NFL games: one on Chiefs-Jets Week 4 with FanDuel “Prop Stars” picks, and one on Eagles vs. Seahawks with sportsbook bonus offers.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1967,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.6296602845191955,
+      "fitness_end": 0.6447611093521118,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 30,
+    "question": "Did the Sporting News change its approach to reporting on opportunities for bettors before the Chiefs-Jets Week 4 game on September 28, 2023, compared to their coverage of bonus offers for bettors before the NFL Monday Night Football Eagles vs. Seahawks game?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News Chiefs-Jets Week 4 September 28 2023 betting opportunities article",
+      "Sporting News Monday Night Football Eagles Seahawks bonus offers bettors article",
+      "compare Sporting News framing of betting opportunities versus bonus offers for bettors"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. In the Chiefs-Jets Week 4 coverage, Sporting News says it sees sports betting “as an investment” and discusses “return on investment” through seven weeks [8]. In the Eagles vs. Seahawks bonus-offers coverage, it focuses on promoting sportsbook welcome offers and bonus codes for bettors to claim more than $5,000 in bonuses [2][11][17].",
+      "answer_b": "Yes. The Sporting News coverage before Chiefs-Jets Week 4 included a special “Prop Stars” menu focused on Swift-inspired prop bets, while the Eagles vs. Seahawks coverage highlighted sportsbook bonus offers and welcome bonuses for bettors.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided sources show Sporting News covered bonus offers for Eagles vs. Seahawks and also covered Chiefs-Jets Week 4 prop bets, but they do not state whether Sporting News changed its reporting approach between those two games.",
+      "answer_b": "Yes. The Sporting News coverage before Chiefs-Jets Week 4 included a special “Prop Stars” menu focused on Swift-inspired prop bets, while the Eagles vs. Seahawks coverage highlighted sportsbook bonus offers and welcome bonuses for bettors.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1971,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1998,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1984,
+      "fitness_start": 0.6366773247718811,
+      "fitness_end": 0.6471929147839546,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 31,
+    "question": "Between the TalkSport report on Manchester United's future plans published on October 16, 2023, and the Sporting News report on Manchester United's performance in European competitions published on December 12, 2023, was there no change in the narrative regarding Manchester United's success and planning?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TalkSport October 16 2023 Manchester United future plans report narrative",
+      "Sporting News December 12 2023 Manchester United European competitions performance report",
+      "bridge between Manchester United future planning and European competition success narrative"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The October 16 TalkSport report focused on Manchester United’s future planning, identity, and long-term strategy, while the December 12 Sporting News report focused on their poor European performance and elimination from Europe. The narrative changed from future-oriented planning to current on-field failure.",
+      "answer_b": "No. The October 16 TalkSport report emphasizes Manchester United’s future planning and long-term identity, while the December 12 Sporting News report says United were out of Europe after defeat to Bayern Munich, reflecting poor European performance.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The October 16 TalkSport report focused on Manchester United’s future planning, identity, and long-term strategy, while the December 12 Sporting News report focused on their poor European performance and elimination from Europe. The narrative changed from future-oriented planning to current on-field failure.",
+      "answer_b": "No. The October 16 TalkSport report emphasizes a long-term plan and identity for Manchester United, while the December 12 Sporting News report says United were “out of Europe after defeat to Bayern Munich,” indicating a negative result in competition.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1980,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1962,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1988,
+      "fitness_start": 0.5644492968916892,
+      "fitness_end": 0.5757378384470939,
+      "generations": 37
+    }
+  },
+  {
+    "q_idx": 32,
+    "question": "Did the article from The Roar | Sports Writers Blog attribute the Tasmania JackJumpers' game-high lead over the Sydney Kings to player losses, while the Sporting News article reported a lead for the Texas Rangers without mentioning player losses?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Roar article on Tasmania JackJumpers versus Sydney Kings game-high lead and player losses",
+      "Sporting News article reporting Texas Rangers lead without mentioning player losses",
+      "bridge: compare sports articles attributing leads to player losses versus simply reporting a lead"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Roar article says the JackJumpers’ lead over Sydney came amid player losses/exits, while the Sporting News article reports the Rangers’ lead without mentioning player losses.",
+      "answer_b": "Yes. The Roar article says the JackJumpers’ lead came after Sydney lost Jaylin Galloway and Jonah Bolden, while the Sporting News Rangers article reports a 3-1 road win and does not mention any player losses.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Roar article says the JackJumpers’ lead over Sydney came amid player losses/exits, while the Sporting News article reports the Rangers’ lead without mentioning player losses.",
+      "answer_b": "Yes. The Roar article says the Tasmania JackJumpers “trailed by seven at three-quarter time” and discusses player absences in the broader game context, while the Sporting News World Series article reports the Rangers’ lead in the score updates without mentioning player losses.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1993,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1977,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1968,
+      "fitness_start": 0.5452660992741585,
+      "fitness_end": 0.5632733389735222,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 33,
+    "question": "Which football club is the dream purchase for Sir Jim Ratcliffe, as discussed on TalkSport, that also recently faced elimination from European competitions after a loss at home to Bayern, as reported by Sporting News?",
+    "question_type": "inference_query",
+    "ground_truth": "Manchester United",
+    "sub_aspects": [
+      "TalkSport article naming Sir Jim Ratcliffe's dream football club purchase",
+      "Sporting News report on club eliminated from Europe after home loss to Bayern",
+      "bridge: identify the football club mentioned in both TalkSport and Sporting News"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Manchester United.",
+      "answer_b": "Manchester United.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Manchester United.",
+      "answer_b": "Manchester United.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1972,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1973,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1972,
+      "fitness_start": 0.5621559366583824,
+      "fitness_end": 0.5951979562640191,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 34,
+    "question": "Which company has been reported by both TechCrunch and The Verge to have influenced the internet by paying billions to remain the default search engine on various platforms and altering the web's appearance, while also being accused of harming news publishers' business through anticompetitive practices?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch report on company paying billions to stay default search engine",
+      "The Verge article saying company altered the web's appearance and influence",
+      "bridge: company accused of harming news publishers through anticompetitive search practices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1997,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1983,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.6232658252120018,
+      "fitness_end": 0.6317400768399238,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 35,
+    "question": "Did the reporting on player actions in sports by Sporting News change between the article featuring Jones from the USC vs. Notre Dame game published on October 14, 2023, and the article discussing Cristian Romero's tackle in the Tottenham vs Chelsea game published on November 6, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sporting News October 14 2023 USC Notre Dame Jones article player action wording",
+      "Sporting News November 6 2023 Tottenham Chelsea Cristian Romero tackle article wording",
+      "compare Sporting News reporting style on player actions across those two sports articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The later Sporting News article on Cristian Romero’s tackle gives a more detailed, play-by-play VAR explanation, while the earlier Jones article is only referenced in the evidence as a sports report without comparable detail. Evidence is insufficient to say more precisely how the reporting changed.",
+      "answer_b": "Yes. The October 14 USC vs. Notre Dame article reports game action in a straightforward live-update format, while the November 6 Tottenham vs. Chelsea article gives a more detailed, intervention-by-intervention breakdown of Cristian Romero’s tackle, including the VAR review, red card, and penalty.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided excerpts do not include the relevant Sporting News reporting on Jones from the USC vs. Notre Dame article or the Cristian Romero tackle article, so a comparison cannot be made.",
+      "answer_b": "Yes. The October 14 USC vs. Notre Dame article reports game action in a straightforward live-update format, while the November 6 Tottenham vs. Chelsea article gives a more detailed, intervention-by-intervention breakdown of Cristian Romero’s tackle, including the VAR review, red card, and penalty.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1980,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1980,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5545629531145095,
+      "fitness_end": 0.570391920953989,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 36,
+    "question": "Who is the individual reported by TechCrunch to have pleaded not-guilty to charges of fraud and conspiracy, and is also alleged by the prosecution to have committed these acts to achieve wealth, power, and influence?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch article naming the person who pleaded not guilty to fraud and conspiracy",
+      "court filing or report stating prosecutors alleged wealth power and influence motives",
+      "bridge: connect the TechCrunch defendant with the prosecution's stated motive allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.51140339076519,
+      "fitness_end": 0.5429319381713867,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 37,
+    "question": "Who is the individual associated with using FTX customer funds to purchase a stake in Binance and is also facing allegations of fraud for personal gain, as reported by The Verge and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge report on FTX customer funds used to buy Binance stake",
+      "TechCrunch allegations that the same person committed fraud for personal gain",
+      "Bridge: identify the individual linking FTX fund misuse and fraud allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1958,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1977,
+      "fitness_start": 0.6286992251873016,
+      "fitness_end": 0.63506471067667,
+      "generations": 31
+    }
+  },
+  {
+    "q_idx": 38,
+    "question": "Who is the individual recognized as a prodigy in Silicon Valley since his early twenties, known for showcasing a vision for AI agents at OpenAI's developer conference, and has been described by 'Fortune' and 'TechCrunch' as both brilliant and impactful in the industry as well as generous and caring, but is also suspected of not being fully truthful with the board?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Altman",
+    "sub_aspects": [
+      "Fortune profile describing a Silicon Valley prodigy since his early twenties",
+      "TechCrunch article calling him brilliant, impactful, generous, and caring",
+      "OpenAI developer conference demo of his vision for AI agents",
+      "reports alleging he was not fully truthful with the board",
+      "bridge: identify the same AI founder described across Fortune, TechCrunch, OpenAI, and board reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Altman",
+      "answer_b": "Sam Altman.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence is insufficient to identify that individual with certainty.",
+      "answer_b": "Sam Altman",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1977,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5805812895298004,
+      "fitness_end": 0.6025908499956132,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 39,
+    "question": "Does the Yahoo News article praise the Biden administration's effectiveness on climate issues, while the Engadget article suggests that society is being positively impacted by the interconnectedness of climate change, the modern internet, and authoritarianism?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Yahoo News article praising Biden administration effectiveness on climate issues",
+      "Engadget article linking climate change modern internet and authoritarianism",
+      "bridge between climate change internet technology and authoritarianism in society"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The evidence says the opposite: the Yahoo News article quotes Kalmus saying the Biden administration is “clueless on climate,” and the Engadget article says the Internet is a “central obstacle to climate action” and that the current configuration of the Internet is a “key obstacle to climate action.”",
+      "answer_b": "No. The evidence says the climate-change/Internet/authoritarianism connection is described as having “negative impacts” and being a “key obstacle to climate action,” not a positive influence. It also does not provide evidence that the Yahoo News article praises the Biden administration’s effectiveness on climate issues.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The evidence shows the Yahoo News article says Biden’s climate progress is “well short” of his benchmark and that Paris would still lead to about 3°C of warming. The Engadget article says we should think about “climate change, authoritarianism, [and] the Internet” meeting, but it does not say this interconnectedness is positively impacting society.",
+      "answer_b": "No. The evidence says the opposite: the Yahoo News article quotes Kalmus saying the Biden administration is “clueless on climate,” and the Engadget article says the Internet is a “central obstacle to climate action” and that the current configuration of the Internet is a “key obstacle to climate action.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1999,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1979,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1977,
+      "fitness_start": 0.6577196925878526,
+      "fitness_end": 0.6648171663284301,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 40,
+    "question": "Who is the individual accused of using a colleague as a front for unauthorized access to customer funds, persuading a former coworker to join his trading and development ventures, and making an executive decision to use a substantial amount of customer money to settle with a competitor, all while facing allegations of committing fraud for personal gain, as reported by Fortune, The Verge, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report accusing a founder of using a colleague as a front for customer fund access",
+      "The Verge profile of a founder persuading a former coworker to join trading and development ventures",
+      "TechCrunch coverage of an executive deciding to use customer money to settle with a competitor",
+      "bridge: identify the same person accused across Fortune, The Verge, and TechCrunch fraud reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1992,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1972,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1983,
+      "fitness_start": 0.5141481637954712,
+      "fitness_end": 0.541248407959938,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 41,
+    "question": "Does the TechCrunch article claim that Sam Bankman-Fried directed Caroline Ellison to use customer funds for debt repayment, while the Fortune article focuses on Sam Bankman-Fried's persuasion of Adam Yedidia to join his ventures, and does the second TechCrunch article allege that Sam Bankman-Fried's motivation for committing fraud was personal gain?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch article on Bankman-Fried directing Caroline Ellison to repay debt with customer funds",
+      "Fortune article on Bankman-Fried persuading Adam Yedidia to join his ventures",
+      "BRIDGE: compare TechCrunch and Fortune coverage of Sam Bankman-Fried's actions and motives",
+      "second TechCrunch article alleging Bankman-Fried committed fraud for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence says Caroline Ellison claimed she took $14 billion from customers to repay debts “under the instruction of SBF,” and another source says Bankman-Fried persuaded Adam Yedidia to join him at Alameda and FTX. It also says the government alleged Bankman-Fried stole customer funds to finance his lifestyle, political donations, and risky bets, indicating personal gain.",
+      "answer_b": "Yes. The evidence says the TechCrunch article claims Bankman-Fried used Caroline Ellison as a front to access customer money and directed concealment of money flows, and another TechCrunch piece says he allegedly stole customer funds to support his lifestyle, political donations, and risky bets. The Fortune article evidence instead focuses on his rise and the jury’s view, not on persuading Adam Yedidia.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence says Caroline Ellison testified that Alameda took customer funds and that Bankman-Fried knew about it, including a loan repayment to Genesis ([13], [5]). It also says Bankman-Fried persuaded Adam Yedidia to join his ventures ([17]). And the evidence describes Bankman-Fried allegedly stealing customer funds to support his lifestyle, political donations, and risky bets, which indicates personal gain ([1], [16]).",
+      "answer_b": "Yes. The evidence says Caroline Ellison claimed she took $14 billion from customers to repay debts “under the instruction of SBF,” and another source says Bankman-Fried persuaded Adam Yedidia to join him at Alameda and FTX. It also says the government alleged Bankman-Fried stole customer funds to finance his lifestyle, political donations, and risky bets, indicating personal gain.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1989,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1975,
+      "fitness_start": 0.6192442506551743,
+      "fitness_end": 0.6235785529017448,
+      "generations": 36
+    }
+  },
+  {
+    "q_idx": 42,
+    "question": "Between the Sky Sports report on Manchester United's performance published on October 28, 2023, and the Sporting News report on Manchester United's status in European competitions published on December 12, 2023, has the narrative regarding Manchester United's success in European competitions remained the same?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Sky Sports October 28 2023 Manchester United performance report key claims",
+      "Sporting News December 12 2023 Manchester United European competitions status report",
+      "Manchester United European success narrative comparison between October and December reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The October 28 Sky Sports report says Manchester United had “high hopes” in Europe, while the December 12 Sporting News report says they were “out of Europe” after defeat to Bayern Munich.",
+      "answer_b": "No. The October 28 Sky Sports report says Manchester United were still in the Champions League mix and needed to improve after dropping points, while the December 12 Sporting News report says they were out of Europe after losing to Bayern Munich and had missed out on the Europa League too.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The October 28 Sky Sports report says Manchester United had “high hopes” in Europe, while the December 12 Sporting News report says they were “out of Europe” after defeat to Bayern Munich.",
+      "answer_b": "No. The December 12 report says Manchester United were “out of Europe after defeat to Bayern Munich,” so the narrative is that they were eliminated from European competition. The October 28 Sky Sports report is not provided here, so there isn’t enough evidence to compare whether the narrative stayed the same.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1977,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1978,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1989,
+      "fitness_start": 0.5836445659399032,
+      "fitness_end": 0.5918786972761154,
+      "generations": 30
+    }
+  },
+  {
+    "q_idx": 43,
+    "question": "Which company released a \"lite\" version of an AI model, is involved in default search engine deals with major tech companies, and is accused of harming news publishers' bottom lines through anticompetitive practices, as reported by both TechCrunch and The Verge?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "which company released a lite version of its AI model",
+      "which company has default search engine deals with major tech companies",
+      "company accused of harming news publishers' bottom lines through anticompetitive practices"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1978,
+      "greedy_chunks": 20,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5649349123239518,
+      "fitness_end": 0.591222919523716,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 44,
+    "question": "Did the 'Fortune' article suggest that the success of FTX was built on complete transparency, while the 'TechCrunch' article alleges that Sam Bankman-Fried engaged in fraud for personal benefits, or do both articles imply misconduct on the part of Sam Bankman-Fried?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune article on FTX success built on complete transparency",
+      "TechCrunch article alleging Sam Bankman-Fried fraud for personal benefits",
+      "bridge between Fortune FTX transparency claim and TechCrunch misconduct allegation"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Both articles imply misconduct on the part of Sam Bankman-Fried. The evidence describes FTX as involving scams, fraud, misappropriation of customer funds, and “old-fashioned embezzlement,” not complete transparency.",
+      "answer_b": "Both articles imply misconduct on the part of Sam Bankman-Fried. The evidence says FTX was a fraud “from the start,” involved misappropriation of customer funds, and that Bankman-Fried knowingly committed fraud to achieve wealth, power, and influence.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Both articles imply misconduct on the part of Sam Bankman-Fried. The evidence describes FTX as involving scams, fraud, misappropriation of customer funds, and “old-fashioned embezzlement,” not complete transparency.",
+      "answer_b": "Both articles imply misconduct on the part of Sam Bankman-Fried. The evidence says FTX was a fraud, involved misappropriation of customer funds, lies about segregating assets, and “old-fashioned embezzlement,” not complete transparency.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1972,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1999,
+      "fitness_start": 0.5911934196949005,
+      "fitness_end": 0.5995566725730896,
+      "generations": 44
+    }
+  },
+  {
+    "q_idx": 45,
+    "question": "Who is the individual reported by The Verge as having given permission for withdrawals under specific conditions, by CNBC as planning an expert board for a company without investor directors, and by TechCrunch as both pleading not-guilty to multiple charges and being accused by the prosecution of committing fraud for personal gain?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "The Verge article about permission for withdrawals under specific conditions",
+      "CNBC report on planning an expert board for a company without investor directors",
+      "TechCrunch coverage of pleading not guilty to multiple charges and fraud accusations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried (SBF).",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1995,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1967,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1991,
+      "fitness_start": 0.5147705107927323,
+      "fitness_end": 0.5352927386760712,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 46,
+    "question": "Does the 'Essentially Sports' article suggest that Canelo Alvarez's wealth accumulation is on a similar trajectory as Floyd Mayweather's, while the 'TechCrunch' article discusses Sam Bankman-Fried's wealth in the context of his altruistic intentions, without comparing it to another individual's wealth trajectory?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Essentially Sports article on Canelo Alvarez wealth trajectory compared with Floyd Mayweather",
+      "TechCrunch article on Sam Bankman-Fried wealth and altruistic intentions",
+      "bridge between athlete wealth accumulation and tech founder wealth framed by altruism"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Essentially Sports article says Canelo could move closer to Floyd Mayweather’s net worth and billionaire status, while the TechCrunch evidence discusses Sam Bankman-Fried’s wealth in relation to his alleged willingness to give up personal wealth to make customers whole, without comparing his wealth trajectory to another person’s.",
+      "answer_b": "Yes. The Essentially Sports article says Canelo could come closer to Mayweather’s net worth and billionaire status, while the TechCrunch-related evidence discusses Bankman-Fried’s wealth in relation to his alleged spending and intentions to make customers whole, without comparing his wealth trajectory to another person’s.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Essentially Sports article says Canelo could come closer to Mayweather’s net worth and billionaire status, while the TechCrunch-related evidence discusses Bankman-Fried’s wealth in relation to his alleged spending and intentions to make customers whole, without comparing his wealth trajectory to another person’s.",
+      "answer_b": "Yes. The Essentially Sports article suggests Canelo Alvarez could move closer to surpassing Floyd Mayweather’s net worth and billionaire status, while the TechCrunch article discusses Sam Bankman-Fried’s spending and investments in the context of his actions and intentions, without comparing his wealth trajectory to another individual’s.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1975,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1967,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1971,
+      "fitness_start": 0.6056468114256859,
+      "fitness_end": 0.6152985692024231,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 47,
+    "question": "Does The Verge's article suggest that Google has the capability to address issues with Android app distribution and in-app payment systems, while TechCrunch's first article implies that Google is being transparent with legal documents in its antitrust battle, and TechCrunch's second article accuses Google of anticompetitive behavior towards news publishers?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Verge article on Google fixing Android app distribution and payments",
+      "TechCrunch first article on Google sharing legal documents in antitrust case",
+      "TechCrunch second article accusing Google of anticompetitive conduct toward news publishers",
+      "bridge between Google platform control, legal transparency, and publisher antitrust complaints"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Verge’s article says the problem “has always been in Google’s power to solve,” referring to Android app distribution/payment issues. TechCrunch’s first article says Google’s lawsuit response is “meritless” and notes “the complaint is available below,” while TechCrunch’s second article says Google and Alphabet are accused of “anticompetitive behavior” against news publishers.",
+      "answer_b": "Yes. The Verge articles say Epic alleges Google has monopolies in “Android app distribution” and “Android in-app payment processing,” and that the court will decide whether Google has illegal monopolies there. TechCrunch’s first article says Google’s Android open-source distribution meant its deals were “out in the open,” and its second article says Google is accused of anticompetitive behavior harming news publishers.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows:\n\n- **The Verge / Epic article** says Google requires apps to use its billing system but has introduced **User Choice Billing**, which suggests it can change its Android app distribution/payment rules.\n- **TechCrunch’s first article** says Google’s Android deals were put **“out in the open”** because Android is open source, implying transparency in the antitrust context.\n- **TechCrunch’s second article** says Google’s conduct causes **“profound harm to competition”** and describes anticompetitive effects against news publishers.",
+      "answer_b": "Yes. The Verge’s article says the problem “has always been in Google’s power to solve,” referring to Android app distribution/payment issues. TechCrunch’s first article says Google’s lawsuit response is “meritless” and notes “the complaint is available below,” while TechCrunch’s second article says Google and Alphabet are accused of “anticompetitive behavior” against news publishers.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1960,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1973,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1966,
+      "fitness_start": 0.6225212901830672,
+      "fitness_end": 0.6369553923606872,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 48,
+    "question": "Does the Sporting News article anticipate an impressive performance in the upcoming home game for Jordan Love, while the CBSSports.com article reports on Derrick Henry's performance in a recent game, specifically mentioning his two touchdowns and 76 rushing yards?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News Jordan Love upcoming home game impressive performance prediction",
+      "CBSSports.com Derrick Henry recent game two touchdowns 76 rushing yards",
+      "bridge between Jordan Love preview and Derrick Henry game recap articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News article says Jordan Love has been improving but that the step-up in competition to the Chiefs will clearly impact him. The CBSSports.com article reports Derrick Henry scored twice and had 76 rushing yards in a recent game.",
+      "answer_b": "Yes. The Sporting News article says Jordan Love “will be hoping for a better showing” in his upcoming game against the Chiefs, and the CBSSports.com article says Derrick Henry “scor[ed] twice and tallying 76 rush yards” in a recent game.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Insufficient evidence. The provided Sporting News evidence says Jordan Love has improved recently but will face a step-up in competition against the Chiefs; it does not clearly anticipate an impressive upcoming home-game performance. There is also no CBSSports.com evidence here about Derrick Henry’s two touchdowns and 76 rushing yards.",
+      "answer_b": "Yes. The Sporting News article says Jordan Love “will be hoping for a better showing” in his upcoming game against the Chiefs, and the CBSSports.com article says Derrick Henry “scor[ed] twice and tallying 76 rush yards” in a recent game.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1982,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1986,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1981,
+      "fitness_start": 0.5448323100805282,
+      "fitness_end": 0.561874395608902,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 49,
+    "question": "Does 'The Verge' article on Prime Big Deal Days indicate that there are no gaming deals for the same range of gaming platforms as 'Polygon' staff play games on, including PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The Verge Prime Big Deal Days article gaming deals for PlayStation 5 PS4 Xbox Series X S Nintendo Switch PC",
+      "Polygon staff gaming platforms PlayStation 5 PS4 Xbox Series X S Nintendo Switch PC",
+      "bridge between The Verge Prime Big Deal Days gaming deals and Polygon staff gaming platforms"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Verge article says it will go over the best gaming deals across PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC, so it does not indicate there are no gaming deals for those platforms.",
+      "answer_b": "No. The Verge article says it will go over the best gaming deals across PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC, so it does not indicate there are no deals for those platforms.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The Verge article says it will go over the best gaming deals across PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC, so it does not indicate there are no gaming deals for those platforms.",
+      "answer_b": "No. The Verge article says it will go over the best gaming deals across PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC, so it does not indicate there are no deals for those platforms.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1996,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1985,
+      "fitness_start": 0.5860475659370422,
+      "fitness_end": 0.6042012453079224,
+      "generations": 40
+    }
+  },
+  {
+    "q_idx": 50,
+    "question": "Who is the individual accused of using Caroline Ellison as a front for secretive access to customer funds, portrayed as a trustworthy cryptocurrency figure before a major company's collapse, discussed board composition with Paradigm in contrast to investor involvement, and is alleged by the prosecution to have committed fraud for personal gain, with connections to reports from Fortune, The Verge, Cnbc | World Business News Leader, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune report on Caroline Ellison as front for customer fund access",
+      "The Verge profile portraying Sam Bankman-Fried as trustworthy before FTX collapse",
+      "TechCrunch or CNBC report on FTX board composition discussed with Paradigm investors",
+      "prosecution alleges Sam Bankman-Fried committed fraud for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 2000,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1957,
+      "mmr_chunks": 20,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5961375534534454,
+      "fitness_end": 0.6070379987359047,
+      "generations": 50
+    }
+  }
+]

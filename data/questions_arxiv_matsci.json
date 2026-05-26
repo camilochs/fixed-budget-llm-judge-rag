@@ -1,0 +1,2202 @@
+[
+  {
+    "q_idx": 1,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.05390v1",
+      "2502.15400v3",
+      "2409.06779v2"
+    ],
+    "question": "How do the doping-driven evolution of nodal and antinodal gaps in a spin-1/2 antiferromagnetic Mott insulator differ from the displacement-field-driven shift between topological superconductivity and correlated antiferromagnetism in a layered insulator?"
+  },
+  {
+    "q_idx": 2,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.05390v1",
+      "2502.15400v3",
+      "2409.06779v2"
+    ],
+    "question": "What distinguishes zero-net-magnetization spin-split magnets from conventional antiferromagnets when paired with superconductivity, compared with the gap-opening sequence observed as carrier concentration increases in a doped correlated insulator?"
+  },
+  {
+    "q_idx": 3,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.05390v1",
+      "2502.15400v3",
+      "2409.06779v2"
+    ],
+    "question": "Under what tuning conditions does a correlated system develop a point node after an anomalous nodal gap collapses, versus entering a superconducting phase with mixed angular-momentum pairing and a nonzero topological index?"
+  },
+  {
+    "q_idx": 4,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.05390v1",
+      "2502.15400v3",
+      "2409.06779v2"
+    ],
+    "question": "How do momentum-dependent magnetic orders contrasted in unconventional magnets differ from the momentum-resolved gap evolution in doped antiferromagnetic insulators, and what does each imply for anisotropic low-energy excitations?"
+  },
+  {
+    "q_idx": 5,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.05390v1",
+      "2502.15400v3",
+      "2409.06779v2"
+    ],
+    "question": "Compare the role of carrier doping in suppressing antiferromagnetic order and revealing nodal metallicity with the role of interaction and displacement-field balance in producing either superconductivity or an antiferromagnetic correlated insulator."
+  },
+  {
+    "q_idx": 6,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.14314v1",
+      "2506.16464v2",
+      "2509.08262v3"
+    ],
+    "question": "How do chemically doped noncentrosymmetric correlated insulators and kinetically frustrated repulsive systems differ in the mechanisms that stabilize superconductivity alongside antiferromagnetism?"
+  },
+  {
+    "q_idx": 7,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.14314v1",
+      "2506.16464v2",
+      "2509.08262v3"
+    ],
+    "question": "What distinguishes ferroelectric symmetry breaking in doped multiferroic insulators from spin-singlet formation under kinetic frustration as routes to pairing in strongly correlated materials?"
+  },
+  {
+    "q_idx": 8,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.14314v1",
+      "2506.16464v2",
+      "2509.08262v3"
+    ],
+    "question": "Under what conditions does an electrically controlled antiferromagnetic bilayer favor finite-momentum interlayer pairing, while a doped multiferroic or frustrated Mott system favors pairing without layer-pseudospin locking?"
+  },
+  {
+    "q_idx": 9,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.14314v1",
+      "2506.16464v2",
+      "2509.08262v3"
+    ],
+    "question": "Compare the role of broken inversion symmetry in engineered multiferroics with the role of kinetic frustration in square-lattice hole motion for producing unconventional superconducting channels."
+  },
+  {
+    "q_idx": 10,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2506.14314v1",
+      "2506.16464v2",
+      "2509.08262v3"
+    ],
+    "question": "How do phase-control mechanisms in antiferromagnetic bilayers differ from materials-design strategies in doped multiferroics and frustration-driven Mott systems when targeting robust superconductivity coexisting with magnetic order?"
+  },
+  {
+    "q_idx": 11,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2508.00435v1",
+      "2412.13517v1",
+      "2510.12888v1"
+    ],
+    "question": "How do dilute magnetic disorder in a layered superconductor and surface stripe order in a correlated kagome metal differ in producing low-energy electronic states, and what distinct spectral signatures separate impurity-induced gaplessness from charge-order-driven reconstruction?"
+  },
+  {
+    "q_idx": 12,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2508.00435v1",
+      "2412.13517v1",
+      "2510.12888v1"
+    ],
+    "question": "How does heavy light-element addition in two-dimensional transition-metal diborides contrast with extremely dilute magnetic disorder in a layered superconductor in tuning superconducting robustness, and what role does band-structure modification play in each case?"
+  },
+  {
+    "q_idx": 13,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2508.00435v1",
+      "2412.13517v1",
+      "2510.12888v1"
+    ],
+    "question": "What distinguishes a disorder-driven route to finite zero-energy density of states from a hydrogenation-driven route to high critical temperature, and how do the underlying electronic-structure changes differ between the two superconducting materials?"
+  },
+  {
+    "q_idx": 14,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2508.00435v1",
+      "2412.13517v1",
+      "2510.12888v1"
+    ],
+    "question": "How do surface-specific stripe patterns in a kagome system compare with impurity-induced in-gap scattering in a layered superconductor when each reshapes low-energy quasiparticles, and what experimental observables separate correlation effects from disorder effects?"
+  },
+  {
+    "q_idx": 15,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2508.00435v1",
+      "2412.13517v1",
+      "2510.12888v1"
+    ],
+    "question": "Under what conditions does a structural modification promote superconductivity in one material class while magnetic disorder suppresses the gap in another, and how do the resulting mechanisms differ in their dependence on nesting, charge order, and electron-boson coupling?"
+  },
+  {
+    "q_idx": 16,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.05401v1",
+      "2601.18472v1",
+      "2411.12349v1"
+    ],
+    "question": "How do a topology-driven superconducting system and a charge-fluctuation-driven superconductor differ in the mechanism linking electronic structure to pairing, and what shared role do low-energy excitations play?"
+  },
+  {
+    "q_idx": 17,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.05401v1",
+      "2601.18472v1",
+      "2411.12349v1"
+    ],
+    "question": "Under what conditions does superconductivity coexist with a density-wave instability in a layered correlated oxide, versus appearing alongside nontrivial band topology in a quasi-two-dimensional semimetal, and how do the dominant organizing interactions differ?"
+  },
+  {
+    "q_idx": 18,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.05401v1",
+      "2601.18472v1",
+      "2411.12349v1"
+    ],
+    "question": "How does an anisotropic transport signature associated with a complex Fermi surface contrast with an incommensurate spin-order signature arising from orbital nesting, and what do each imply about the underlying electronic landscape?"
+  },
+  {
+    "q_idx": 19,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.05401v1",
+      "2601.18472v1",
+      "2411.12349v1"
+    ],
+    "question": "Compare a pairing mechanism enhanced by collective charge fluctuations with a regime where magnetic interactions first favor stripe order and only later permit superconductivity; what distinguishes the interaction hierarchy in each case?"
+  },
+  {
+    "q_idx": 20,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.05401v1",
+      "2601.18472v1",
+      "2411.12349v1"
+    ],
+    "question": "What contrasts emerge between a normal state characterized by topological band crossings and one characterized by density-wave susceptibility, and how do those different normal-state instabilities shape the superconducting outcome?"
+  },
+  {
+    "q_idx": 21,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.20066v2",
+      "2603.09063v1",
+      "2402.08534v1"
+    ],
+    "question": "How do a geometric light-trapping photovoltaic approach and a numerical charge-transport simulator differ in explaining efficiency gains, especially regarding infrared re-emission and carrier generation versus conservation-based transport dynamics?"
+  },
+  {
+    "q_idx": 22,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.20066v2",
+      "2603.09063v1",
+      "2402.08534v1"
+    ],
+    "question": "What contrasts emerge between a scalable thin-film materials strategy and a geometric cell-illumination strategy in the source of performance improvement, when one emphasizes wafer-scale carrier lifetime and the other emphasizes enhanced quantum efficiency?"
+  },
+  {
+    "q_idx": 23,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.20066v2",
+      "2603.09063v1",
+      "2402.08534v1"
+    ],
+    "question": "How does a theory-driven explanation for efficiency above unity compare with a structure-preserving transport model and a scalable materials synthesis route in accounting for photovoltaic performance limits and their physical origins?"
+  },
+  {
+    "q_idx": 24,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.20066v2",
+      "2603.09063v1",
+      "2402.08534v1"
+    ],
+    "question": "Under what conditions does a photovoltaic gain arise from trapped emitted photons in a geometric configuration, versus from improved material quality and lifetime in a layered semiconductor film, and how do the mechanisms differ?"
+  },
+  {
+    "q_idx": 25,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.20066v2",
+      "2603.09063v1",
+      "2402.08534v1"
+    ],
+    "question": "Compare the assumptions behind an anomalous efficiency mechanism based on photon recycling with the assumptions behind transient drift-diffusion simulation and wafer-scale layered-film growth, especially in how each treats charge generation, transport, and device scalability."
+  },
+  {
+    "q_idx": 26,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.27577v2",
+      "2407.04814v2",
+      "2511.17151v1"
+    ],
+    "question": "How do the classical separation picture with forward and backward photocurrent components and the multi-mode transport picture differ in explaining current cancellation versus hysteresis under forward bias and external driving?"
+  },
+  {
+    "q_idx": 27,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.27577v2",
+      "2407.04814v2",
+      "2511.17151v1"
+    ],
+    "question": "Under what conditions does a built-in-potential-dependent photocurrent cancellation contrast with a memory-inclusive current–voltage response in determining whether a device shows suppressed output or pronounced hysteresis?"
+  },
+  {
+    "q_idx": 28,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.27577v2",
+      "2407.04814v2",
+      "2511.17151v1"
+    ],
+    "question": "What distinguishes the role of boundary-condition refinement in predicting photocurrent cancellation from the role of drift, diffusion, displacement, and memory terms in linking current–voltage behavior to apparent capacitive or inductive signatures?"
+  },
+  {
+    "q_idx": 29,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.27577v2",
+      "2407.04814v2",
+      "2511.17151v1"
+    ],
+    "question": "How do an absorption-and-transport optimization strategy for quantum-dot superlattices and a boundary-condition-based photocurrent theory differ in identifying the dominant limit on solar-cell performance, generation loss versus current cancellation?"
+  },
+  {
+    "q_idx": 30,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2510.27577v2",
+      "2407.04814v2",
+      "2511.17151v1"
+    ],
+    "question": "Compare the assumptions behind a microscopic multi-mode characterization of non-ideal electrical response with the assumptions behind a multiscale band-structure-plus-transport efficiency model, and explain how each treats external bias and device limitations differently."
+  },
+  {
+    "q_idx": 31,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.15439v2",
+      "2402.03020v1",
+      "2512.21490v1"
+    ],
+    "question": "How do nearby-interface effects in solid heterostructures differ from environment-dependent transport in dense fluids when thermal conductivity is altered by surrounding phases rather than by intrinsic material properties?"
+  },
+  {
+    "q_idx": 32,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.15439v2",
+      "2402.03020v1",
+      "2512.21490v1"
+    ],
+    "question": "Under what conditions does a phonon-filtering interface mechanism change boundary conductance, and how does that contrast with a vibrational transport picture that remains accurate only within a restricted density domain for simple liquids?"
+  },
+  {
+    "q_idx": 33,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.15439v2",
+      "2402.03020v1",
+      "2512.21490v1"
+    ],
+    "question": "How does the suppression of heat transport in chemically heterogeneous two-dimensional materials differ from the conductivity enhancement caused by adjacent materials in layered solids, in terms of structural origin and scale of thermal response?"
+  },
+  {
+    "q_idx": 34,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.15439v2",
+      "2402.03020v1",
+      "2512.21490v1"
+    ],
+    "question": "What distinguishes a phase-diagram-based scaling approach for liquid thermal conductivity from a neighbor-dependent interfacial mechanism in solids, especially regarding whether transport is predicted from bulk state variables or local structural proximity?"
+  },
+  {
+    "q_idx": 35,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2404.15439v2",
+      "2402.03020v1",
+      "2512.21490v1"
+    ],
+    "question": "How do defect- and chemistry-driven conductivity trends in reduced two-dimensional materials contrast with interface-induced conductivity changes in nanoscale solids, particularly in whether disorder lowers transport while neighboring layers raise it?"
+  },
+  {
+    "q_idx": 36,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.13601v1",
+      "2410.01311v1",
+      "2411.01255v1"
+    ],
+    "question": "How do ideal interfacial thermal conductance limits in structurally ordered layered junctions differ from conductivity minima in interface-rich disordered superlattices, and what role do stacking sequence or interface density play in each case?"
+  },
+  {
+    "q_idx": 37,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.13601v1",
+      "2410.01311v1",
+      "2411.01255v1"
+    ],
+    "question": "What distinguishes the mechanism of out-of-plane phonon energy transmission in energy-favorable stacking sequences from the coherence-based transport contribution tied to lagged structural self-similarity in disordered layered sequences?"
+  },
+  {
+    "q_idx": 38,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.13601v1",
+      "2410.01311v1",
+      "2411.01255v1"
+    ],
+    "question": "How do simulations of heat flow in large-scale heterointerfaces compare with studies of thermal conductivity in superlattices when using data-driven potentials, especially regarding the structural features that control transport?"
+  },
+  {
+    "q_idx": 39,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.13601v1",
+      "2410.01311v1",
+      "2411.01255v1"
+    ],
+    "question": "Under what conditions does a many-body heat-current formulation alter conductivity estimates relative to conventional molecular-dynamics treatment, and how does that contrast with studies where thermal trends are attributed mainly to interface arrangement or coherence?"
+  },
+  {
+    "q_idx": 40,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.13601v1",
+      "2410.01311v1",
+      "2411.01255v1"
+    ],
+    "question": "How do the reported thermal-transport hierarchies differ between atomically matched heterointerfaces and chemically disordered layered systems, and what contrasting microscopic explanations are given for the observed nonmonotonic or sequence-dependent behavior?"
+  },
+  {
+    "q_idx": 41,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2509.11557v1",
+      "2510.11721v1",
+      "2603.14728v1"
+    ],
+    "question": "How do direct magnetic-and-electrical measurements on the same crystal differ from parameter-inference pipelines in establishing superconducting behavior, especially when sample inhomogeneity and low signal-to-noise data are both present?"
+  },
+  {
+    "q_idx": 42,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2509.11557v1",
+      "2510.11721v1",
+      "2603.14728v1"
+    ],
+    "question": "Under what conditions does near-surface metal coverage suppress optical readout and charge-state stability in diamond defects, while a data-driven analysis pipeline preserves reliable extraction of physical parameters from weak spectra?"
+  },
+  {
+    "q_idx": 43,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2509.11557v1",
+      "2510.11721v1",
+      "2603.14728v1"
+    ],
+    "question": "Compare the role of spatially resolved magnetic mapping in identifying superconducting regions with the role of automated spectral fitting in extracting field signatures; how do their strengths differ when measurements are noisy or spatially nonuniform?"
+  },
+  {
+    "q_idx": 44,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2509.11557v1",
+      "2510.11721v1",
+      "2603.14728v1"
+    ],
+    "question": "What distinguishes an experimental strategy that confirms a macroscopic superconducting response from an analysis strategy that accelerates resonance interpretation, and how do their validation criteria differ when applied to weak-signal quantum measurements?"
+  },
+  {
+    "q_idx": 45,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2509.11557v1",
+      "2510.11721v1",
+      "2603.14728v1"
+    ],
+    "question": "How do defect-sensing setups near a metallic overlayer differ from sensing setups used in superconducting imaging in terms of coherence preservation, measurement robustness, and the ability to recover physical signatures from degraded signals?"
+  },
+  {
+    "q_idx": 46,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.03608v2",
+      "2509.05204v2",
+      "2508.13112v3"
+    ],
+    "question": "How do temperature-dependent photoluminescence shifts in magnetic-field sensing differ from laser-threshold readout in how they trade sensitivity against dynamic range and contrast?"
+  },
+  {
+    "q_idx": 47,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.03608v2",
+      "2509.05204v2",
+      "2508.13112v3"
+    ],
+    "question": "What distinguishes thermal-expansion and electron-phonon driven feature shifts from beam-induced charge-state effects in determining which magnetic-field-dependent signals remain reliable under changing experimental conditions?"
+  },
+  {
+    "q_idx": 48,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.03608v2",
+      "2509.05204v2",
+      "2508.13112v3"
+    ],
+    "question": "How do cross-relaxation signatures in spin ensembles contrast with free-electron coupling signatures in solid-state spins when identifying the dominant interaction behind relaxation-based sensing signals?"
+  },
+  {
+    "q_idx": 49,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.03608v2",
+      "2509.05204v2",
+      "2508.13112v3"
+    ],
+    "question": "Under what conditions does a temperature-robust optical feature set favor calibration of magnetic sensors, while an electron-beam-exposed spin system requires operating limits to preserve readout contrast?"
+  },
+  {
+    "q_idx": 50,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.03608v2",
+      "2509.05204v2",
+      "2508.13112v3"
+    ],
+    "question": "Compare the role of field-dependent optical features for microwave-free sensing with the role of relaxation under particle-beam exposure for metrology: which observables support sensing, and which limit performance?"
+  },
+  {
+    "q_idx": 51,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01339v1",
+      "2409.08617v1",
+      "2602.03780v1"
+    ],
+    "question": "How do substrate-induced interference effects and strain-driven changes differ in their contributions to second-harmonic output from monolayer transition-metal dichalcogenides, and what contrast does that create with stacking-dependent signal cancellation in bilayers?"
+  },
+  {
+    "q_idx": 52,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01339v1",
+      "2409.08617v1",
+      "2602.03780v1"
+    ],
+    "question": "What distinguishes optical enhancement through external substrate conditions from optical suppression through bilayer stacking order when using second-harmonic response to read out structural state in layered transition-metal dichalcogenides?"
+  },
+  {
+    "q_idx": 53,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01339v1",
+      "2409.08617v1",
+      "2602.03780v1"
+    ],
+    "question": "How do strain-tuned nonlinear susceptibility and polytype-dependent upconversion luminescence differ as structural probes, particularly in whether intensity increases with deformation or separates otherwise indistinguishable stacking configurations?"
+  },
+  {
+    "q_idx": 54,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01339v1",
+      "2409.08617v1",
+      "2602.03780v1"
+    ],
+    "question": "Under what structural conditions does second-harmonic emission become amplified versus vanish entirely, and how does that contrast with the case where upconversion emission reveals differences even when second-harmonic readout fails?"
+  },
+  {
+    "q_idx": 55,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01339v1",
+      "2409.08617v1",
+      "2602.03780v1"
+    ],
+    "question": "What contrasts emerge between substrate engineering of nonlinear response and stacking-order engineering of optical selection rules in layered semiconductors, especially in the mechanisms that raise signal strength versus encode hidden polytype information?"
+  },
+  {
+    "q_idx": 56,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2501.10575v2",
+      "2501.03955v1",
+      "2405.12859v1"
+    ],
+    "question": "How do tensor-aware nonlinear interactions in layered photonic structures differ from scalar treatments in producing frequency conversion, and how does that contrast with structure-controlled nonlinear behavior in wafer-scale layered materials?"
+  },
+  {
+    "q_idx": 57,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2501.10575v2",
+      "2501.03955v1",
+      "2405.12859v1"
+    ],
+    "question": "Under what conditions does symmetry breaking arise from field-vector alignment in an integrated optical waveguide, versus from crystal-phase switching induced by defects and irradiation in a layered semiconductor?"
+  },
+  {
+    "q_idx": 58,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2501.10575v2",
+      "2501.03955v1",
+      "2405.12859v1"
+    ],
+    "question": "What distinguishes enhancement of second-order optical response through full electromagnetic mode engineering from enhancement through polymorph-dependent material stacking, in terms of the dominant mechanism controlling nonlinear output?"
+  },
+  {
+    "q_idx": 59,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2501.10575v2",
+      "2501.03955v1",
+      "2405.12859v1"
+    ],
+    "question": "How do reversible structural phase changes in a two-dimensional crystal compare with engineered heterostructure assembly in enabling tunable optical nonlinearity, and what role does defect formation play relative to layer selection?"
+  },
+  {
+    "q_idx": 60,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2501.10575v2",
+      "2501.03955v1",
+      "2405.12859v1"
+    ],
+    "question": "Compare the origin of nonlinear optical response in a single-monolayer-integrated waveguide with the origin in epitaxial multilayer artificial materials: how do tensorial field effects differ from polymorph-driven property changes?"
+  },
+  {
+    "q_idx": 61,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.22300v1",
+      "2404.15543v1",
+      "2601.22802v1"
+    ],
+    "question": "How do anisotropic bond-dependent interactions in a honeycomb cobaltate differ from isotropic exchange plus weak symmetry-breaking terms in layered chromium halides in producing noncollinear order and excitation spectra?"
+  },
+  {
+    "q_idx": 62,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.22300v1",
+      "2404.15543v1",
+      "2601.22802v1"
+    ],
+    "question": "What distinguishes disorder tied to an average incommensurate propagation vector in a frustrated honeycomb magnet from fluctuation-driven long-range spin transport in a hyperkagome magnet, and how do the resulting dynamical signatures contrast?"
+  },
+  {
+    "q_idx": 63,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.22300v1",
+      "2404.15543v1",
+      "2601.22802v1"
+    ],
+    "question": "Under what conditions does a collinear but intrinsically disordered ground state favor a magnetization plateau, while a layered halide system favors hysteresis and spin-texture formation under field or electric perturbation?"
+  },
+  {
+    "q_idx": 64,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.22300v1",
+      "2404.15543v1",
+      "2601.22802v1"
+    ],
+    "question": "How do correlated spin fluctuations without conventional magnons in a frustrated transport channel contrast with spin-wave excitations in a bond-anisotropic honeycomb magnet, and what does each imply for low-energy dynamics?"
+  },
+  {
+    "q_idx": 65,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.22300v1",
+      "2404.15543v1",
+      "2601.22802v1"
+    ],
+    "question": "What contrasts emerge between a spin model requiring bond-dependent anisotropy to match experimental observables and a simulation framework emphasizing exchange, anisotropy, and chiral perturbations to control magnetic textures and transition temperatures?"
+  },
+  {
+    "q_idx": 66,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.22802v1",
+      "2401.14358v4",
+      "2509.07173v1"
+    ],
+    "question": "How do the long-distance transport regime in a frustrated insulator and the collective spin-wave regime in magnetized interacting Dirac fermions differ in their origin, dispersion, and lifetime?"
+  },
+  {
+    "q_idx": 67,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.22802v1",
+      "2401.14358v4",
+      "2509.07173v1"
+    ],
+    "question": "What distinguishes a transport channel governed by strong spin fluctuations and absent conventional magnons from an ordered chain where dispersive spin waves and additional dispersionless bands coexist?"
+  },
+  {
+    "q_idx": 68,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.22802v1",
+      "2401.14358v4",
+      "2509.07173v1"
+    ],
+    "question": "Under what conditions does frustration-enabled angular-momentum transport contrast with chirality-driven long-range order in selecting the dominant magnetic response and the observable excitation spectrum?"
+  },
+  {
+    "q_idx": 69,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.22802v1",
+      "2401.14358v4",
+      "2509.07173v1"
+    ],
+    "question": "How do an anomalous state tied to correlated director-like behavior and a chiral ordered state driven by anisotropy modulation differ in the mechanism that produces long-range magnetic organization?"
+  },
+  {
+    "q_idx": 70,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2601.22802v1",
+      "2401.14358v4",
+      "2509.07173v1"
+    ],
+    "question": "Compare the signatures of interaction-dominated collective modes in correlated Dirac fermions with the spin excitations reported in the ordered chain and the frustrated magnet, especially regarding dispersion, damping, and experimental detectability."
+  },
+  {
+    "q_idx": 71,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.07926v1",
+      "2508.13862v1",
+      "2403.20138v1"
+    ],
+    "question": "How do cation-controlled tilt pathways in mixed-halide perovskites differ from pressure-driven ordering transitions in the fluoride salt when phase changes are governed by distinct lattice instabilities and disorder modes?"
+  },
+  {
+    "q_idx": 72,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.07926v1",
+      "2508.13862v1",
+      "2403.20138v1"
+    ],
+    "question": "What distinguishes vacancy-enhanced ion transport in the sodium conductor from fluorine-orientation-limited stabilization in the fluoride salt when both systems show phase stability linked to defect or disorder populations?"
+  },
+  {
+    "q_idx": 73,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.07926v1",
+      "2508.13862v1",
+      "2403.20138v1"
+    ],
+    "question": "Under what conditions does compositional segregation in mixed-halide perovskites hinder uniform transformation, whereas cooperative molecular rotations in the fluoride salt promote a complete transition to an ordered phase?"
+  },
+  {
+    "q_idx": 74,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.07926v1",
+      "2508.13862v1",
+      "2403.20138v1"
+    ],
+    "question": "How do anion-disorder effects in the halide perovskite family compare with orientational disorder in the fluoride salt in controlling whether thermal fluctuations stabilize or obstruct a high-symmetry phase?"
+  },
+  {
+    "q_idx": 75,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2507.07926v1",
+      "2508.13862v1",
+      "2403.20138v1"
+    ],
+    "question": "What contrasts emerge between cation-dependent structural rearrangements in mixed-halide perovskites and vacancy-mediated symmetry deviations in the sodium conductor when local microscopic disorder reshapes macroscopic phase behavior?"
+  },
+  {
+    "q_idx": 76,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2412.17004v1",
+      "2506.21248v1",
+      "2507.07926v1"
+    ],
+    "question": "How do microstructure-controlled disorder and phase change in metal films differ from composition-controlled tilt rearrangements in layered crystals in determining whether ultrafast heating produces localized melting or coordinated structural transformation?"
+  },
+  {
+    "q_idx": 77,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2412.17004v1",
+      "2506.21248v1",
+      "2507.07926v1"
+    ],
+    "question": "What distinguishes strain-triggered reversibility in one crystalline family from temperature- and pressure-driven polymorphic switching in another when comparing the structural signatures and stability criteria governing phase transitions?"
+  },
+  {
+    "q_idx": 78,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2412.17004v1",
+      "2506.21248v1",
+      "2507.07926v1"
+    ],
+    "question": "How do orientation and grain topology in thin films contrast with cation identity and halide segregation in ionic crystals in shaping the pathway, extent, and reversibility of lattice reorganization under external perturbation?"
+  },
+  {
+    "q_idx": 79,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2412.17004v1",
+      "2506.21248v1",
+      "2507.07926v1"
+    ],
+    "question": "Under what conditions does a local defect- and boundary-sensitive mechanism dominate structural evolution in metallic films, while a collective lattice-mode mechanism dominates in layered or perovskite crystals, and how do the observable phase outcomes differ?"
+  },
+  {
+    "q_idx": 80,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2412.17004v1",
+      "2506.21248v1",
+      "2507.07926v1"
+    ],
+    "question": "How do the factors controlling phase stability in a metal film under rapid laser loading compare with those controlling equilibrium phase diagrams in layered and perovskite materials, particularly in terms of disorder growth, competing polymorphs, and transformation barriers?"
+  },
+  {
+    "q_idx": 81,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.22791v2",
+      "2507.16167v1",
+      "2509.10783v2"
+    ],
+    "question": "How do light-induced suppression of quantum fluctuations and domain-wall-mediated polarization reversal differ in producing long-lived polar order, and what role does each mechanism assign to metastability versus residual wall networks?"
+  },
+  {
+    "q_idx": 82,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.22791v2",
+      "2507.16167v1",
+      "2509.10783v2"
+    ],
+    "question": "Compare the route to ferroelectric suppression in a quantum paraelectric with the route to suppressed observable polarization in a wide-band-gap ferroelectric: how do fluctuation quenching and domain-wall topology differ in limiting macroscopic order?"
+  },
+  {
+    "q_idx": 83,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.22791v2",
+      "2507.16167v1",
+      "2509.10783v2"
+    ],
+    "question": "What distinguishes symmetry-imposed vibrational modulation in a chiral dipole texture from the lattice-controlled stabilization of a non-equilibrium polar state, especially in how each links topology or fluctuations to phonon behavior?"
+  },
+  {
+    "q_idx": 84,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.22791v2",
+      "2507.16167v1",
+      "2509.10783v2"
+    ],
+    "question": "Under what conditions does an externally driven non-equilibrium transition favor direct ordering, while an internal wall-structure mechanism favors blocked switching, and how do the resulting observable signatures differ?"
+  },
+  {
+    "q_idx": 85,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.22791v2",
+      "2507.16167v1",
+      "2509.10783v2"
+    ],
+    "question": "How do topological defects in a polar vortex lattice and topologically forbidden domain-wall propagation in a layered ferroelectric differ in their impact on local polarization reversal and spectral response?"
+  },
+  {
+    "q_idx": 86,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.10783v2",
+      "2505.22791v2",
+      "2512.20424v1"
+    ],
+    "question": "How do topological dipole textures and nonequilibrium fluctuation suppression differ in producing ferroelectric order, and what contrasts arise between spatially patterned vibrational asymmetry and metastable free-energy reshaping?"
+  },
+  {
+    "q_idx": 87,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.10783v2",
+      "2505.22791v2",
+      "2512.20424v1"
+    ],
+    "question": "What distinguishes vibration changes induced by a chiral topological lattice from anharmonic free-energy corrections in structure prediction, especially in how each approach treats symmetry breaking and phase stability near displacive transitions?"
+  },
+  {
+    "q_idx": 88,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.10783v2",
+      "2505.22791v2",
+      "2512.20424v1"
+    ],
+    "question": "Under what conditions does an equilibrium anharmonic framework favor accurate phase stability over a light-driven route that suppresses fluctuations, and how do the resulting vibrational signatures differ?"
+  },
+  {
+    "q_idx": 89,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.10783v2",
+      "2505.22791v2",
+      "2512.20424v1"
+    ],
+    "question": "Compare the role of local topological defects in restoring trivial lattice modes with the role of quantum-fluctuation quenching in stabilizing a ferroelectric minimum; how do the mechanisms diverge in controlling lattice dynamics?"
+  },
+  {
+    "q_idx": 90,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2509.10783v2",
+      "2505.22791v2",
+      "2512.20424v1"
+    ],
+    "question": "How do spatially resolved phonon modulations in a polar vortex lattice contrast with iterative anharmonic sampling for crystal prediction in capturing vibrational behavior, and what distinct observables do they emphasize?"
+  },
+  {
+    "q_idx": 91,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2408.16998v1",
+      "2602.22706v1",
+      "2502.13601v1"
+    ],
+    "question": "How do oxidation-induced surface functionalization of graphene and structural rearrangement among carbon allotropes differ in tuning thermal transport, one by strengthening water coupling and the other by altering intrinsic anisotropy?"
+  },
+  {
+    "q_idx": 92,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2408.16998v1",
+      "2602.22706v1",
+      "2502.13601v1"
+    ],
+    "question": "What distinguishes the mechanism by which dispersed basal-plane functional groups accelerate heat dissipation into water from the mechanism by which energy-favorable stacking sequences enhance out-of-plane heat flow in layered heterostructures?"
+  },
+  {
+    "q_idx": 93,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2408.16998v1",
+      "2602.22706v1",
+      "2502.13601v1"
+    ],
+    "question": "Under what conditions does interface engineering through chemical oxidation outperform purely structural optimization, and when does topology-driven hybridization control the dominant thermal response instead?"
+  },
+  {
+    "q_idx": 94,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2408.16998v1",
+      "2602.22706v1",
+      "2502.13601v1"
+    ],
+    "question": "How do a chemically modified two-dimensional surface and an idealized van der Waals interface compare in controlling interfacial thermal conductance, especially regarding external coupling to water versus phonon transmission between solids?"
+  },
+  {
+    "q_idx": 95,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2408.16998v1",
+      "2602.22706v1",
+      "2502.13601v1"
+    ],
+    "question": "What contrasts emerge between disordering or functionalizing a graphene surface to raise heat transfer and searching carbon-network topology to obtain extreme thermal anisotropy, ultralow shear stiffness, or unusual mechanical responses?"
+  },
+  {
+    "q_idx": 96,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2502.13601v1",
+      "2410.08468v1"
+    ],
+    "question": "How do ideal semiconductor heterointerfaces differ from transition-layered heterostructures in the mechanisms that maximize interfacial thermal conductance, especially regarding acoustic matching versus compositional tuning and phonon scattering?"
+  },
+  {
+    "q_idx": 97,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2502.13601v1",
+      "2410.08468v1"
+    ],
+    "question": "What distinguishes the role of localized interface modes and extended phonon modes in one heterointerface from the stacking-sequence-dependent out-of-plane energy transmission seen in layered van der Waals structures?"
+  },
+  {
+    "q_idx": 98,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2502.13601v1",
+      "2410.08468v1"
+    ],
+    "question": "Under what conditions does atomic mixing suppress thermal transport in a highly matched interface, while compositional grading enhances conductance in a mismatched interface, and what contrasts explain the opposite outcomes?"
+  },
+  {
+    "q_idx": 99,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2502.13601v1",
+      "2410.08468v1"
+    ],
+    "question": "How do interface designs that rely on structural continuity compare with those that rely on intermediate alloy layers in controlling phonon energy redistribution and the resulting thermal resistance?"
+  },
+  {
+    "q_idx": 100,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2502.13601v1",
+      "2410.08468v1"
+    ],
+    "question": "What separates the conductance hierarchy driven by stacking order in layered materials from the conductance changes driven by dopant fraction and transition-layer thickness in semiconductor junctions?"
+  },
+  {
+    "q_idx": 101,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2401.02512v3",
+      "2508.00566v2",
+      "2409.15424v2"
+    ],
+    "question": "How do the impurity-induced bound states in a superconducting antiferromagnetic heterostructure differ from the pairing mechanism in a doped antiferromagnet in whether localization arises from suppressed superconductivity or from phase frustration in the spin-charge sector?"
+  },
+  {
+    "q_idx": 102,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2401.02512v3",
+      "2508.00566v2",
+      "2409.15424v2"
+    ],
+    "question": "What distinguishes triplet correlations generated by antiferromagnetic ordering in a heterostructure from the pair density wave in a doped antiferromagnet in terms of their spatial structure, and how does each depend on magnetic order?"
+  },
+  {
+    "q_idx": 103,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2401.02512v3",
+      "2508.00566v2",
+      "2409.15424v2"
+    ],
+    "question": "Under what conditions do antiferromagnetic backgrounds promote spin-split bound states around nonmagnetic impurities, while a different antiferromagnetic setting produces tightly paired holes that erase quantum frustration?"
+  },
+  {
+    "q_idx": 104,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2401.02512v3",
+      "2508.00566v2",
+      "2409.15424v2"
+    ],
+    "question": "How do checkerboard-like triplet correlations in a superconducting antiferromagnet compare with impurity-induced oscillatory bound-state patterns in their origin, and what role does sublattice or ordering pattern play in each?"
+  },
+  {
+    "q_idx": 105,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2401.02512v3",
+      "2508.00566v2",
+      "2409.15424v2"
+    ],
+    "question": "What contrasts emerge between proximity-induced superconducting correlations in an antiferromagnetic heterostructure and interaction-driven pairing in a bosonic antiferromagnet regarding the mechanism that produces pairing and the signatures that reveal it?"
+  },
+  {
+    "q_idx": 106,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.13534v1",
+      "2404.19410v1",
+      "2409.15424v2"
+    ],
+    "question": "How do next-nearest-neighbor hopping effects in low-dimensional correlated electrons differ from interfacial orbital-order suppression of exchange in setting antiferromagnetism, ferromagnetism, and superconducting tendencies?"
+  },
+  {
+    "q_idx": 107,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.13534v1",
+      "2404.19410v1",
+      "2409.15424v2"
+    ],
+    "question": "What distinguishes pairing driven by quantum phase frustration in doped antiferromagnets from superconducting tendencies associated with modified hopping in correlated lattices, especially regarding the role of spin-charge interference versus band-structure competition?"
+  },
+  {
+    "q_idx": 108,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.13534v1",
+      "2404.19410v1",
+      "2409.15424v2"
+    ],
+    "question": "Under what conditions does antiferromagnetic order coexist with pair-density-wave formation in a doped insulating regime, while a separate layered oxide setting exhibits weakened exchange and altermagnetic orbital order instead of enhanced pairing?"
+  },
+  {
+    "q_idx": 109,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.13534v1",
+      "2404.19410v1",
+      "2409.15424v2"
+    ],
+    "question": "How do a hidden many-body phase mechanism that favors tightly bound holes and a hopping-induced phase competition that reshapes magnetic and superconducting phases differ in explaining emergent order in doped correlated systems?"
+  },
+  {
+    "q_idx": 110,
+    "combo_id": "afm__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2511.13534v1",
+      "2404.19410v1",
+      "2409.15424v2"
+    ],
+    "question": "Compare the signatures of antiferromagnetic order coupled to orbital order at an interface with the phase competition induced by longer-range hopping in correlated lattices, and explain how each alters the prospects for superconductivity."
+  },
+  {
+    "q_idx": 111,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2405.02519v1",
+      "2411.18315v3",
+      "2602.23726v1"
+    ],
+    "question": "How do a frozen-phonon screening strategy and a strong-coupling anisotropic analysis differ in identifying superconductors, especially regarding computational cost, coupling strength, and sensitivity to multiband gap structure?"
+  },
+  {
+    "q_idx": 112,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2405.02519v1",
+      "2411.18315v3",
+      "2602.23726v1"
+    ],
+    "question": "Under what conditions does a high-throughput vibrational screening approach favor rapid discovery, while an experimentally anchored alloy study emphasizes disorder-driven suppression of transition temperature and gap anisotropy?"
+  },
+  {
+    "q_idx": 113,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2405.02519v1",
+      "2411.18315v3",
+      "2602.23726v1"
+    ],
+    "question": "What distinguishes the role of phonon-mediated coupling estimation in large-unit-cell screening from the role of symmetry-based order-parameter analysis in a low-temperature multiphase superconductor?"
+  },
+  {
+    "q_idx": 114,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2405.02519v1",
+      "2411.18315v3",
+      "2602.23726v1"
+    ],
+    "question": "How do a computationally inexpensive band-structure-based screening method and a disorder-sensitive alloy investigation contrast in their treatment of electron scattering, critical temperature, and superconducting gap multiplicity?"
+  },
+  {
+    "q_idx": 115,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2405.02519v1",
+      "2411.18315v3",
+      "2602.23726v1"
+    ],
+    "question": "Compare the assumptions behind a screening framework for conventional superconductors with the empirical claim that strong coupling and chemical disorder produce an overlapped three-gap-like state with reduced transition temperature."
+  },
+  {
+    "q_idx": 116,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.12052v5",
+      "2603.05123v1",
+      "2510.12888v1"
+    ],
+    "question": "How do first-principles superconductivity studies that predict transition temperatures contrast with first-principles treatments that also resolve coherence length and magnetic penetration depth in the balance between pairing strength and phase stiffness?"
+  },
+  {
+    "q_idx": 117,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.12052v5",
+      "2603.05123v1",
+      "2510.12888v1"
+    ],
+    "question": "What distinguishes superconducting candidates with functionalized layered electronic structures from a correlated kagome metal when comparing the origin of enhanced electron-boson coupling and the role of flat-band-derived correlations?"
+  },
+  {
+    "q_idx": 118,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.12052v5",
+      "2603.05123v1",
+      "2510.12888v1"
+    ],
+    "question": "How do calculations focused on strain-tunable transition temperatures differ from calculations that construct an empirical scaling plot from fundamental length scales in their treatment of superconducting performance limits?"
+  },
+  {
+    "q_idx": 119,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.12052v5",
+      "2603.05123v1",
+      "2510.12888v1"
+    ],
+    "question": "Under what contrast between modified band-structure superconductors and a surface-ordered kagome system do electron-phonon coupling changes versus Coulomb-and-Hund-driven correlations dominate the low-energy electronic response?"
+  },
+  {
+    "q_idx": 120,
+    "combo_id": "dft__x__superconductors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2409.12052v5",
+      "2603.05123v1",
+      "2510.12888v1"
+    ],
+    "question": "How do a predictive framework for superconducting length scales and an atomic-scale surface study differ in the observables they use to characterize superconductivity-related order, namely microscopic length scales versus stripe patterns and spectral signatures?"
+  },
+  {
+    "q_idx": 121,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2504.20760v1",
+      "2412.13694v1",
+      "2507.20054v1"
+    ],
+    "question": "How do the flexible tandem device and the low-mobility organic device differ in the dominant factor limiting fill factor, with residual interfacial stress and phase homogeneity versus transport resistance and charge-collection loss?"
+  },
+  {
+    "q_idx": 122,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2504.20760v1",
+      "2412.13694v1",
+      "2507.20054v1"
+    ],
+    "question": "What distinguishes the role of carrier transport under strong field in the valley photovoltaic device from charge transfer across textured facets in the flexible tandem device when each architecture seeks high efficiency despite severe current-voltage losses?"
+  },
+  {
+    "q_idx": 123,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2504.20760v1",
+      "2412.13694v1",
+      "2507.20054v1"
+    ],
+    "question": "Compare the conditions under which improving internal carrier separation helps the flexible tandem device and the valley photovoltaic device, versus the condition where reducing transport resistance governs performance in the organic device."
+  },
+  {
+    "q_idx": 124,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2504.20760v1",
+      "2412.13694v1",
+      "2507.20054v1"
+    ],
+    "question": "How do a structural strategy that releases residual stress at a heterointerface and a transport-resistance framework that quantifies voltage- and intensity-dependent collection loss differ in explaining why fill factor remains below record efficiency?"
+  },
+  {
+    "q_idx": 125,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2504.20760v1",
+      "2412.13694v1",
+      "2507.20054v1"
+    ],
+    "question": "Under what device conditions does enhancing phase homogeneity improve both mechanical stability and efficiency in the flexible tandem cell, whereas increasing built-in electric field fails to raise efficiency in the valley photovoltaic device?"
+  },
+  {
+    "q_idx": 126,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.16850v1",
+      "2408.12374v1",
+      "2404.12191v1"
+    ],
+    "question": "How do a lead-free inorganic absorber optimized by layer thickness and electron affinity differ from a two-dimensional junction that uses intrinsic dipole-driven carrier separation in the mechanisms used to raise solar-cell efficiency?"
+  },
+  {
+    "q_idx": 127,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.16850v1",
+      "2408.12374v1",
+      "2404.12191v1"
+    ],
+    "question": "What distinguishes the role of absorber-parameter tuning in maximizing voltage and current from the role of intrinsic band alignment in promoting exciton dissociation, when both strategies target high photovoltaic efficiency?"
+  },
+  {
+    "q_idx": 128,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.16850v1",
+      "2408.12374v1",
+      "2404.12191v1"
+    ],
+    "question": "Under what conditions does performance optimization depend on adjusting material properties of the active layer, whereas another approach depends on built-in electric fields across a heterostructure, and how do the resulting transport pathways differ?"
+  },
+  {
+    "q_idx": 129,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.16850v1",
+      "2408.12374v1",
+      "2404.12191v1"
+    ],
+    "question": "How do an optical-simulation tool aimed at extracting generation and loss profiles and a device-physics study optimizing absorber conditions differ in the kinds of performance bottlenecks they identify for thin-film solar cells?"
+  },
+  {
+    "q_idx": 130,
+    "combo_id": "photovoltaics__x__solar_cells",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2502.16850v1",
+      "2408.12374v1",
+      "2404.12191v1"
+    ],
+    "question": "Compare the assumptions behind an optimization workflow that treats a complete device stack as tunable parameters with a structural design that relies on an intrinsic dipole; how do their routes to reducing recombination and boosting output diverge?"
+  },
+  {
+    "q_idx": 131,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.25037v1",
+      "2503.17954v1",
+      "2401.11427v2"
+    ],
+    "question": "How do kink-induced scattering in aligned polymer chains and force-noise-induced phonon scattering in machine-learned simulations differ in their impact on lattice thermal conductivity, especially regarding long-length scaling versus low-frequency suppression?"
+  },
+  {
+    "q_idx": 132,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.25037v1",
+      "2503.17954v1",
+      "2401.11427v2"
+    ],
+    "question": "Under what conditions does thermal conductivity become nonmonotonic in kinked polymer backbones, and how does that contrast with the emergence of multiple reversible conductivity states in ferroelectric thin films under electric-field control and tensile strain?"
+  },
+  {
+    "q_idx": 133,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.25037v1",
+      "2503.17954v1",
+      "2401.11427v2"
+    ],
+    "question": "What distinguishes a structural disorder mechanism that drives superdiffusive heat transport in aligned polymers from a perturbation-correction strategy that restores underestimated conductivity in crystalline solids by extrapolating away force errors?"
+  },
+  {
+    "q_idx": 134,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.25037v1",
+      "2503.17954v1",
+      "2401.11427v2"
+    ],
+    "question": "How do random kinks in polymer chains and random force errors in data-driven lattice dynamics differ in the phonon-scattering signatures they produce, and which length or frequency regimes are most affected in each case?"
+  },
+  {
+    "q_idx": 135,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2604.25037v1",
+      "2503.17954v1",
+      "2401.11427v2"
+    ],
+    "question": "Compare the assumptions behind treating thermal transport as kink-scattering-limited in aligned polymers with the assumptions behind correcting conductivity through injected Gaussian force noise, and identify what each approach reveals about transport limits."
+  },
+  {
+    "q_idx": 136,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2410.01311v1",
+      "2403.14130v1",
+      "2407.10435v1"
+    ],
+    "question": "How do coherent phonon effects in a structurally disordered layered system differ from interlayer-coupling-driven changes in two-dimensional stacks when explaining nonmonotonic thermal conductivity trends?"
+  },
+  {
+    "q_idx": 137,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2410.01311v1",
+      "2403.14130v1",
+      "2407.10435v1"
+    ],
+    "question": "Under what conditions does interface-density tuning produce a global minimum in thermal transport, and how does that contrast with coupling-strength tuning that separates in-plane from out-of-plane phonon contributions?"
+  },
+  {
+    "q_idx": 138,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2410.01311v1",
+      "2403.14130v1",
+      "2407.10435v1"
+    ],
+    "question": "What distinguishes lagged self-similarity as a mechanism for reduced conductivity from symmetry breaking by interlayer coupling as a mechanism for redistributing heat-carrying phonons?"
+  },
+  {
+    "q_idx": 139,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2410.01311v1",
+      "2403.14130v1",
+      "2407.10435v1"
+    ],
+    "question": "How do a frequency-resolved transport analysis and a structural-sequence-based coherence explanation differ in identifying which phonon components control conductivity suppression or enhancement?"
+  },
+  {
+    "q_idx": 140,
+    "combo_id": "md__x__thermal_cond",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2410.01311v1",
+      "2403.14130v1",
+      "2407.10435v1"
+    ],
+    "question": "Compare the thermal-transport signatures of disorder-induced coherence in lateral heterostructures with coupling-induced anisotropy in layered sandwiches: which phonon channels dominate the conductivity change in each case?"
+  },
+  {
+    "q_idx": 141,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2605.14697v1",
+      "2511.08632v2",
+      "2508.07874v1"
+    ],
+    "question": "How do a conversion-free telecom-band optical readout and a low-damage membrane transfer strategy differ in addressing NV-center integration with external devices while preserving spin-state information?"
+  },
+  {
+    "q_idx": 142,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2605.14697v1",
+      "2511.08632v2",
+      "2508.07874v1"
+    ],
+    "question": "What distinguishes infrared spin-state transcription through a singlet emission channel from surface-passivation-based confinement in how each approach improves optical access to shallow defect qubits?"
+  },
+  {
+    "q_idx": 143,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2605.14697v1",
+      "2511.08632v2",
+      "2508.07874v1"
+    ],
+    "question": "Under what conditions does preserving near-surface coherence depend more on minimizing fabrication damage than on modifying layer thickness and termination, and how do the two strategies affect optical performance differently?"
+  },
+  {
+    "q_idx": 144,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2605.14697v1",
+      "2511.08632v2",
+      "2508.07874v1"
+    ],
+    "question": "How do a telecom-wavelength readout pathway and a diamane-based depth-optimization strategy differ in their assumptions about where the best optical interface for NV centers should be engineered?"
+  },
+  {
+    "q_idx": 145,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2605.14697v1",
+      "2511.08632v2",
+      "2508.07874v1"
+    ],
+    "question": "Compare the role of photonic enhancement in nanostructured membranes with the role of spectral tuning in finite-layer diamane: how do these approaches target improved quantum sensing while relying on distinct physical mechanisms?"
+  },
+  {
+    "q_idx": 146,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2512.00952v1",
+      "2501.03620v1",
+      "2506.09058v2"
+    ],
+    "question": "How do charge equilibration driven by electron tunneling and pressure-induced spectral shifts differ in the physical quantities they probe, and what common sensing platform enables both measurements in diamond-based sensors?"
+  },
+  {
+    "q_idx": 147,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2512.00952v1",
+      "2501.03620v1",
+      "2506.09058v2"
+    ],
+    "question": "What distinguishes temperature-independent charge recovery governed by tunneling from stress-dependent optical readout under extreme pressure, and how do the reported observables reveal each mechanism?"
+  },
+  {
+    "q_idx": 148,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2512.00952v1",
+      "2501.03620v1",
+      "2506.09058v2"
+    ],
+    "question": "How do ensemble charge-state dynamics influenced by surrounding donor concentration contrast with single-molecule magnetic resonance goals in terms of spatial scale, and what limitation remains unresolved in the smaller-scale sensing approach?"
+  },
+  {
+    "q_idx": 149,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2512.00952v1",
+      "2501.03620v1",
+      "2506.09058v2"
+    ],
+    "question": "Under what conditions does a defect-based sensor prioritize monitoring charge-state stability rather than reconstructing nuclear-spin structure, and what distinct experimental constraints separate the two objectives?"
+  },
+  {
+    "q_idx": 150,
+    "combo_id": "color_centers__x__quantum_sensors",
+    "regime": "top",
+    "source_arxiv_ids": [
+      "2512.00952v1",
+      "2501.03620v1",
+      "2506.09058v2"
+    ],
+    "question": "Compare the role of environmental perturbations in charge equilibration, pressure mapping, and single-molecule spectroscopy: which effects alter recovery rates, which alter spectral fitting, and which limit spatial resolution?"
+  },
+  {
+    "q_idx": 151,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01854v1",
+      "2412.07640v1",
+      "2407.05908v1"
+    ],
+    "question": "How do layer-selective carrier localization and waveguide phase matching differ in enhancing nonlinear light conversion, and what distinct observable signatures separate symmetry breaking from propagation optimization?"
+  },
+  {
+    "q_idx": 152,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01854v1",
+      "2412.07640v1",
+      "2407.05908v1"
+    ],
+    "question": "Under what conditions does resonant enhancement in a charge-tuned layered semiconductor favor strong second-harmonic output, while a patterned multilayer photonic structure instead favors protected directional transport, and how do their mechanisms contrast?"
+  },
+  {
+    "q_idx": 153,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01854v1",
+      "2412.07640v1",
+      "2407.05908v1"
+    ],
+    "question": "What distinguishes carrier-density-driven quenching or enhancement of harmonic generation from geometry-driven band-gap opening in layered photonic lattices, and how do the required control variables differ?"
+  },
+  {
+    "q_idx": 154,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01854v1",
+      "2412.07640v1",
+      "2407.05908v1"
+    ],
+    "question": "How do exciton-polaron-induced inversion asymmetry and crystal-axis-directed nanofabrication represent contrasting routes to nonlinear optical control, and what experimental outcomes reveal their different roles?"
+  },
+  {
+    "q_idx": 155,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.01854v1",
+      "2412.07640v1",
+      "2407.05908v1"
+    ],
+    "question": "Compare the assumptions behind resonance-based harmonic amplification in a bilayer semiconductor with the assumptions behind birefringent phase matching in a waveguide, and explain how each approach sets the condition for efficient conversion."
+  },
+  {
+    "q_idx": 156,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.21238v2",
+      "2511.16758v1",
+      "2407.01339v1"
+    ],
+    "question": "How do hot-electron-driven symmetry breaking and doping-driven phase transition differ in the mechanism by which centrosymmetry is removed or restored in bilayer transition-metal dichalcogenides, and what optical signatures distinguish the two routes?"
+  },
+  {
+    "q_idx": 157,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.21238v2",
+      "2511.16758v1",
+      "2407.01339v1"
+    ],
+    "question": "What distinguishes an externally injected charge-accumulation mechanism from a composition-tuned structural transition in controlling second-harmonic response, especially regarding saturation behavior versus complete signal extinction?"
+  },
+  {
+    "q_idx": 158,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.21238v2",
+      "2511.16758v1",
+      "2407.01339v1"
+    ],
+    "question": "How do substrate-induced strain enhancement and symmetry-lowering through charge injection differ in their effects on second-order susceptibility, and which observable changes separate geometric amplification from intrinsic symmetry breaking?"
+  },
+  {
+    "q_idx": 159,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.21238v2",
+      "2511.16758v1",
+      "2407.01339v1"
+    ],
+    "question": "Under what conditions does a bilayer transition from strong second-harmonic generation to vanishing response, and how does that contrast with a separate bilayer system where second-harmonic generation saturates rather than disappears?"
+  },
+  {
+    "q_idx": 160,
+    "combo_id": "nonlinear_optics__x__tmds",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2503.21238v2",
+      "2511.16758v1",
+      "2407.01339v1"
+    ],
+    "question": "Compare the roles of biaxial strain and layer symmetry in modulating nonlinear optical output: how does strain alter susceptibility in one monolayer system, while symmetry changes dominate the bilayer behaviors reported in the other two studies?"
+  },
+  {
+    "q_idx": 161,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2411.08489v1",
+      "2512.16884v7",
+      "2401.14358v4"
+    ],
+    "question": "How do interaction-driven charge clustering and collective spin-wave formation differ in magnetized correlated systems, and what distinct spectral signatures separate bound carrier-rich liquid behavior from universal transverse mode dispersion?"
+  },
+  {
+    "q_idx": 162,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2411.08489v1",
+      "2512.16884v7",
+      "2401.14358v4"
+    ],
+    "question": "What contrasts emerge between phase ordering maintained by local synchronization and phase rigidity sustained by information transport, versus ordering driven by attraction between coupled charge and magnon excitations under magnetic field?"
+  },
+  {
+    "q_idx": 163,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2411.08489v1",
+      "2512.16884v7",
+      "2401.14358v4"
+    ],
+    "question": "Under what conditions does disorder-broadened collective reordering in an active ensemble favor finite-wavelength instability, while a correlated fermion system instead supports a long-lived universal excitation across momentum space?"
+  },
+  {
+    "q_idx": 164,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2411.08489v1",
+      "2512.16884v7",
+      "2401.14358v4"
+    ],
+    "question": "How do motile phase-slaved agents with slipping dynamics differ from strongly bound carrier-magnon complexes in the mechanism producing collective organization, and what observable signatures distinguish the two regimes?"
+  },
+  {
+    "q_idx": 165,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2411.08489v1",
+      "2512.16884v7",
+      "2401.14358v4"
+    ],
+    "question": "Compare a kinetic mechanism that generates high-temperature separation into carrier-rich regions with a fluctuation-based mechanism that produces a collective spin mode; how do their emergent structures and response functions differ?"
+  },
+  {
+    "q_idx": 166,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2603.04253v1",
+      "2412.19693v2",
+      "2603.08710v1"
+    ],
+    "question": "How do exchange-hierarchy-driven dimensional reduction and fluctuation-stabilized disordered phases differ in suppressing conventional long-range order in frustrated magnets?"
+  },
+  {
+    "q_idx": 167,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2603.04253v1",
+      "2412.19693v2",
+      "2603.08710v1"
+    ],
+    "question": "What distinguishes a field-independent collective power-law excitation spectrum from a field-evolving continuum in terms of low-energy magnetic response and the presence of coherent modes?"
+  },
+  {
+    "q_idx": 168,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2603.04253v1",
+      "2412.19693v2",
+      "2603.08710v1"
+    ],
+    "question": "Under what conditions does strong local constraint physics reorganize a frustrated lattice into quasi-one-dimensional correlations versus preserving a two-dimensional disordered regime with enhanced thermal and quantum fluctuations?"
+  },
+  {
+    "q_idx": 169,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2603.04253v1",
+      "2412.19693v2",
+      "2603.08710v1"
+    ],
+    "question": "How do emergent low-temperature excitations in a hierarchically coupled frustrated magnet contrast with pseudo-Goldstone and gapless sectors in a spin-supersolid phase when external fields are varied?"
+  },
+  {
+    "q_idx": 170,
+    "combo_id": "magnonics__x__monte_carlo",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2603.04253v1",
+      "2412.19693v2",
+      "2603.08710v1"
+    ],
+    "question": "What contrasts emerge between dimensional reduction caused by exchange hierarchy and nematic disorder stabilized by spin-orbital fluctuations in the mechanisms that prevent magnetic ordering?"
+  },
+  {
+    "q_idx": 171,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2506.20605v2",
+      "2508.06992v1",
+      "2401.13818v1"
+    ],
+    "question": "How do pressure-driven solid-solid transitions in elemental metals differ from confinement-driven phase changes in layered materials in their triggers, intermediate structures, and final structural outcomes?"
+  },
+  {
+    "q_idx": 172,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2506.20605v2",
+      "2508.06992v1",
+      "2401.13818v1"
+    ],
+    "question": "What distinguishes migration-induced ordering in a disordered oxide from temperature-activated phase transformation in a compressed metal in terms of atomic rearrangement pathways and coexistence of competing phases?"
+  },
+  {
+    "q_idx": 173,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2506.20605v2",
+      "2508.06992v1",
+      "2401.13818v1"
+    ],
+    "question": "How do confinement-enhanced crystallization and electrochemical phase transformation differ in the role of anisotropy versus cation migration when producing higher-order structures with improved transport or stability?"
+  },
+  {
+    "q_idx": 174,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2506.20605v2",
+      "2508.06992v1",
+      "2401.13818v1"
+    ],
+    "question": "Under what conditions does a phase transition proceed through a partially ordered intermediate in an oxide, while another system transforms through a symmetry-lowering orthorhombic state, and what observable signatures separate the two?"
+  },
+  {
+    "q_idx": 175,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2506.20605v2",
+      "2508.06992v1",
+      "2401.13818v1"
+    ],
+    "question": "Compare the mechanisms by which pressure and chemical cycling reorganize atomic lattices: how do they differ in driving ordering, channel formation, and the emergence of metastable phases?"
+  },
+  {
+    "q_idx": 176,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2604.24209v1",
+      "2410.08372v1",
+      "2506.22822v1"
+    ],
+    "question": "How do local defect–interface compatibility and global chemical ordering differ in governing whether structural transformations proceed through a pinned front versus a softened flow response under increasing size or driving force?"
+  },
+  {
+    "q_idx": 177,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2604.24209v1",
+      "2410.08372v1",
+      "2506.22822v1"
+    ],
+    "question": "Under what conditions does an interface-specific barrier dominate transformation kinetics in a layered material, while a pressure-driven route favors growth of a textured crystal with nanoscale grains and micrometer-scale domains?"
+  },
+  {
+    "q_idx": 178,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2604.24209v1",
+      "2410.08372v1",
+      "2506.22822v1"
+    ],
+    "question": "What distinguishes vacancy-assisted barrier reduction at select moving boundaries from compositional short-range order that suppresses a size-driven strengthening-to-softening transition in nanocrystalline materials?"
+  },
+  {
+    "q_idx": 179,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2604.24209v1",
+      "2410.08372v1",
+      "2506.22822v1"
+    ],
+    "question": "How do edge-initiated phase changes in a two-dimensional lattice contrast with indentation-triggered crystallization in a covalent solid in terms of nucleation site selection, propagation behavior, and final microstructure?"
+  },
+  {
+    "q_idx": 180,
+    "combo_id": "md__x__phase_transformation",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2604.24209v1",
+      "2410.08372v1",
+      "2506.22822v1"
+    ],
+    "question": "Compare the role of defect migration away from a transforming front with the role of internal chemical ordering in controlling resistance to deformation, and explain how each alters the dominant mechanical or kinetic pathway."
+  },
+  {
+    "q_idx": 181,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.00330v1",
+      "2503.17954v1",
+      "2601.12914v1"
+    ],
+    "question": "How do compositional ordering and uniaxial compressive stress differ in driving polarization switching behavior and domain evolution in ferroelectric solids, and what distinct signatures separate ordering-induced phase change from stress-induced hysteresis changes?"
+  },
+  {
+    "q_idx": 182,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.00330v1",
+      "2503.17954v1",
+      "2601.12914v1"
+    ],
+    "question": "Under what conditions does a compositional tuning route produce enhanced piezoelectricity through polarization rotation, while a strain-controlled thermal route produces multiple stable conductivity states, and what physical property is being optimized in each case?"
+  },
+  {
+    "q_idx": 183,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.00330v1",
+      "2503.17954v1",
+      "2601.12914v1"
+    ],
+    "question": "What distinguishes the role of changing compositional order in shifting phase boundaries from the role of mechanical loading in lowering switching barriers and remnant polarization, and how do the resulting device implications differ?"
+  },
+  {
+    "q_idx": 184,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.00330v1",
+      "2503.17954v1",
+      "2601.12914v1"
+    ],
+    "question": "How do an ordering-driven morphotropic boundary and a stress-driven switching regime contrast in the way they alter ferroelectric response, especially regarding phase transition, domain formation, and electromechanical performance?"
+  },
+  {
+    "q_idx": 185,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2407.00330v1",
+      "2503.17954v1",
+      "2601.12914v1"
+    ],
+    "question": "Compare the mechanism that links decreased compositional ordering to rhombohedral-to-tetragonal transition with the mechanism that links tensile or compressive strain to reversible conductivity or polarization changes, and identify the different control variables involved."
+  },
+  {
+    "q_idx": 186,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17991v1",
+      "2407.00330v1",
+      "2603.29198v1"
+    ],
+    "question": "How do the two ferroelectric studies differ in the role assigned to long-range electrostatics when predicting phase transitions and dielectric response, and what common qualitative behavior do both still reproduce?"
+  },
+  {
+    "q_idx": 187,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17991v1",
+      "2407.00330v1",
+      "2603.29198v1"
+    ],
+    "question": "What distinguishes a composition-ordering-driven morphotropic phase boundary from a temperature-induced phase transition in a single-component oxide, and how do both routes alter polarization switching or rotation under external fields?"
+  },
+  {
+    "q_idx": 188,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17991v1",
+      "2407.00330v1",
+      "2603.29198v1"
+    ],
+    "question": "How does explicit treatment of charges versus an implicit short-range description compare with compositional ordering as a control knob for enhancing piezoelectric response, and which observable signatures separate the two mechanisms?"
+  },
+  {
+    "q_idx": 189,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17991v1",
+      "2407.00330v1",
+      "2603.29198v1"
+    ],
+    "question": "Under what conditions do defect-related properties in a perovskite oxide remain accurately captured without explicit Coulomb terms, whereas a solid-solution system requires ordering changes to reach a high-response boundary?"
+  },
+  {
+    "q_idx": 190,
+    "combo_id": "ferroelectric__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2505.17991v1",
+      "2407.00330v1",
+      "2603.29198v1"
+    ],
+    "question": "How do the two BaTiO3 studies contrast in their conclusions about the necessity of long-range interactions for quantitative accuracy, and how does that compare with the ordering-driven mechanism for maximizing piezoelectricity?"
+  },
+  {
+    "q_idx": 191,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2401.12936v3",
+      "2501.11082v2",
+      "2504.12985v2"
+    ],
+    "question": "How do thermal-transport calculations for ion-conducting solids differ from interface-focused heat-flow calculations in the role of molecular dynamics, especially when anharmonicity and multicomponent transport versus phonon matching dominate the result?"
+  },
+  {
+    "q_idx": 192,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2401.12936v3",
+      "2501.11082v2",
+      "2504.12985v2"
+    ],
+    "question": "What distinguishes a modular intralayer-plus-interlayer description of layered heterostructures from a single-material thermal model when predicting thermal transport, reconstruction, and the training data needed for near first-principles accuracy?"
+  },
+  {
+    "q_idx": 193,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2401.12936v3",
+      "2501.11082v2",
+      "2504.12985v2"
+    ],
+    "question": "Under what conditions does a lattice-based treatment remain usable for a low-temperature nondiffusive solid electrolyte, and how does that contrast with the need for atomistic transport modeling in a heterogeneous interface with ultrahigh conductance?"
+  },
+  {
+    "q_idx": 194,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2401.12936v3",
+      "2501.11082v2",
+      "2504.12985v2"
+    ],
+    "question": "How do the mechanisms behind weak temperature dependence in ion-conducting electrolyte phases compare with the phonon-density-of-states alignment that governs interfacial conductance in a cooling substrate, and what does each imply for thermal management?"
+  },
+  {
+    "q_idx": 195,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2401.12936v3",
+      "2501.11082v2",
+      "2504.12985v2"
+    ],
+    "question": "Compare the assumptions behind modeling bulk-like thermal transport in layered materials with the assumptions behind modeling heat flow across a dissimilar material junction; how do structural reconstruction and bonding compatibility enter each case differently?"
+  },
+  {
+    "q_idx": 196,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2501.12078v1",
+      "2512.18757v1"
+    ],
+    "question": "How do interface-localized phonon modes that enhance ideal cross-boundary heat flow differ from topological surface phonons that redistribute in-plane heat transport in thin films, especially in how each mechanism responds to structural disorder or strain?"
+  },
+  {
+    "q_idx": 197,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2501.12078v1",
+      "2512.18757v1"
+    ],
+    "question": "Under what conditions does compressive strain raise thermal conductivity by increasing vibrational group velocity and lowering scattering, whereas strain or temperature in thin semiconductor films changes transport through surface-phonon contributions tied to nontrivial nodal-line physics?"
+  },
+  {
+    "q_idx": 198,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2501.12078v1",
+      "2512.18757v1"
+    ],
+    "question": "What distinguishes thermal transport enhancement from suppression when comparing an ideal heterointerface with mixing layers against a compressed crystal, given that one relies on preserved interfacial modes while the other relies on reduced phonon scattering?"
+  },
+  {
+    "q_idx": 199,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2501.12078v1",
+      "2512.18757v1"
+    ],
+    "question": "How do phonon modes localized at an interface and surface phonons in nanoscale films differ in their roles as transport channels versus scattering channels, and what contrasting limits do they impose on thermal conductance?"
+  },
+  {
+    "q_idx": 200,
+    "combo_id": "heat_dissipation__x__ml_potentials",
+    "regime": "nicho",
+    "source_arxiv_ids": [
+      "2504.18473v1",
+      "2501.12078v1",
+      "2512.18757v1"
+    ],
+    "question": "Compare the mechanism by which atomic diffusion degrades an optimal interface conductance with the mechanism by which volume compression boosts conductivity in a plastic crystal: how do disorder and densification produce opposite thermal outcomes?"
+  }
+]

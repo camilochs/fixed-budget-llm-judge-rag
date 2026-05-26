@@ -1,0 +1,1080 @@
+[
+  {
+    "q_idx": 101,
+    "question": "Which company, covered by both The Verge and TechCrunch, has influenced internet navigation and local search ranking, while also spending billions to be the default search engine and facing antitrust allegations for affecting news publishers' revenues?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "The Verge article on company influencing internet navigation and local search ranking",
+      "TechCrunch article on company spending billions to be default search engine",
+      "BRIDGE: company accused of antitrust harming news publishers' revenue through search dominance"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1979,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1980,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1963,
+      "fitness_start": 0.6035986438393592,
+      "fitness_end": 0.6243128120899201,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 102,
+    "question": "Was the reporting of Taylor Swift and Travis Kelce's relationship status consistent between the report from CBSSports.com published on October 12, 2023, and the report from The Independent - Life and Style published on December 6, 2023?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "CBSSports.com October 12 2023 report on Taylor Swift Travis Kelce relationship status",
+      "The Independent Life and Style December 6 2023 report on Taylor Swift Travis Kelce relationship status",
+      "compare whether both reports describe Taylor Swift and Travis Kelce as dating or not"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The CBSSports.com report on October 12, 2023 described them as having a “rumored romance,” while The Independent report on December 6, 2023 said Swift revealed the “secret start” of her relationship with Kelce and that they “started hanging out right after” his podcast mention. This is consistent in showing the relationship as real, with the later report providing confirmation.",
+      "answer_b": "Yes. The CBSSports.com report on October 12, 2023 described them as a “rumored romance,” while The Independent report on December 6, 2023 said Taylor Swift revealed when “her relationship with Travis Kelce really started,” indicating a confirmed relationship.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. Both reports describe Taylor Swift and Travis Kelce as a rumored or newly developing relationship, not a confirmed long-term one. CBSSports.com refers to a “rumored romance,” and The Independent says Swift revealed when the relationship “really started” and that they “started hanging out right after” Kelce’s podcast comment.",
+      "answer_b": "Yes. The CBSSports.com report on October 12, 2023 described them as having a “rumored romance,” while The Independent report on December 6, 2023 said Swift revealed the “secret start” of her relationship with Kelce and that they “started hanging out right after” his podcast mention. This is consistent in showing the relationship as real, with the later report providing confirmation.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1997,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 24,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.6620187371969224,
+      "fitness_end": 0.6713140621781349,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 103,
+    "question": "Who is the individual that, before the FTX collapse, was seen as a trustworthy figure in the cryptocurrency industry, convinced a colleague from Jane Street to join his ventures, decided to use a substantial amount of customer funds to settle with a competitor, and is now facing allegations of fraud for personal gain according to reports from The Verge, Fortune, and TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "FTX founder once viewed as trustworthy crypto industry figure before collapse",
+      "Jane Street colleague persuaded to join Sam Bankman-Fried's ventures",
+      "Sam Bankman-Fried used customer funds to settle with Binance competitor",
+      "The Verge Fortune TechCrunch reports alleging Sam Bankman-Fried fraud for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1987,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1985,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1986,
+      "fitness_start": 0.6196040913462638,
+      "fitness_end": 0.6340097934007645,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 104,
+    "question": "Which company is currently involved in legal proceedings where it has provided extensive evidence to counter claims of concealing discovery items, may succeed if mobile phones and app stores are considered the relevant market, and is accused of harming news publishers' revenues through anticompetitive practices, as reported by both TechCrunch and The Verge?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch report on company accused of harming news publishers' revenues",
+      "The Verge article on anticompetitive practices against news publishers by that company",
+      "legal proceedings evidence countering concealed discovery claims and mobile phones app stores market"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1994,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5613941177725792,
+      "fitness_end": 0.5811519846320152,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 105,
+    "question": "Which company is at the center of concerns from a news publisher according to TechCrunch for anticompetitive practices that affect their bottom line, is capable of addressing Android app distribution and in-app payment issues as mentioned by The Verge, and is also suspected of foul play by individuals as suggested by The Age?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch news publisher complaint about anticompetitive practices hurting revenue",
+      "The Verge company can resolve Android app distribution and in-app payments",
+      "The Age individuals suspect company of foul play in their allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1992,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1976,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.5436006709933281,
+      "fitness_end": 0.5768842965364456,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 106,
+    "question": "Was there inconsistency in the portrayal of Sam Bankman-Fried's legal situation according to the 'Fortune' article on October 4, 2023, discussing his actions and the state of FTX, or the 'TechCrunch' article mentioning the prosecution's allegations against him?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune October 4 2023 article on Sam Bankman-Fried actions and FTX state",
+      "TechCrunch article describing prosecution allegations against Sam Bankman-Fried",
+      "bridge between Fortune portrayal and TechCrunch prosecution allegations about Bankman-Fried legal situation"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Fortune article presents two competing portrayals of Bankman-Fried: as “a liar and a fraud” or as someone who “acted in good faith,” while the TechCrunch-related evidence says prosecutors alleged he lied about consumer protection and segregating customer assets.",
+      "answer_b": "Yes. The Fortune article portrays Bankman-Fried as someone his lawyers say acted in “good faith” and did not defraud anyone, while the prosecution alleges he lied, stole billions, and committed fraud. This is an inconsistency in how his legal situation is portrayed.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Fortune article portrays Bankman-Fried as someone his lawyers say acted in “good faith” and did not defraud anyone, while the prosecution alleges he lied, stole billions, and committed fraud. This is an inconsistency in how his legal situation is portrayed.",
+      "answer_b": "Yes. The evidence shows a contrast: the October 4, 2023 article portrays Bankman-Fried’s defense as arguing he acted in good faith and did not mean to commit fraud, while the prosecution’s allegations describe him as having knowingly committed fraud and lied about FTX’s handling of customer assets.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": false,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1998,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.6562414139509201,
+      "fitness_end": 0.6633621752262115,
+      "generations": 33
+    }
+  },
+  {
+    "q_idx": 107,
+    "question": "Do both the Polygon article discussing gadgets, movies, TV shows, and streaming services and the TechCrunch article mentioning Google refer to annual events related to their respective topics of entertainment options and hardware developments?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Polygon article about gadgets movies TV shows streaming services annual event",
+      "TechCrunch article mentioning Google annual hardware event or product launch",
+      "bridge between entertainment options coverage and hardware development event coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Polygon article is about “gadgets, movies, TV shows, and streaming services,” which are entertainment-related topics, and the TechCrunch article mentions Google’s “hardware event” and the Pixel 8.",
+      "answer_b": "Insufficient evidence. The Polygon article is described as covering “gadgets, movies, TV shows, and streaming services,” but the evidence does not say it refers to an annual event. The TechCrunch article mentions Google’s hardware event, but there is no evidence that both articles are referring to annual events.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Polygon article refers to curated entertainment/media recommendations, and the TechCrunch article refers to Google’s hardware event.",
+      "answer_b": "Insufficient evidence. The Polygon article is described as covering “gadgets, movies, TV shows, and streaming services,” but the evidence does not say it refers to an annual event. The TechCrunch article mentions Google’s hardware event, but there is no evidence that both articles are referring to annual events.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1985,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1995,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1979,
+      "fitness_start": 0.5145897105336189,
+      "fitness_end": 0.5258555069565773,
+      "generations": 35
+    }
+  },
+  {
+    "q_idx": 108,
+    "question": "Which company, known for ranking local search results based on relevance, distance, and prominence according to an article from The Verge, is also mentioned in two TechCrunch articles, one discussing the lack of planned additional measures for a video platform in the next six months, and the other citing a class action antitrust suit for siphoning off content, readers, and ad revenue from news publishers?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "The Verge article describing local search ranking by relevance distance prominence",
+      "TechCrunch article saying no additional measures planned for the video platform next six months",
+      "TechCrunch class action antitrust suit alleging siphoning content readers and ad revenue from news publishers",
+      "bridge company name appearing in both Verge local search and TechCrunch articles"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1985,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 22,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5518070623278618,
+      "fitness_end": 0.5817177414894104,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 109,
+    "question": "Does 'The Roar | Sports Writers Blog' suggest that 'The All Blacks' motivation for playing is more self-centered compared to the Springboks, while also indicating that 'The All Blacks' had a specific in-game failure to release on their goal line, and acknowledging 'The All Blacks' previous losses to Argentina, or are the motivations, in-game actions, and historical outcomes described differently for 'The All Blacks' in each article?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Roar Sports Writers Blog All Blacks motivation self-centered compared with Springboks",
+      "The Roar Sports Writers Blog All Blacks failed to release on their goal line",
+      "The Roar Sports Writers Blog All Blacks previous losses to Argentina mentioned"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The evidence suggests the first description: **The Roar | Sports Writers Blog** portrays the All Blacks as more self-centered than the Springboks, says they had a specific in-game handling/timing failure in the final, and notes their previous losses and setbacks, including a shock semi-final loss to England in 2019 and losses to Ireland and the Boks. It does **not** describe these elements differently across the articles.",
+      "answer_b": "The evidence suggests these are described differently in each article.\n\n- In the Springboks vs All Blacks piece, The Roar says the Springboks play for South Africa while the All Blacks are “playing for themselves,” framing the All Blacks’ motivation as more self-centered.\n- In the World Cup final report, the All Blacks’ in-game issue was that Savea was “pinged for not releasing,” not specifically a goal-line failure.\n- In the other All Blacks article, The Roar notes they had “a shock semi-final loss to Eddie Jones’ England in 2019” and says they “respect Argentina,” but it does not say they previously lost to Argentina.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence suggests the first description: **The Roar | Sports Writers Blog** portrays the All Blacks as more self-centered than the Springboks, says they had a specific in-game handling/timing failure in the final, and notes their previous losses and setbacks, including a shock semi-final loss to England in 2019 and losses to Ireland and the Boks. It does **not** describe these elements differently across the articles.",
+      "answer_b": "The evidence describes them differently in each article. One article says the Springboks are playing for South Africa while the All Blacks are playing for themselves [1]. Another says the All Blacks were penalized for not releasing on their goal line [21]. A separate article says the All Blacks have previously suffered a shock loss to England in 2019, not Argentina [7].",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1986,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1997,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1987,
+      "fitness_start": 0.5728462994098664,
+      "fitness_end": 0.5824975803494454,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 110,
+    "question": "Does the 'Fortune' article suggest that the foundation of FTX's success was based on dishonest practices in a similar way to how 'TechCrunch' alleges Sam Bankman-Fried sought personal gain through fraudulent means, or do these articles present different reasons for the controversy surrounding Sam Bankman-Fried?",
+    "question_type": "comparison_query",
+    "ground_truth": "Similar",
+    "sub_aspects": [
+      "Fortune article on FTX success foundation and any dishonest practices",
+      "TechCrunch article alleging Sam Bankman-Fried sought personal gain through fraud",
+      "bridge: compare Fortune's explanation of FTX controversy with TechCrunch's fraud allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "The articles present different reasons for the controversy.\n\nThe Fortune article says FTX’s success was tied to Bankman-Fried making himself more important and to scams at FTX and Alameda that benefited him. The TechCrunch evidence says the prosecution alleged he knowingly committed fraud for wealth, power, and influence, while the defense said he acted in good faith.",
+      "answer_b": "The articles present different emphases. The Fortune piece says FTX’s success was tied to risk-taking and crypto speculation, with financial discrepancies later building up between FTX and Alameda Research. The TechCrunch-related evidence says Bankman-Fried knowingly committed fraud to achieve great wealth, power, and influence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "The evidence suggests **different reasons for the controversy**.\n\n- The **Fortune** article says FTX’s success was tied to **celebrity endorsements, political donations, and venture investments** that increased Bankman-Fried’s influence.\n- The **TechCrunch**-related evidence focuses on **fraud allegations, customer-fund misuse, and dishonest practices**.\n\nSo, based on the evidence, they do **not** present the same explanation for FTX’s success or the controversy surrounding Bankman-Fried.",
+      "answer_b": "The articles present different emphases. The Fortune piece says FTX’s success was tied to risk-taking and crypto speculation, with financial discrepancies later building up between FTX and Alameda Research. The TechCrunch-related evidence says Bankman-Fried knowingly committed fraud to achieve great wealth, power, and influence.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": false,
+      "mmr_correct": false
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1982,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1936,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.6364387631416322,
+      "fitness_end": 0.6418446689844131,
+      "generations": 48
+    }
+  },
+  {
+    "q_idx": 111,
+    "question": "What company, as reported by TechCrunch, spent $26.3 billion in 2021 to maintain its default search engine status on multiple devices and is also accused of harming news publishers' revenue and content through anticompetitive practices?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "TechCrunch report on company spending $26.3 billion in 2021 for default search placement",
+      "company accused of anticompetitive practices harming news publishers' revenue and content",
+      "bridge between default search engine payments and anticompetitive harm to news publishers"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 18,
+      "ga_tokens": 1961,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1979,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.6087551802396773,
+      "fitness_end": 0.62342159897089,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 112,
+    "question": "Does 'The Guardian' article about the 'Everton team' suggest they are in a worse position in the Premier League compared to 'Bayern Munich' as discussed in another 'The Guardian' article, based on their respective league standings and points?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Guardian Everton article current Premier League standing and points",
+      "The Guardian Bayern Munich article league standing and points",
+      "compare Premier League and Bundesliga standings by points to judge worse position"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Everton article says they are “joint-bottom of the Premier League on four points,” while the Bayern article says Bayern “remain in second place on 32 points.” Based on those standings and points, Everton are in a worse position.",
+      "answer_b": "Yes. The Everton article says Everton were “joint-bottom of the Premier League on four points” after a 10-point deduction [1][10], which is a worse league position and points total than Bayern Munich’s situation discussed in the other article, where Bayern are described as “German champions” and United’s loss to them is framed as a difficult result against a top team [9].",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Everton article says they are “joint-bottom of the Premier League on four points,” while the Bayern article says Bayern “remain in second place on 32 points.” Based on those standings and points, Everton are in a worse position.",
+      "answer_b": "Yes. The Everton article says they are “joint-bottom of the Premier League on four points,” while the Bayern article says Bayern are “in second place on 32 points.” Everton are in a much worse league position.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1973,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5138264700770379,
+      "fitness_end": 0.5283361703157425,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 113,
+    "question": "Does the Fortune article suggest that the jury will not play a role in determining the truth about Sam Bankman-Fried's actions, while the TechCrunch articles focus on past characterizations of Sam Bankman-Fried and allegations of his motives, without mentioning the jury's role in the matter?",
+    "question_type": "comparison_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "Fortune article statement that the jury will not determine Sam Bankman-Fried's truth",
+      "TechCrunch articles describing Sam Bankman-Fried's past characterizations and alleged motives",
+      "bridge between Fortune's jury-role framing and TechCrunch's characterizations and motive allegations"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Fortune article says “That answer ultimately lies with the jury,” so it does not suggest the jury will not play a role. The TechCrunch articles do discuss past characterizations and allegations about Bankman-Fried, but the evidence also shows jury references in some of them, so the claim that they do so “without mentioning the jury’s role” is not supported.",
+      "answer_b": "No. The Fortune article says “That answer ultimately lies with the jury,” so it does not suggest the jury will not play a role. The TechCrunch articles also mention the jury, including jury selection and what the jury will hear, so the claim is not supported by the evidence.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The Fortune article says “That answer ultimately lies with the jury,” so it does not suggest the jury will not play a role. The TechCrunch articles also mention the jury, including jury selection and what the jury will hear, so the claim is not supported by the evidence.",
+      "answer_b": "No. The Fortune article says “The jury will now have to decide how criminal, and how far, his intentions were,” so it does involve the jury’s role. The TechCrunch/The Verge articles also mention the jury in several places, including that the jury was attentive and that the trial would be decided by a jury.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1986,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5766721859574317,
+      "fitness_end": 0.5892163053154945,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 114,
+    "question": "Between the TechCrunch report on Google's antitrust battle with Epic Games published on November 6, 2023, and the TechCrunch report on a class action antitrust suit filed against Google by a news publisher published on December 15, 2023, was there consistency in the portrayal of Google's involvement in anticompetitive practices?",
+    "question_type": "temporal_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "TechCrunch November 6 2023 Google Epic Games antitrust battle portrayal",
+      "TechCrunch December 15 2023 Google news publisher class action antitrust suit portrayal",
+      "Google anticompetitive practices portrayal consistency across TechCrunch antitrust reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. Both TechCrunch reports portray Google as involved in anticompetitive practices: the Epic report discusses Google’s alleged anticompetitive conduct, and the news publisher report says Google was accused of “anticompetitive behavior” and “siphon[ing] off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "answer_b": "Yes. Both TechCrunch reports portray Google as being accused of anticompetitive behavior. The Epic report says Epic hoped to prove Google engages in anticompetitive behavior regarding Google Play and its commission structure, and the news publisher report says Google and Alphabet are accused of anticompetitive behavior under U.S. antitrust law.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. Both TechCrunch reports portray Google as involved in anticompetitive practices: the Epic report discusses Google’s alleged anticompetitive conduct, and the news publisher report says Google was accused of “anticompetitive behavior” and “siphon[ing] off” publishers’ content, readers, and ad revenue through anticompetitive means.",
+      "answer_b": "Yes. Both TechCrunch reports portray Google as involved in anticompetitive practices: the November 6, 2023 Epic Games report discusses Google’s alleged monopoly and anticompetitive conduct, and the December 15, 2023 report says a news publisher filed a class action antitrust suit against Google citing AI’s harms to its bottom line.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1991,
+      "greedy_chunks": 22,
+      "greedy_tokens": 1987,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1980,
+      "fitness_start": 0.6417172759771347,
+      "fitness_end": 0.653136669099331,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 115,
+    "question": "What is the name of the service that, according to TechCrunch, has been temporarily made free for users following chaotic events and has successfully reverse-engineered the iMessage protocol to bring blue bubble texts to Android users?",
+    "question_type": "inference_query",
+    "ground_truth": "Beeper Mini",
+    "sub_aspects": [
+      "TechCrunch article about service temporarily made free after chaotic events",
+      "service that reverse-engineered iMessage protocol for Android blue bubble texts",
+      "bridge: identify the service named in both TechCrunch coverage and iMessage reverse-engineering reports"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Beeper Mini",
+      "answer_b": "Beeper Mini",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Beeper Mini",
+      "answer_b": "Beeper Mini",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1973,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1999,
+      "mmr_chunks": 23,
+      "mmr_tokens": 1987,
+      "fitness_start": 0.562569922208786,
+      "fitness_end": 0.5789688602089882,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 116,
+    "question": "Who is the individual associated with FTX whose alleged fraudulent actions to attain wealth and power are discussed in articles from Fortune, The Verge, and TechCrunch, and is also mentioned as having informed a trader about permissible withdrawals based on the company's trading revenue?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "Fortune article on FTX founder alleged fraud to gain wealth and power",
+      "The Verge and TechCrunch articles discussing FTX-related fraudulent actions and motives",
+      "bridge: FTX insider told a trader withdrawals were allowed based on trading revenue"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried. The evidence says he was the founder of FTX and is alleged to have misappropriated customer funds; it also says he told a trader that withdrawals were permissible based on the company’s trading revenue.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 20,
+      "ga_tokens": 1949,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1984,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1990,
+      "fitness_start": 0.6244638681411743,
+      "fitness_end": 0.6327068537473679,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 117,
+    "question": "Does the 'Fortune' article claim that Sam Bankman-Fried used Caroline Ellison as a front for secret access to customer funds at Alameda Research, while the 'TechCrunch' articles focus on allegations of Sam Bankman-Fried committing fraud for personal gain and facing a criminal trial for fraud and conspiracy, without mentioning Caroline Ellison's involvement?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Fortune article claim Caroline Ellison was a front for Alameda customer funds",
+      "TechCrunch articles allege Sam Bankman-Fried fraud for personal gain and criminal trial",
+      "bridge between Fortune Caroline Ellison front allegations and TechCrunch SBF fraud coverage"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows the Fortune article says Bankman-Fried used Caroline Ellison as a front for “secret access” to customer money at Alameda Research, while the other articles focus on allegations that he stole customer funds for personal gain and on his criminal trial, without mentioning Ellison’s involvement.",
+      "answer_b": "Yes. The Fortune article says Bankman-Fried used Caroline Ellison as a front for “secret access” to customer money at Alameda Research. The TechCrunch articles focus on allegations that he stole customer funds for personal gain and that he was on trial for fraud and conspiracy, without mentioning Ellison’s involvement.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows the Fortune article says Bankman-Fried used Caroline Ellison as a front for “secret access” to customer money at Alameda Research, while the other articles focus on allegations that he stole customer funds for personal gain and on his criminal trial, without mentioning Ellison’s involvement.",
+      "answer_b": "Yes. The evidence shows the Fortune article says Caroline Ellison was instructed by Bankman-Fried and that Alameda took customer funds, while the TechCrunch articles focus on Bankman-Fried’s alleged fraud, personal gain, and criminal trial, without specifically mentioning Ellison’s role.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1994,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1988,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1968,
+      "fitness_start": 0.6369014352560043,
+      "fitness_end": 0.6435202151536941,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 118,
+    "question": "Which individual, recognized by 'The Independent - Life and Style' as Time's Person of the Year, has not only performed at a venue reported by 'CBSSports.com' but was also observed supporting at the same location according to 'The Age'?",
+    "question_type": "inference_query",
+    "ground_truth": "Taylor Swift",
+    "sub_aspects": [
+      "The Independent Life and Style Time Person of the Year recognition",
+      "CBSSports.com venue where that person performed in a sports setting",
+      "The Age report of that person supporting at the same venue"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Taylor Swift.",
+      "answer_b": "Taylor Swift",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Taylor Swift.",
+      "answer_b": "Taylor Swift",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 22,
+      "ga_tokens": 1985,
+      "greedy_chunks": 21,
+      "greedy_tokens": 2000,
+      "mmr_chunks": 22,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.5417493358254433,
+      "fitness_end": 0.5542388945817948,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 119,
+    "question": "Does 'The Age' article suggest that Taylor Swift's interaction with Travis Kelce during her NFL takeover involves a different type of exchange than the one mentioned in 'The Independent - Life and Style' articles, with one discussing a friendship bracelet and the other an invitation to a game and openness about a personal relationship?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "The Age article on Taylor Swift's NFL takeover and Travis Kelce interaction",
+      "The Independent Life and Style article mentioning a friendship bracelet exchange",
+      "The Independent Life and Style article about an invitation to a game and relationship openness"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Age article says the relationship may have started with Kelce making a friendship bracelet, while The Independent - Life and Style articles describe Kelce inviting Swift to a game and Swift saying they were already a couple and “proud of each other.”",
+      "answer_b": "Yes. The evidence shows **The Independent - Life and Style** articles focus on Kelce trying to give Swift a **friendship bracelet** and later inviting her to a game, while **The Age** article refers to Swift and Kelce’s interaction more broadly as part of her NFL takeover and does not mention the bracelet exchange. The evidence is insufficient to confirm any deeper difference beyond that.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Age article mentions Swift and Kelce leaving the stadium together and references an “Easter egg” style interaction, while The Independent articles discuss Kelce making a friendship bracelet for Swift and later Swift saying they started hanging out after his podcast mention, plus Kelce being open about his personal relationship.",
+      "answer_b": "Yes. The Age article says the relationship may have started with Kelce making a friendship bracelet, while The Independent - Life and Style articles describe Kelce inviting Swift to a game and Swift saying they were already a couple and “proud of each other.”",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1992,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1975,
+      "mmr_chunks": 19,
+      "mmr_tokens": 1994,
+      "fitness_start": 0.5880245029926301,
+      "fitness_end": 0.5988545089960099,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 120,
+    "question": "Does the Sporting News article stating the Los Angeles Rams and Seattle Seahawks as the best candidates for the wild-card spots align with the same publication's claim regarding the impact of a Minnesota Vikings loss on the wild card race standings for the Los Angeles Rams, New Orleans Saints, and Green Bay Packers?",
+    "question_type": "comparison_query",
+    "ground_truth": "Yes",
+    "sub_aspects": [
+      "Sporting News article naming Rams and Seahawks best wild-card candidates",
+      "Sporting News article on Vikings loss affecting Rams Saints Packers wild-card standings",
+      "bridge: compare Sporting News wild-card candidate rankings with Vikings-loss standings impact"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The Sporting News evidence says a Vikings loss would leave the Packers, Rams, and Saints only a half-game behind Minnesota in the wild-card race, which is consistent with the Rams and Seahawks being identified as strong wild-card candidates.",
+      "answer_b": "Yes. The Sporting News says the Rams and Seahawks are the best wild-card bets, and it also says a Vikings loss would leave the Packers, Rams, and Saints only a half-game behind Minnesota in the wild-card race.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The Sporting News evidence says a Vikings loss would leave the Packers, Rams, and Saints only a half-game behind Minnesota in the wild-card race, which is consistent with the Rams and Seahawks being identified as strong wild-card candidates.",
+      "answer_b": "Yes. The Sporting News article says the Rams and Seahawks are the best candidates for the wild-card spots, and it also says a Vikings loss would leave the Packers, Rams, and Saints only a half-game behind Minnesota in the wild-card race.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1972,
+      "greedy_chunks": 20,
+      "greedy_tokens": 1979,
+      "mmr_chunks": 24,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.5622667029500008,
+      "fitness_end": 0.5762901812791825,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 121,
+    "question": "Before The New York Times reported on Norway's football team's lack of competitiveness in major football tournaments on November 17, 2023, did the Sporting News describe Manchester United's historical performance against Chelsea as worse with seven wins and only one defeat in their first 12 encounters from 1905 to 1913?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "The New York Times November 17 2023 Norway football team major tournament competitiveness article",
+      "Sporting News Manchester United historical record against Chelsea first 12 meetings 1905 to 1913 seven wins one defeat",
+      "Bridge: compare Sporting News Manchester United Chelsea history with Norway tournament competitiveness reporting"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "No. The Sporting News said Manchester United had the edge historically, helped by **seven wins and only one defeat in the first 12 meetings from 1905 to 1913**.",
+      "answer_b": "No. The Sporting News said Manchester United had the edge historically, with seven wins and only one defeat in the first 12 meetings from 1905 to 1913.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "No. The Sporting News said Manchester United had the edge historically, with seven wins and only one defeat in the first 12 meetings from 1905 to 1913.",
+      "answer_b": "Insufficient evidence. The provided Sporting News evidence says Manchester United are unbeaten in 11 Premier League games against Chelsea since November 2017 and that the fixture is the most drawn in Premier League history, but it does not mention their first 12 encounters from 1905 to 1913 or a record of seven wins and one defeat.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1977,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.5691490978002549,
+      "fitness_end": 0.5732423409819603,
+      "generations": 49
+    }
+  },
+  {
+    "q_idx": 122,
+    "question": "Who is the individual under 30, previously associated with FTX and Alameda Research, who faced allegations of fraud and is reported by both TechCrunch and The Verge to have had significant influence and wealth, yet struggled with the management of his rapidly growing companies?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch report on young FTX and Alameda-linked founder accused of fraud",
+      "The Verge profile describing his influence wealth and struggles managing fast-growing companies",
+      "bridge between FTX Alameda association fraud allegations and media coverage of his leadership"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1970,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1990,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1998,
+      "fitness_start": 0.612552484869957,
+      "fitness_end": 0.6227417826652527,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 123,
+    "question": "Did TechCrunch report on Meta's moderation issues affecting Palestinian voices on a date other than October 19, 2023, and again on Meta's ad-free subscription service being potentially illegal and unfair on a date other than November 30, 2023, resulting in inconsistency in the news source's critical perspective towards Meta's policies and practices?",
+    "question_type": "temporal_query",
+    "ground_truth": "no",
+    "sub_aspects": [
+      "TechCrunch article on Meta moderation issues affecting Palestinian voices dated October 19 2023",
+      "TechCrunch article on Meta ad-free subscription service potentially illegal and unfair dated November 30 2023",
+      "TechCrunch reporting connecting Meta policy criticism across moderation and subscription controversies"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Yes. The evidence shows TechCrunch reported on Meta’s moderation issues affecting Palestinian voices on 2023-10-19, and also reported on Meta’s ad-free subscription in Europe on a different date, with the Irish regulator saying Meta had failed to demonstrate its legal basis. However, the evidence does not support the claim that this reflects inconsistency in TechCrunch’s perspective.",
+      "answer_b": "Yes. The evidence shows TechCrunch reported on Meta’s moderation issues affecting Palestinian voices on **2023-10-19** and on Meta’s ad-free subscription being described as **“unfair” and “illegal”** on **2023-11-30**.",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Yes. The evidence shows TechCrunch reported on Meta’s moderation issues affecting Palestinian voices on **2023-10-19** and on Meta’s ad-free subscription being described as **“unfair” and “illegal”** on **2023-11-30**.",
+      "answer_b": "Yes. The evidence shows TechCrunch reported on Meta’s moderation issues affecting Palestinian voices on October 19, 2023, and on Meta’s ad-free subscription being “unfair” and “illegal” on November 30, 2023. There is no evidence here of those reports appearing on different dates.",
+      "mapping": {
+        "A": "ga",
+        "B": "mmr"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": false,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 19,
+      "ga_tokens": 1967,
+      "greedy_chunks": 18,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 1996,
+      "fitness_start": 0.6381692364811897,
+      "fitness_end": 0.6535060033202171,
+      "generations": 32
+    }
+  },
+  {
+    "q_idx": 124,
+    "question": "Who is the individual facing a criminal trial as reported by TechCrunch, persuaded a former colleague from Jane Street to join his ventures as noted by Fortune, communicated his intentions regarding FTX's governance structure to Paradigm according to Cnbc | World Business News Leader, and is accused by the prosecution of committing fraud for personal gain as covered by TechCrunch?",
+    "question_type": "inference_query",
+    "ground_truth": "Sam Bankman-Fried",
+    "sub_aspects": [
+      "TechCrunch report on the individual facing a criminal trial",
+      "Fortune article about persuading a former Jane Street colleague to join ventures",
+      "CNBC report on FTX governance intentions communicated to Paradigm",
+      "TechCrunch prosecution claim that he committed fraud for personal gain"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "greedy",
+        "B": "ga"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Sam Bankman-Fried.",
+      "answer_b": "Sam Bankman-Fried",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1974,
+      "greedy_chunks": 19,
+      "greedy_tokens": 1994,
+      "mmr_chunks": 21,
+      "mmr_tokens": 2000,
+      "fitness_start": 0.532200926542282,
+      "fitness_end": 0.54554593116045,
+      "generations": 50
+    }
+  },
+  {
+    "q_idx": 125,
+    "question": "Which company, known for ranking local search results based on relevance, distance, and prominence according to a report by The Verge, was also described as having no valid alternative for search engine services during negotiations mentioned in another article from The Verge, and has been accused by news publishers in a class action antitrust suit reported by TechCrunch of harming their bottom lines through anticompetitive practices?",
+    "question_type": "inference_query",
+    "ground_truth": "Google",
+    "sub_aspects": [
+      "The Verge report on local search ranking by relevance distance prominence",
+      "The Verge negotiations article saying no valid alternative for search engine services",
+      "TechCrunch class action antitrust suit by news publishers accusing anticompetitive harm to bottom lines"
+    ],
+    "ga_vs_greedy": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "ga",
+        "B": "greedy"
+      }
+    },
+    "ga_vs_mmr": {
+      "answer_a": "Google",
+      "answer_b": "Google",
+      "mapping": {
+        "A": "mmr",
+        "B": "ga"
+      }
+    },
+    "ground_truth_check": {
+      "ga_correct": true,
+      "greedy_correct": true,
+      "mmr_correct": true
+    },
+    "meta": {
+      "ga_chunks": 21,
+      "ga_tokens": 1975,
+      "greedy_chunks": 21,
+      "greedy_tokens": 1972,
+      "mmr_chunks": 20,
+      "mmr_tokens": 1978,
+      "fitness_start": 0.585551306605339,
+      "fitness_end": 0.6069455519318581,
+      "generations": 50
+    }
+  }
+]
